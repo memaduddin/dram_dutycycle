@@ -1,4 +1,17 @@
 {
-  "_comment": "Seed of the exponential-gap converter for window w and stride s is base[w] + s. These are the seeds used for the reported runs; each run's meta.json records its converter command.",
-  "base": {"w1_q": 1000, "w2_k": 2000, "w3_v": 3000, "w4_o": 1000, "w5_ff1": 2000, "w6_ff2": 1000}
+  "_comment": "Seed of the exponential-gap converter for window w and stride s is base[w] + s. These are the seeds used for the reported runs; each run's meta.json records its converter command. GROMACS windows (g1 to g6) use bases 11000 to 16000.",
+  "base": {
+    "w1_q": 1000,
+    "w2_k": 2000,
+    "w3_v": 3000,
+    "w4_o": 1000,
+    "w5_ff1": 2000,
+    "w6_ff2": 1000,
+    "g1_nb25": 11000,
+    "g2_nb50": 12000,
+    "g3_nb75": 13000,
+    "g4_spread": 14000,
+    "g5_fft": 15000,
+    "g6_gather": 16000
+  }
 }

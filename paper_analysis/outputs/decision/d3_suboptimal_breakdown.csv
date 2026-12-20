@@ -1,0 +1,265 @@
+config,candidate_set,method,family,state,suboptimal
+S3,common,default,GEMM-AI,none,10
+S3,common,default,GEMM-AI,precharge power-down,10
+S3,common,default,GEMM-AI,precharge standby,10
+S3,common,default,GEMM-AI,self-refresh,10
+S3,common,default,SpMV,none,10
+S3,common,default,SpMV,precharge power-down,10
+S3,common,default,SpMV,precharge standby,10
+S3,common,default,SpMV,self-refresh,10
+S3,common,one-run slope,GEMM-AI,active standby,9
+S3,common,one-run slope,SpMV,active standby,6
+S3,common,one-run slope,SpMV,precharge standby,4
+S3,common,race,GEMM-AI,active standby,10
+S3,common,race,SpMV,active standby,10
+S3,full,default,GEMM-AI,active standby,14
+S3,full,default,GEMM-AI,none,14
+S3,full,default,GEMM-AI,precharge power-down,14
+S3,full,default,GEMM-AI,precharge standby,14
+S3,full,default,GEMM-AI,self-refresh,14
+S3,full,default,SpMV,active standby,12
+S3,full,default,SpMV,none,12
+S3,full,default,SpMV,precharge power-down,12
+S3,full,default,SpMV,precharge standby,12
+S3,full,default,SpMV,self-refresh,12
+S3,full,one-run slope,GEMM-AI,active standby,12
+S3,full,one-run slope,SpMV,active standby,6
+S3,full,one-run slope,SpMV,precharge standby,6
+S3,full,race,GEMM-AI,active standby,14
+S3,full,race,SpMV,active standby,12
+S3,hold,default,GEMM-AI,none,10
+S3,hold,default,GEMM-AI,precharge power-down,10
+S3,hold,default,GEMM-AI,precharge standby,10
+S3,hold,default,GEMM-AI,self-refresh,10
+S3,hold,default,SpMV,active standby,5
+S3,hold,default,SpMV,none,9
+S3,hold,default,SpMV,precharge power-down,9
+S3,hold,default,SpMV,precharge standby,9
+S3,hold,default,SpMV,self-refresh,9
+S3,hold,idle-state heuristic,SpMV,active standby,5
+S3,hold,one-run intercept,SpMV,active standby,5
+S3,hold,one-run slope,GEMM-AI,active standby,9
+S3,hold,one-run slope,SpMV,active standby,1
+S3,hold,one-run slope,SpMV,precharge standby,3
+S3,hold,own fit,SpMV,active standby,5
+S3,hold,race,GEMM-AI,active standby,10
+S3,hold,race,SpMV,active standby,4
+S3,hold,single-source,SpMV,active standby,35
+S3,hold,two-run,SpMV,active standby,5
+S3,hold,zero-run transfer,SpMV,active standby,5
+S3,strict,default,GEMM-AI,active standby,14
+S3,strict,default,GEMM-AI,none,14
+S3,strict,default,GEMM-AI,precharge power-down,14
+S3,strict,default,GEMM-AI,precharge standby,14
+S3,strict,default,GEMM-AI,self-refresh,14
+S3,strict,default,SpMV,active standby,12
+S3,strict,default,SpMV,none,12
+S3,strict,default,SpMV,precharge power-down,12
+S3,strict,default,SpMV,precharge standby,12
+S3,strict,default,SpMV,self-refresh,12
+S3,strict,one-run slope,GEMM-AI,active standby,12
+S3,strict,one-run slope,SpMV,active standby,6
+S3,strict,one-run slope,SpMV,precharge standby,6
+S3,strict,own fit,SpMV,active standby,5
+S3,strict,race,GEMM-AI,active standby,14
+S3,strict,race,SpMV,active standby,12
+S4,common,default,GEMM-AI,active standby,12
+S4,common,default,GEMM-AI,none,12
+S4,common,default,GEMM-AI,precharge power-down,12
+S4,common,default,GEMM-AI,precharge standby,12
+S4,common,default,GEMM-AI,self-refresh,12
+S4,common,default,SpMV,active standby,6
+S4,common,default,SpMV,none,6
+S4,common,default,SpMV,precharge power-down,6
+S4,common,default,SpMV,precharge standby,6
+S4,common,default,SpMV,self-refresh,6
+S4,common,race,GEMM-AI,active standby,12
+S4,common,race,SpMV,active standby,6
+S4,full,default,GEMM-AI,active standby,12
+S4,full,default,GEMM-AI,none,12
+S4,full,default,GEMM-AI,precharge power-down,12
+S4,full,default,GEMM-AI,precharge standby,12
+S4,full,default,GEMM-AI,self-refresh,12
+S4,full,default,SpMV,active standby,6
+S4,full,default,SpMV,none,6
+S4,full,default,SpMV,precharge power-down,6
+S4,full,default,SpMV,precharge standby,6
+S4,full,default,SpMV,self-refresh,6
+S4,full,race,GEMM-AI,active standby,12
+S4,full,race,SpMV,active standby,6
+S4,hold,default,GEMM-AI,none,12
+S4,hold,default,GEMM-AI,precharge power-down,12
+S4,hold,default,GEMM-AI,precharge standby,12
+S4,hold,default,GEMM-AI,self-refresh,12
+S4,hold,default,SpMV,none,6
+S4,hold,default,SpMV,precharge power-down,6
+S4,hold,default,SpMV,precharge standby,6
+S4,hold,default,SpMV,self-refresh,6
+S4,hold,race,GEMM-AI,active standby,12
+S4,hold,race,SpMV,active standby,6
+S4,strict,default,GEMM-AI,active standby,12
+S4,strict,default,GEMM-AI,none,12
+S4,strict,default,GEMM-AI,precharge power-down,12
+S4,strict,default,GEMM-AI,precharge standby,12
+S4,strict,default,GEMM-AI,self-refresh,12
+S4,strict,default,SpMV,active standby,6
+S4,strict,default,SpMV,none,6
+S4,strict,default,SpMV,precharge power-down,6
+S4,strict,default,SpMV,precharge standby,6
+S4,strict,default,SpMV,self-refresh,6
+S4,strict,race,GEMM-AI,active standby,12
+S4,strict,race,SpMV,active standby,6
+S5,common,default,GEMM-AI,active standby,12
+S5,common,default,GEMM-AI,none,11
+S5,common,default,GEMM-AI,precharge power-down,11
+S5,common,default,GEMM-AI,precharge standby,11
+S5,common,default,GEMM-AI,self-refresh,11
+S5,common,default,SpMV,active standby,6
+S5,common,default,SpMV,none,6
+S5,common,default,SpMV,precharge power-down,6
+S5,common,default,SpMV,precharge standby,6
+S5,common,default,SpMV,self-refresh,6
+S5,common,one-run slope,GEMM-AI,active standby,12
+S5,common,one-run slope,SpMV,precharge power-down,6
+S5,common,one-run slope,SpMV,precharge standby,6
+S5,common,one-run slope,SpMV,self-refresh,6
+S5,common,race,GEMM-AI,active standby,12
+S5,common,race,SpMV,active standby,6
+S5,full,default,GEMM-AI,active standby,12
+S5,full,default,GEMM-AI,none,12
+S5,full,default,GEMM-AI,precharge power-down,12
+S5,full,default,GEMM-AI,precharge standby,12
+S5,full,default,GEMM-AI,self-refresh,12
+S5,full,default,SpMV,active standby,6
+S5,full,default,SpMV,none,6
+S5,full,default,SpMV,precharge power-down,6
+S5,full,default,SpMV,precharge standby,6
+S5,full,default,SpMV,self-refresh,6
+S5,full,one-run slope,GEMM-AI,active standby,12
+S5,full,one-run slope,SpMV,precharge power-down,6
+S5,full,one-run slope,SpMV,precharge standby,6
+S5,full,one-run slope,SpMV,self-refresh,6
+S5,full,race,GEMM-AI,active standby,12
+S5,full,race,SpMV,active standby,6
+S5,hold,default,GEMM-AI,active standby,12
+S5,hold,default,GEMM-AI,none,11
+S5,hold,default,GEMM-AI,precharge power-down,11
+S5,hold,default,GEMM-AI,precharge standby,11
+S5,hold,default,GEMM-AI,self-refresh,11
+S5,hold,default,SpMV,active standby,6
+S5,hold,default,SpMV,none,6
+S5,hold,default,SpMV,precharge power-down,6
+S5,hold,default,SpMV,precharge standby,6
+S5,hold,default,SpMV,self-refresh,6
+S5,hold,one-run slope,GEMM-AI,active standby,12
+S5,hold,one-run slope,SpMV,precharge power-down,6
+S5,hold,one-run slope,SpMV,precharge standby,6
+S5,hold,one-run slope,SpMV,self-refresh,6
+S5,hold,race,GEMM-AI,active standby,12
+S5,hold,race,SpMV,active standby,6
+S5,strict,default,GEMM-AI,active standby,12
+S5,strict,default,GEMM-AI,none,12
+S5,strict,default,GEMM-AI,precharge power-down,12
+S5,strict,default,GEMM-AI,precharge standby,12
+S5,strict,default,GEMM-AI,self-refresh,12
+S5,strict,default,SpMV,active standby,6
+S5,strict,default,SpMV,none,6
+S5,strict,default,SpMV,precharge power-down,6
+S5,strict,default,SpMV,precharge standby,6
+S5,strict,default,SpMV,self-refresh,6
+S5,strict,one-run slope,GEMM-AI,active standby,12
+S5,strict,one-run slope,SpMV,precharge power-down,6
+S5,strict,one-run slope,SpMV,precharge standby,6
+S5,strict,one-run slope,SpMV,self-refresh,6
+S5,strict,race,GEMM-AI,active standby,12
+S5,strict,race,SpMV,active standby,6
+main,common,default,GEMM-AI,none,6
+main,common,default,GEMM-AI,precharge power-down,6
+main,common,default,GEMM-AI,precharge standby,6
+main,common,default,GEMM-AI,self-refresh,6
+main,common,default,GROMACS,none,11
+main,common,default,GROMACS,precharge power-down,11
+main,common,default,GROMACS,precharge standby,11
+main,common,default,GROMACS,self-refresh,11
+main,common,default,SpMV,none,12
+main,common,default,SpMV,precharge power-down,12
+main,common,default,SpMV,precharge standby,12
+main,common,default,SpMV,self-refresh,12
+main,common,one-run slope,GEMM-AI,active standby,1
+main,common,one-run slope,SpMV,active standby,6
+main,common,race,GEMM-AI,active standby,6
+main,common,race,GROMACS,active standby,11
+main,common,race,SpMV,active standby,12
+main,full,default,GEMM-AI,active standby,12
+main,full,default,GEMM-AI,none,12
+main,full,default,GEMM-AI,precharge power-down,12
+main,full,default,GEMM-AI,precharge standby,12
+main,full,default,GEMM-AI,self-refresh,12
+main,full,default,GROMACS,active standby,12
+main,full,default,GROMACS,none,12
+main,full,default,GROMACS,precharge power-down,12
+main,full,default,GROMACS,precharge standby,12
+main,full,default,GROMACS,self-refresh,12
+main,full,default,SpMV,active standby,12
+main,full,default,SpMV,none,12
+main,full,default,SpMV,precharge power-down,12
+main,full,default,SpMV,precharge standby,12
+main,full,default,SpMV,self-refresh,12
+main,full,one-run slope,GEMM-AI,active standby,2
+main,full,one-run slope,SpMV,active standby,6
+main,full,race,GEMM-AI,active standby,12
+main,full,race,GROMACS,active standby,12
+main,full,race,SpMV,active standby,12
+main,hold,default,GEMM-AI,none,6
+main,hold,default,GEMM-AI,precharge power-down,6
+main,hold,default,GEMM-AI,precharge standby,6
+main,hold,default,GEMM-AI,self-refresh,6
+main,hold,default,GROMACS,active standby,10
+main,hold,default,GROMACS,none,11
+main,hold,default,GROMACS,precharge power-down,11
+main,hold,default,GROMACS,precharge standby,11
+main,hold,default,GROMACS,self-refresh,11
+main,hold,default,SpMV,active standby,2
+main,hold,default,SpMV,none,12
+main,hold,default,SpMV,precharge power-down,12
+main,hold,default,SpMV,precharge standby,12
+main,hold,default,SpMV,self-refresh,12
+main,hold,idle-state heuristic,GROMACS,active standby,10
+main,hold,idle-state heuristic,SpMV,active standby,2
+main,hold,one-run intercept,GROMACS,active standby,3
+main,hold,one-run intercept,SpMV,active standby,2
+main,hold,one-run slope,GEMM-AI,active standby,1
+main,hold,one-run slope,GROMACS,active standby,10
+main,hold,one-run slope,SpMV,active standby,8
+main,hold,own fit,GROMACS,active standby,1
+main,hold,own fit,SpMV,active standby,1
+main,hold,race,GEMM-AI,active standby,6
+main,hold,race,SpMV,active standby,10
+main,hold,single-source,GROMACS,active standby,39
+main,hold,single-source,SpMV,active standby,24
+main,hold,two-run,GROMACS,active standby,1
+main,hold,two-run,SpMV,active standby,2
+main,hold,zero-run transfer,GROMACS,active standby,3
+main,hold,zero-run transfer,SpMV,active standby,2
+main,strict,default,GEMM-AI,active standby,12
+main,strict,default,GEMM-AI,none,12
+main,strict,default,GEMM-AI,precharge power-down,12
+main,strict,default,GEMM-AI,precharge standby,12
+main,strict,default,GEMM-AI,self-refresh,12
+main,strict,default,GROMACS,active standby,12
+main,strict,default,GROMACS,none,12
+main,strict,default,GROMACS,precharge power-down,12
+main,strict,default,GROMACS,precharge standby,12
+main,strict,default,GROMACS,self-refresh,12
+main,strict,default,SpMV,active standby,12
+main,strict,default,SpMV,none,12
+main,strict,default,SpMV,precharge power-down,12
+main,strict,default,SpMV,precharge standby,12
+main,strict,default,SpMV,self-refresh,12
+main,strict,one-run slope,GEMM-AI,active standby,2
+main,strict,one-run slope,SpMV,active standby,6
+main,strict,own fit,GROMACS,active standby,1
+main,strict,own fit,SpMV,active standby,1
+main,strict,race,GEMM-AI,active standby,12
+main,strict,race,GROMACS,active standby,12
+main,strict,race,SpMV,active standby,12

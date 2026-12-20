@@ -1,0 +1,393 @@
+config,window,state,constraint,best,best_is_slowest,idle_us
+main,g1_nb25,self-refresh,none,8.0,False,5749.940625
+main,g1_nb25,self-refresh,latency,8.0,False,5749.940625
+main,g1_nb25,precharge power-down,none,8.0,False,5749.940625
+main,g1_nb25,precharge power-down,latency,8.0,False,5749.940625
+main,g1_nb25,precharge standby,none,8.0,False,5749.940625
+main,g1_nb25,precharge standby,latency,8.0,False,5749.940625
+main,g1_nb25,active standby,none,100.0,True,0.0
+main,g1_nb25,active standby,latency,100.0,True,0.0
+main,g2_nb50,self-refresh,none,8.0,False,5749.905625
+main,g2_nb50,self-refresh,latency,8.0,False,5749.905625
+main,g2_nb50,precharge power-down,none,8.0,False,5749.905625
+main,g2_nb50,precharge power-down,latency,8.0,False,5749.905625
+main,g2_nb50,precharge standby,none,8.0,False,5749.905625
+main,g2_nb50,precharge standby,latency,8.0,False,5749.905625
+main,g2_nb50,active standby,none,100.0,True,0.0
+main,g2_nb50,active standby,latency,100.0,True,0.0
+main,g3_nb75,self-refresh,none,8.0,False,5749.90625
+main,g3_nb75,self-refresh,latency,8.0,False,5749.90625
+main,g3_nb75,precharge power-down,none,8.0,False,5749.90625
+main,g3_nb75,precharge power-down,latency,8.0,False,5749.90625
+main,g3_nb75,precharge standby,none,8.0,False,5749.90625
+main,g3_nb75,precharge standby,latency,8.0,False,5749.90625
+main,g3_nb75,active standby,none,100.0,True,0.0
+main,g3_nb75,active standby,latency,100.0,True,0.0
+main,g4_spread,self-refresh,none,8.0,False,5749.911875
+main,g4_spread,self-refresh,latency,9.0,False,5687.416875
+main,g4_spread,precharge power-down,none,8.0,False,5749.911875
+main,g4_spread,precharge power-down,latency,9.0,False,5687.416875
+main,g4_spread,precharge standby,none,8.0,False,5749.911875
+main,g4_spread,precharge standby,latency,9.0,False,5687.416875
+main,g4_spread,active standby,none,100.0,True,0.0
+main,g4_spread,active standby,latency,100.0,True,0.0
+main,g5_fft,self-refresh,none,8.0,False,5749.883125
+main,g5_fft,self-refresh,latency,25.0,False,4687.448125
+main,g5_fft,precharge power-down,none,8.0,False,5749.883125
+main,g5_fft,precharge power-down,latency,25.0,False,4687.448125
+main,g5_fft,precharge standby,none,8.0,False,5749.883125
+main,g5_fft,precharge standby,latency,25.0,False,4687.448125
+main,g5_fft,active standby,none,100.0,True,0.0
+main,g5_fft,active standby,latency,100.0,True,0.0
+main,g6_gather,self-refresh,none,8.0,False,5749.948125
+main,g6_gather,self-refresh,latency,8.0,False,5749.948125
+main,g6_gather,precharge power-down,none,8.0,False,5749.948125
+main,g6_gather,precharge power-down,latency,8.0,False,5749.948125
+main,g6_gather,precharge standby,none,8.0,False,5749.948125
+main,g6_gather,precharge standby,latency,8.0,False,5749.948125
+main,g6_gather,active standby,none,100.0,True,0.0
+main,g6_gather,active standby,latency,100.0,True,0.0
+main,sp48_rand25,self-refresh,none,6.0,False,5874.884375000001
+main,sp48_rand25,self-refresh,latency,9.0,False,5687.429375
+main,sp48_rand25,precharge power-down,none,6.0,False,5874.884375000001
+main,sp48_rand25,precharge power-down,latency,9.0,False,5687.429375
+main,sp48_rand25,precharge standby,none,6.0,False,5874.884375000001
+main,sp48_rand25,precharge standby,latency,9.0,False,5687.429375
+main,sp48_rand25,active standby,none,100.0,True,0.0
+main,sp48_rand25,active standby,latency,100.0,True,0.0
+main,sp48_rand50,self-refresh,none,6.0,False,5874.91125
+main,sp48_rand50,self-refresh,latency,9.0,False,5687.41
+main,sp48_rand50,precharge power-down,none,6.0,False,5874.91125
+main,sp48_rand50,precharge power-down,latency,9.0,False,5687.41
+main,sp48_rand50,precharge standby,none,6.0,False,5874.91125
+main,sp48_rand50,precharge standby,latency,9.0,False,5687.41
+main,sp48_rand50,active standby,none,100.0,True,0.0
+main,sp48_rand50,active standby,latency,100.0,True,0.0
+main,sp48_rand75,self-refresh,none,6.0,False,5874.859375
+main,sp48_rand75,self-refresh,latency,9.0,False,5687.408125
+main,sp48_rand75,precharge power-down,none,6.0,False,5874.859375
+main,sp48_rand75,precharge power-down,latency,9.0,False,5687.408125
+main,sp48_rand75,precharge standby,none,6.0,False,5874.859375
+main,sp48_rand75,precharge standby,latency,9.0,False,5687.408125
+main,sp48_rand75,active standby,none,100.0,True,0.0
+main,sp48_rand75,active standby,latency,100.0,True,0.0
+main,sp48_sten25,self-refresh,none,6.0,False,5874.915
+main,sp48_sten25,self-refresh,latency,8.0,False,5749.9375
+main,sp48_sten25,precharge power-down,none,6.0,False,5874.915
+main,sp48_sten25,precharge power-down,latency,8.0,False,5749.9375
+main,sp48_sten25,precharge standby,none,6.0,False,5874.915
+main,sp48_sten25,precharge standby,latency,8.0,False,5749.9375
+main,sp48_sten25,active standby,none,100.0,True,0.0
+main,sp48_sten25,active standby,latency,100.0,True,0.0
+main,sp48_sten50,self-refresh,none,6.0,False,5874.806875
+main,sp48_sten50,self-refresh,latency,9.0,False,5687.413125
+main,sp48_sten50,precharge power-down,none,6.0,False,5874.806875
+main,sp48_sten50,precharge power-down,latency,9.0,False,5687.413125
+main,sp48_sten50,precharge standby,none,6.0,False,5874.806875
+main,sp48_sten50,precharge standby,latency,9.0,False,5687.413125
+main,sp48_sten50,active standby,none,100.0,True,0.0
+main,sp48_sten50,active standby,latency,100.0,True,0.0
+main,sp48_sten75,self-refresh,none,6.0,False,5874.925
+main,sp48_sten75,self-refresh,latency,9.0,False,5687.46
+main,sp48_sten75,precharge power-down,none,6.0,False,5874.925
+main,sp48_sten75,precharge power-down,latency,9.0,False,5687.46
+main,sp48_sten75,precharge standby,none,6.0,False,5874.925
+main,sp48_sten75,precharge standby,latency,9.0,False,5687.46
+main,sp48_sten75,active standby,none,100.0,True,0.0
+main,sp48_sten75,active standby,latency,100.0,True,0.0
+main,w1_q,self-refresh,none,6.0,False,5874.854375
+main,w1_q,self-refresh,latency,12.0,False,5499.931250000001
+main,w1_q,precharge power-down,none,6.0,False,5874.854375
+main,w1_q,precharge power-down,latency,12.0,False,5499.931250000001
+main,w1_q,precharge standby,none,6.0,False,5874.854375
+main,w1_q,precharge standby,latency,12.0,False,5499.931250000001
+main,w1_q,active standby,none,100.0,True,0.0
+main,w1_q,active standby,latency,100.0,True,0.0
+main,w2_k,self-refresh,none,6.0,False,5874.949375
+main,w2_k,self-refresh,latency,12.0,False,5499.931250000001
+main,w2_k,precharge power-down,none,6.0,False,5874.949375
+main,w2_k,precharge power-down,latency,12.0,False,5499.931250000001
+main,w2_k,precharge standby,none,6.0,False,5874.949375
+main,w2_k,precharge standby,latency,12.0,False,5499.931250000001
+main,w2_k,active standby,none,100.0,True,0.0
+main,w2_k,active standby,latency,100.0,True,0.0
+main,w3_v,self-refresh,none,6.0,False,5874.854375
+main,w3_v,self-refresh,latency,12.0,False,5499.931250000001
+main,w3_v,precharge power-down,none,6.0,False,5874.854375
+main,w3_v,precharge power-down,latency,12.0,False,5499.931250000001
+main,w3_v,precharge standby,none,6.0,False,5874.854375
+main,w3_v,precharge standby,latency,12.0,False,5499.931250000001
+main,w3_v,active standby,none,100.0,True,0.0
+main,w3_v,active standby,latency,100.0,True,0.0
+main,w4_o,self-refresh,none,6.0,False,5874.97
+main,w4_o,self-refresh,latency,12.0,False,5499.945
+main,w4_o,precharge power-down,none,6.0,False,5874.97
+main,w4_o,precharge power-down,latency,12.0,False,5499.945
+main,w4_o,precharge standby,none,6.0,False,5874.97
+main,w4_o,precharge standby,latency,12.0,False,5499.945
+main,w4_o,active standby,none,100.0,True,0.0
+main,w4_o,active standby,latency,100.0,True,0.0
+main,w5_ff1,self-refresh,none,6.0,False,5814.168125
+main,w5_ff1,self-refresh,latency,12.0,False,5499.900000000001
+main,w5_ff1,precharge power-down,none,6.0,False,5814.168125
+main,w5_ff1,precharge power-down,latency,12.0,False,5499.900000000001
+main,w5_ff1,precharge standby,none,6.0,False,5814.168125
+main,w5_ff1,precharge standby,latency,12.0,False,5499.900000000001
+main,w5_ff1,active standby,none,100.0,True,0.0
+main,w5_ff1,active standby,latency,100.0,True,0.0
+main,w6_ff2,self-refresh,none,6.0,False,5874.510625
+main,w6_ff2,self-refresh,latency,12.0,False,5499.92625
+main,w6_ff2,precharge power-down,none,6.0,False,5874.510625
+main,w6_ff2,precharge power-down,latency,12.0,False,5499.92625
+main,w6_ff2,precharge standby,none,6.0,False,5874.510625
+main,w6_ff2,precharge standby,latency,12.0,False,5499.92625
+main,w6_ff2,active standby,none,100.0,True,0.0
+main,w6_ff2,active standby,latency,100.0,True,0.0
+S3,cf_attn,self-refresh,none,6.0,False,5872.3225
+S3,cf_attn,self-refresh,latency,25.0,False,4687.460625
+S3,cf_attn,precharge power-down,none,6.0,False,5872.3225
+S3,cf_attn,precharge power-down,latency,25.0,False,4687.460625
+S3,cf_attn,precharge standby,none,6.0,False,5872.3225
+S3,cf_attn,precharge standby,latency,25.0,False,4687.460625
+S3,cf_attn,active standby,none,100.0,True,0.0
+S3,cf_attn,active standby,latency,100.0,True,0.0
+S3,cf_ff1_25,self-refresh,none,6.0,False,5874.605625
+S3,cf_ff1_25,self-refresh,latency,8.0,False,5749.82875
+S3,cf_ff1_25,precharge power-down,none,6.0,False,5874.605625
+S3,cf_ff1_25,precharge power-down,latency,8.0,False,5749.82875
+S3,cf_ff1_25,precharge standby,none,6.0,False,5874.605625
+S3,cf_ff1_25,precharge standby,latency,8.0,False,5749.82875
+S3,cf_ff1_25,active standby,none,100.0,True,0.0
+S3,cf_ff1_25,active standby,latency,100.0,True,0.0
+S3,cf_ff1_50,self-refresh,none,6.0,False,5874.53875
+S3,cf_ff1_50,self-refresh,latency,8.0,False,5749.844375
+S3,cf_ff1_50,precharge power-down,none,6.0,False,5874.53875
+S3,cf_ff1_50,precharge power-down,latency,8.0,False,5749.844375
+S3,cf_ff1_50,precharge standby,none,6.0,False,5874.53875
+S3,cf_ff1_50,precharge standby,latency,8.0,False,5749.844375
+S3,cf_ff1_50,active standby,none,100.0,True,0.0
+S3,cf_ff1_50,active standby,latency,100.0,True,0.0
+S3,cf_ff1_75,self-refresh,none,6.0,False,5874.56875
+S3,cf_ff1_75,self-refresh,latency,8.0,False,5749.755625
+S3,cf_ff1_75,precharge power-down,none,6.0,False,5874.56875
+S3,cf_ff1_75,precharge power-down,latency,8.0,False,5749.755625
+S3,cf_ff1_75,precharge standby,none,6.0,False,5874.56875
+S3,cf_ff1_75,precharge standby,latency,8.0,False,5749.755625
+S3,cf_ff1_75,active standby,none,100.0,True,0.0
+S3,cf_ff1_75,active standby,latency,100.0,True,0.0
+S3,cf_ff2_25,self-refresh,none,6.0,False,5874.87125
+S3,cf_ff2_25,self-refresh,latency,25.0,False,4687.453125
+S3,cf_ff2_25,precharge power-down,none,6.0,False,5874.87125
+S3,cf_ff2_25,precharge power-down,latency,25.0,False,4687.453125
+S3,cf_ff2_25,precharge standby,none,6.0,False,5874.87125
+S3,cf_ff2_25,precharge standby,latency,25.0,False,4687.453125
+S3,cf_ff2_25,active standby,none,100.0,True,0.0
+S3,cf_ff2_25,active standby,latency,100.0,True,0.0
+S3,cf_ff2_50,self-refresh,none,6.0,False,5874.8931250000005
+S3,cf_ff2_50,self-refresh,latency,25.0,False,4687.439375
+S3,cf_ff2_50,precharge power-down,none,6.0,False,5874.8931250000005
+S3,cf_ff2_50,precharge power-down,latency,25.0,False,4687.439375
+S3,cf_ff2_50,precharge standby,none,6.0,False,5874.8931250000005
+S3,cf_ff2_50,precharge standby,latency,25.0,False,4687.439375
+S3,cf_ff2_50,active standby,none,100.0,True,0.0
+S3,cf_ff2_50,active standby,latency,100.0,True,0.0
+S3,cf_ff2_75,self-refresh,none,6.0,False,5874.814375
+S3,cf_ff2_75,self-refresh,latency,25.0,False,4687.4225
+S3,cf_ff2_75,precharge power-down,none,6.0,False,5874.814375
+S3,cf_ff2_75,precharge power-down,latency,25.0,False,4687.4225
+S3,cf_ff2_75,precharge standby,none,6.0,False,5874.814375
+S3,cf_ff2_75,precharge standby,latency,25.0,False,4687.4225
+S3,cf_ff2_75,active standby,none,100.0,True,0.0
+S3,cf_ff2_75,active standby,latency,100.0,True,0.0
+S3,cf_rand25,self-refresh,none,6.0,False,5874.7681250000005
+S3,cf_rand25,self-refresh,latency,9.0,False,5687.42125
+S3,cf_rand25,precharge power-down,none,6.0,False,5874.7681250000005
+S3,cf_rand25,precharge power-down,latency,9.0,False,5687.42125
+S3,cf_rand25,precharge standby,none,6.0,False,5874.7681250000005
+S3,cf_rand25,precharge standby,latency,9.0,False,5687.42125
+S3,cf_rand25,active standby,none,100.0,True,0.0
+S3,cf_rand25,active standby,latency,100.0,True,0.0
+S3,cf_rand50,self-refresh,none,6.0,False,5874.579375
+S3,cf_rand50,self-refresh,latency,9.0,False,5687.3931250000005
+S3,cf_rand50,precharge power-down,none,6.0,False,5874.579375
+S3,cf_rand50,precharge power-down,latency,9.0,False,5687.3931250000005
+S3,cf_rand50,precharge standby,none,6.0,False,5874.579375
+S3,cf_rand50,precharge standby,latency,9.0,False,5687.3931250000005
+S3,cf_rand50,active standby,none,100.0,True,0.0
+S3,cf_rand50,active standby,latency,100.0,True,0.0
+S3,cf_rand75,self-refresh,none,6.0,False,5874.49875
+S3,cf_rand75,self-refresh,latency,9.0,False,5687.3150000000005
+S3,cf_rand75,precharge power-down,none,6.0,False,5874.49875
+S3,cf_rand75,precharge power-down,latency,9.0,False,5687.3150000000005
+S3,cf_rand75,precharge standby,none,6.0,False,5874.49875
+S3,cf_rand75,precharge standby,latency,9.0,False,5687.3150000000005
+S3,cf_rand75,active standby,none,100.0,True,0.0
+S3,cf_rand75,active standby,latency,100.0,True,0.0
+S3,cf_sten25,self-refresh,none,6.0,False,5874.729375
+S3,cf_sten25,self-refresh,latency,10.0,False,5624.93625
+S3,cf_sten25,precharge power-down,none,6.0,False,5874.729375
+S3,cf_sten25,precharge power-down,latency,10.0,False,5624.93625
+S3,cf_sten25,precharge standby,none,6.0,False,5874.729375
+S3,cf_sten25,precharge standby,latency,10.0,False,5624.93625
+S3,cf_sten25,active standby,none,100.0,True,0.0
+S3,cf_sten25,active standby,latency,100.0,True,0.0
+S3,cf_sten50,self-refresh,none,6.0,False,5874.484375
+S3,cf_sten50,self-refresh,latency,12.0,False,5499.90625
+S3,cf_sten50,precharge power-down,none,6.0,False,5874.484375
+S3,cf_sten50,precharge power-down,latency,12.0,False,5499.90625
+S3,cf_sten50,precharge standby,none,6.0,False,5874.484375
+S3,cf_sten50,precharge standby,latency,12.0,False,5499.90625
+S3,cf_sten50,active standby,none,100.0,True,0.0
+S3,cf_sten50,active standby,latency,100.0,True,0.0
+S3,cf_sten75,self-refresh,none,6.0,False,5874.82625
+S3,cf_sten75,self-refresh,latency,12.0,False,5499.945
+S3,cf_sten75,precharge power-down,none,6.0,False,5874.82625
+S3,cf_sten75,precharge power-down,latency,12.0,False,5499.945
+S3,cf_sten75,precharge standby,none,6.0,False,5874.82625
+S3,cf_sten75,precharge standby,latency,12.0,False,5499.945
+S3,cf_sten75,active standby,none,100.0,True,0.0
+S3,cf_sten75,active standby,latency,100.0,True,0.0
+S4,sp_sten25,self-refresh,none,1.5,False,1467.710625
+S4,sp_sten25,self-refresh,latency,3.0,False,1374.766875
+S4,sp_sten25,precharge power-down,none,1.5,False,1467.710625
+S4,sp_sten25,precharge power-down,latency,3.0,False,1374.766875
+S4,sp_sten25,precharge standby,none,1.5,False,1467.710625
+S4,sp_sten25,precharge standby,latency,3.0,False,1374.766875
+S4,sp_sten25,active standby,none,25.0,True,0.0
+S4,sp_sten25,active standby,latency,25.0,True,0.0
+S4,sp_sten50,self-refresh,none,1.75,False,1452.1200000000001
+S4,sp_sten50,self-refresh,latency,3.0,False,1374.810625
+S4,sp_sten50,precharge power-down,none,1.75,False,1452.1200000000001
+S4,sp_sten50,precharge power-down,latency,3.0,False,1374.810625
+S4,sp_sten50,precharge standby,none,1.75,False,1452.1200000000001
+S4,sp_sten50,precharge standby,latency,3.0,False,1374.810625
+S4,sp_sten50,active standby,none,25.0,True,0.0
+S4,sp_sten50,active standby,latency,25.0,True,0.0
+S4,sp_sten75,self-refresh,none,1.75,False,1452.716875
+S4,sp_sten75,self-refresh,latency,3.0,False,1374.7350000000001
+S4,sp_sten75,precharge power-down,none,1.75,False,1452.716875
+S4,sp_sten75,precharge power-down,latency,3.0,False,1374.7350000000001
+S4,sp_sten75,precharge standby,none,1.75,False,1452.716875
+S4,sp_sten75,precharge standby,latency,3.0,False,1374.7350000000001
+S4,sp_sten75,active standby,none,25.0,True,0.0
+S4,sp_sten75,active standby,latency,25.0,True,0.0
+S4,w1_q,self-refresh,none,3.0,False,1374.786875
+S4,w1_q,self-refresh,latency,4.0,False,1312.361875
+S4,w1_q,precharge power-down,none,3.0,False,1374.786875
+S4,w1_q,precharge power-down,latency,4.0,False,1312.361875
+S4,w1_q,precharge standby,none,3.0,False,1374.786875
+S4,w1_q,precharge standby,latency,4.0,False,1312.361875
+S4,w1_q,active standby,none,25.0,True,0.0
+S4,w1_q,active standby,latency,25.0,True,0.0
+S4,w2_k,self-refresh,none,3.0,False,1374.779375
+S4,w2_k,self-refresh,latency,4.0,False,1312.361875
+S4,w2_k,precharge power-down,none,3.0,False,1374.779375
+S4,w2_k,precharge power-down,latency,4.0,False,1312.361875
+S4,w2_k,precharge standby,none,3.0,False,1374.779375
+S4,w2_k,precharge standby,latency,4.0,False,1312.361875
+S4,w2_k,active standby,none,25.0,True,0.0
+S4,w2_k,active standby,latency,25.0,True,0.0
+S4,w3_v,self-refresh,none,3.0,False,1374.784375
+S4,w3_v,self-refresh,latency,4.0,False,1312.361875
+S4,w3_v,precharge power-down,none,3.0,False,1374.784375
+S4,w3_v,precharge power-down,latency,4.0,False,1312.361875
+S4,w3_v,precharge standby,none,3.0,False,1374.784375
+S4,w3_v,precharge standby,latency,4.0,False,1312.361875
+S4,w3_v,active standby,none,25.0,True,0.0
+S4,w3_v,active standby,latency,25.0,True,0.0
+S4,w4_o,self-refresh,none,3.0,False,1374.9281250000001
+S4,w4_o,self-refresh,latency,4.0,False,1312.486875
+S4,w4_o,precharge power-down,none,3.0,False,1374.9281250000001
+S4,w4_o,precharge power-down,latency,4.0,False,1312.486875
+S4,w4_o,precharge standby,none,3.0,False,1374.9281250000001
+S4,w4_o,precharge standby,latency,4.0,False,1312.486875
+S4,w4_o,active standby,none,25.0,True,0.0
+S4,w4_o,active standby,latency,25.0,True,0.0
+S4,w5_ff1,self-refresh,none,3.0,False,1374.648125
+S4,w5_ff1,self-refresh,latency,6.25,False,1171.85375
+S4,w5_ff1,precharge power-down,none,3.0,False,1374.648125
+S4,w5_ff1,precharge power-down,latency,6.25,False,1171.85375
+S4,w5_ff1,precharge standby,none,3.0,False,1374.648125
+S4,w5_ff1,precharge standby,latency,6.25,False,1171.85375
+S4,w5_ff1,active standby,none,25.0,True,0.0
+S4,w5_ff1,active standby,latency,25.0,True,0.0
+S4,w6_ff2,self-refresh,none,3.0,False,1374.806875
+S4,w6_ff2,self-refresh,latency,6.25,False,1171.86375
+S4,w6_ff2,precharge power-down,none,3.0,False,1374.806875
+S4,w6_ff2,precharge power-down,latency,6.25,False,1171.86375
+S4,w6_ff2,precharge standby,none,3.0,False,1374.806875
+S4,w6_ff2,precharge standby,latency,6.25,False,1171.86375
+S4,w6_ff2,active standby,none,25.0,True,0.0
+S4,w6_ff2,active standby,latency,25.0,True,0.0
+S5,sp_sten25,self-refresh,none,1.4,False,1109.983
+S5,sp_sten25,self-refresh,latency,1.4,False,1109.983
+S5,sp_sten25,precharge power-down,none,1.4,False,1109.983
+S5,sp_sten25,precharge power-down,latency,1.4,False,1109.983
+S5,sp_sten25,precharge standby,none,1.4,False,1109.983
+S5,sp_sten25,precharge standby,latency,1.4,False,1109.983
+S5,sp_sten25,active standby,none,12.5,True,0.0
+S5,sp_sten25,active standby,latency,12.5,True,0.0
+S5,sp_sten50,self-refresh,none,1.4,False,1109.9850000000001
+S5,sp_sten50,self-refresh,latency,1.4,False,1109.9850000000001
+S5,sp_sten50,precharge power-down,none,1.4,False,1109.9850000000001
+S5,sp_sten50,precharge power-down,latency,1.4,False,1109.9850000000001
+S5,sp_sten50,precharge standby,none,1.4,False,1109.9850000000001
+S5,sp_sten50,precharge standby,latency,1.4,False,1109.9850000000001
+S5,sp_sten50,active standby,none,12.5,True,0.0
+S5,sp_sten50,active standby,latency,12.5,True,0.0
+S5,sp_sten75,self-refresh,none,1.4,False,1109.989
+S5,sp_sten75,self-refresh,latency,1.4,False,1109.989
+S5,sp_sten75,precharge power-down,none,1.4,False,1109.989
+S5,sp_sten75,precharge power-down,latency,1.4,False,1109.989
+S5,sp_sten75,precharge standby,none,1.4,False,1109.989
+S5,sp_sten75,precharge standby,latency,1.4,False,1109.989
+S5,sp_sten75,active standby,none,12.5,True,0.0
+S5,sp_sten75,active standby,latency,12.5,True,0.0
+S5,w1_q,self-refresh,none,1.4,False,1109.887
+S5,w1_q,self-refresh,latency,2.25,False,1024.986
+S5,w1_q,precharge power-down,none,1.4,False,1109.887
+S5,w1_q,precharge power-down,latency,2.25,False,1024.986
+S5,w1_q,precharge standby,none,1.4,False,1109.887
+S5,w1_q,precharge standby,latency,2.25,False,1024.986
+S5,w1_q,active standby,none,12.5,True,0.0
+S5,w1_q,active standby,latency,12.5,True,0.0
+S5,w2_k,self-refresh,none,1.4,False,1109.885
+S5,w2_k,self-refresh,latency,2.25,False,1024.986
+S5,w2_k,precharge power-down,none,1.4,False,1109.885
+S5,w2_k,precharge power-down,latency,2.25,False,1024.986
+S5,w2_k,precharge standby,none,1.4,False,1109.885
+S5,w2_k,precharge standby,latency,2.25,False,1024.986
+S5,w2_k,active standby,none,12.5,True,0.0
+S5,w2_k,active standby,latency,12.5,True,0.0
+S5,w3_v,self-refresh,none,1.4,False,1109.884
+S5,w3_v,self-refresh,latency,2.25,False,1024.98
+S5,w3_v,precharge power-down,none,1.4,False,1109.884
+S5,w3_v,precharge power-down,latency,2.25,False,1024.98
+S5,w3_v,precharge standby,none,1.4,False,1109.884
+S5,w3_v,precharge standby,latency,2.25,False,1024.98
+S5,w3_v,active standby,none,12.5,True,0.0
+S5,w3_v,active standby,latency,12.5,True,0.0
+S5,w4_o,self-refresh,none,1.4,False,1109.885
+S5,w4_o,self-refresh,latency,2.25,False,1024.986
+S5,w4_o,precharge power-down,none,1.4,False,1109.885
+S5,w4_o,precharge power-down,latency,2.25,False,1024.986
+S5,w4_o,precharge standby,none,1.4,False,1109.885
+S5,w4_o,precharge standby,latency,2.25,False,1024.986
+S5,w4_o,active standby,none,12.5,True,0.0
+S5,w4_o,active standby,latency,12.5,True,0.0
+S5,w5_ff1,self-refresh,none,2.0,False,1046.332
+S5,w5_ff1,self-refresh,latency,2.5,False,999.717
+S5,w5_ff1,precharge power-down,none,2.0,False,1046.332
+S5,w5_ff1,precharge power-down,latency,2.5,False,999.717
+S5,w5_ff1,precharge standby,none,2.0,False,1046.332
+S5,w5_ff1,precharge standby,latency,2.5,False,999.717
+S5,w5_ff1,active standby,none,12.5,True,0.0
+S5,w5_ff1,active standby,latency,12.5,True,0.0
+S5,w6_ff2,self-refresh,none,1.4,False,1109.982
+S5,w6_ff2,self-refresh,latency,1.4,False,1109.982
+S5,w6_ff2,precharge power-down,none,1.4,False,1109.982
+S5,w6_ff2,precharge power-down,latency,1.4,False,1109.982
+S5,w6_ff2,precharge standby,none,1.4,False,1109.982
+S5,w6_ff2,precharge standby,latency,1.4,False,1109.982
+S5,w6_ff2,active standby,none,12.5,True,0.0
+S5,w6_ff2,active standby,latency,12.5,True,0.0

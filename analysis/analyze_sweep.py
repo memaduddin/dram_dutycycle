@@ -23,7 +23,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "results")
 RUNS = os.path.join(RES, "runs")
 TRAIN, HOLD, EXTRA = [100, 50, 25, 12, 6], [10, 9, 8, 7], [200, 5]
-KERNEL = ["w1_q", "w2_k", "w3_v", "w4_o", "w5_ff1", "w6_ff2"]
+# Windows compared at each stride; DUTYCYCLE_WINDOWS (comma-separated) overrides,
+# for example for the GROMACS sweep (gromacs/README.md).
+KERNEL = os.environ.get("DUTYCYCLE_WINDOWS", "w1_q,w2_k,w3_v,w4_o,w5_ff1,w6_ff2").split(",")
 # Bounds on the time-proportional energy per cycle (simulator units), from the
 # DDR4_8Gb_x8_3200.ini currents: two ranks of eight devices, VDD 1.2 V,
 # IDD2N 37 mA (precharge standby), IDD3N 52 mA (active standby), refresh

@@ -1,0 +1,20 @@
+== GROMACS
+g1_nb25      per request  a= 3891.0 b= 1165.5 inside=True  held MAPE 0.42% max 0.55%  s200 0.87%  s5 2.18%
+g1_nb25      per command  a= 4474.3 b= 1160.5 inside=True  held MAPE 0.03% max 0.05%  s200 0.54%  s5 0.10%
+g2_nb50      per request  a= 4004.4 b= 1164.4 inside=True  held MAPE 0.70% max 0.89%  s200 1.54%  s5 3.14%
+g2_nb50      per command  a= 4696.0 b= 1157.0 inside=True  held MAPE 0.02% max 0.05%  s200 1.03%  s5 0.40%
+g3_nb75      per request  a= 4083.8 b= 1169.2 inside=False held MAPE 0.97% max 1.10%  s200 1.76%  s5 3.97%
+g3_nb75      per command  a= 5011.5 b= 1157.3 inside=True  held MAPE 0.09% max 0.14%  s200 0.97%  s5 0.96%
+g4_spread    per request  a= 4144.0 b= 1157.1 inside=True  held MAPE 0.88% max 1.01%  s200 3.01%  s5 3.04%
+g4_spread    per command  a= 4467.1 b= 1150.0 inside=True  held MAPE 0.09% max 0.17%  s200 2.52%  s5 0.39%
+g5_fft       per request  a= 3572.5 b= 1152.2 inside=True  held MAPE 2.25% max 2.77%  s200 3.70%  s5 3.42%
+g5_fft       per command  a= 4534.3 b= 1129.6 inside=True  held MAPE 0.24% max 0.35%  s200 2.10%  s5 0.73%
+g6_gather    per request  a= 4256.2 b= 1174.8 inside=False held MAPE 1.08% max 1.81%  s200 3.35%  s5 5.03%
+g6_gather    per command  a= 5015.9 b= 1160.5 inside=True  held MAPE 0.25% max 0.42%  s200 2.36%  s5 1.10%
+g2_nb50_1M   per request  a= 4001.7 b= 1165.8 inside=True  held MAPE 0.90% max 1.12%  s200 1.77%  s5 3.44%
+g2_nb50_1M   per command  a= 4745.2 b= 1157.0 inside=True  held MAPE 0.07% max 0.11%  s200 1.17%  s5 0.50%
+== GEMM-AI
+w1_q         per request  a= 5512.3 b= 1133.4 inside=True  held MAPE 0.13% max 0.25%  s200 2.58%  s5 0.53%
+w1_q         per command  a= 5512.3 b= 1133.4 inside=True  held MAPE 0.13% max 0.25%  s200 2.58%  s5 0.53%
+w5_ff1       per request  a= 7959.3 b= 1151.6 inside=True  held MAPE 0.03% max 0.06%  s200 1.10%  s5 0.10%
+w5_ff1       per command  a= 7959.3 b= 1151.6 inside=True  held MAPE 0.03% max 0.06%  s200 1.10%  s5 0.10%

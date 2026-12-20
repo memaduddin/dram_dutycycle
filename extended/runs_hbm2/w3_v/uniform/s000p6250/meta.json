@@ -1,0 +1,9 @@
+{
+ "window": "w3_v",
+ "arrival": "uniform",
+ "stride": 0.625,
+ "records": 100000,
+ "config": "HBM2_8Gb_x128.ini",
+ "returncode": 0,
+ "stderr_tail": ""
+}

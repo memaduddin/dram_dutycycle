@@ -1,0 +1,9 @@
+{
+ "window": "cf_attn",
+ "arrival": "uniform",
+ "stride": 100.0,
+ "records": 100000,
+ "config": "DDR4_8Gb_x8_3200.ini",
+ "returncode": 0,
+ "stderr_tail": ""
+}

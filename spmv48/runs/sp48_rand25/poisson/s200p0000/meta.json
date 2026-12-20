@@ -1,0 +1,11 @@
+{
+ "window": "sp48_rand25",
+ "arrival": "poisson",
+ "stride": 200.0,
+ "seed": 24200,
+ "records": 100000,
+ "converter": "convert_poisson.py sp48_rand25.pin.gz 200 24200",
+ "config": "DDR4_8Gb_x8_3200.ini",
+ "returncode": 0,
+ "stderr_tail": ""
+}

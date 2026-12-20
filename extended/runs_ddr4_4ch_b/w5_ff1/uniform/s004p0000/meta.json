@@ -1,0 +1,9 @@
+{
+ "window": "w5_ff1",
+ "arrival": "uniform",
+ "stride": 4.0,
+ "records": 100000,
+ "config": "DDR4_8Gb_x8_3200_4ch.ini",
+ "returncode": 0,
+ "stderr_tail": ""
+}

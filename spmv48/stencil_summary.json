@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "instructions": 23537285,
+  "records_total": 9644209,
+  "reads_total": 9406124,
+  "writes_total": 238085,
+  "modify_ops": 1388,
+  "gemm_calls": 1,
+  "per_call": [{"call": 1, "records": 9364014, "reads": 9253420, "writes": 110594}],
+  "windows": [{"call": 1, "offset": 0, "length": 1000000000, "written": 9364014}]
+}

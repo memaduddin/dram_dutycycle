@@ -1,0 +1,9 @@
+{
+ "window": "w6_ff2",
+ "arrival": "uniform",
+ "stride": 2.25,
+ "records": 100000,
+ "config": "HBM2_8Gb_x128.ini",
+ "returncode": 0,
+ "stderr_tail": ""
+}

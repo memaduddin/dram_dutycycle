@@ -15,6 +15,10 @@ SIM         := build/bin/dramsim3main
 
 all: simulator test sweep compare
 
+# Every analysis output of the paper, from the stored simulator outputs (about five minutes).
+paper:
+	bash paper_analysis/reproduce.sh
+
 simulator: $(SIM)
 
 $(SIM): simulator/fixedwork.patch simulator/DRAMSIM3_COMMIT simulator/build_dramsim3.sh

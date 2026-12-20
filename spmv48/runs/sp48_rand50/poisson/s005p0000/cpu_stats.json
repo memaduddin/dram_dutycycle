@@ -1,0 +1,19 @@
+{
+  "added_reads": 98819,
+  "added_writes": 1181,
+  "done_reads": 98819,
+  "done_writes": 1181,
+  "trace_exhausted": true,
+  "memory_idle": true,
+  "final_cycle": 537495,
+  "first_trace_cycle": 0,
+  "last_trace_cycle": 497760,
+  "stall_cycles": 431027,
+  "rw_fallbacks": 0,
+  "read_lat_from_arrival_count": 98819,
+  "read_lat_from_arrival_mean": 22103.2,
+  "read_lat_from_arrival_p50": 24742,
+  "read_lat_from_arrival_p95": 37536,
+  "read_lat_from_arrival_p99": 39927,
+  "read_lat_from_arrival_max": 44370
+}

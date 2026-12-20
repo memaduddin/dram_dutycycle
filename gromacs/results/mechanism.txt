@@ -1,0 +1,43 @@
+
+== GROMACS
+A. slope decomposition (fitted strides, relative-error weights): b_total = b_command + b_time
+  g1_nb25      b=  1160.5  b_cmd=    5.7  b_time=  1154.9   commands per request s100 0.917 to s6 0.870
+  g2_nb50      b=  1157.0  b_cmd=    4.7  b_time=  1152.2   commands per request s100 0.917 to s6 0.852
+  g2_nb50_1M   b=  1157.0  b_cmd=    5.4  b_time=  1151.7   commands per request s100 0.917 to s6 0.842
+  g3_nb75      b=  1157.3  b_cmd=    4.9  b_time=  1152.4   commands per request s100 0.917 to s6 0.817
+  g4_spread    b=  1150.0  b_cmd=    5.4  b_time=  1144.7   commands per request s100 0.989 to s6 0.926
+  g5_fft       b=  1129.6  b_cmd=    4.2  b_time=  1125.4   commands per request s100 0.982 to s6 0.789
+  g6_gather    b=  1160.5  b_cmd=   13.9  b_time=  1146.6   commands per request s100 0.959 to s6 0.847
+B. reads without a read command, against reads completed at latency 1
+  g1_nb25      s200: gap   4212 lat1   4212  s50: gap   4473 lat1   4376  s6: gap   7755 lat1   5906
+  g2_nb50      s200: gap   4208 lat1   4208  s50: gap   4537 lat1   4436  s6: gap   8908 lat1   6905
+  g2_nb50_1M   s200: gap  42141 lat1  42141  s50: gap  45017 lat1  43995  s6: gap  94575 lat1  72558
+  g3_nb75      s200: gap   4240 lat1   4240  s50: gap   4529 lat1   4409  s6: gap  11556 lat1   7666
+  g4_spread    s200: gap   1023 lat1   1023  s50: gap   1081 lat1   1078  s6: gap   7331 lat1   1293
+  g5_fft       s200: gap   1338 lat1   1146  s50: gap   2126 lat1   1195  s6: gap  20990 lat1   2061
+  g6_gather    s200: gap   3074 lat1   3074  s50: gap   3528 lat1   3256  s6: gap  13009 lat1   6966
+C. refit on strides 100, 50, 25, 12 (stock-equivalent); held out 10, 9, 8; extrapolated 200
+  g1_nb25      a= 4501.0 b= 1159.8 held-out MAPE 0.09% max 0.12%  stride 200 0.50%
+  g2_nb50      a= 4737.2 b= 1155.9 held-out MAPE 0.16% max 0.21%  stride 200 0.96%
+  g2_nb50_1M   a= 4818.3 b= 1155.2 held-out MAPE 0.24% max 0.31%  stride 200 1.04%
+  g3_nb75      a= 5083.4 b= 1155.5 held-out MAPE 0.21% max 0.27%  stride 200 0.84%
+  g4_spread    a= 4588.6 b= 1146.7 held-out MAPE 0.59% max 0.74%  stride 200 2.28%
+  g5_fft       a= 4782.2 b= 1123.2 held-out MAPE 0.95% max 1.26%  stride 200 1.63%
+  g6_gather    a= 5319.5 b= 1152.6 held-out MAPE 1.27% max 1.74%  stride 200 1.81%
+D. coefficient change, exponential against evenly spaced arrivals (relative-error fit)
+  g1_nb25      a -0.03%  b -0.02%  held-out +0.02 pts  extrapolation max 0.08 pts
+  g2_nb50      a -0.35%  b +0.04%  held-out +0.05 pts  extrapolation max 0.20 pts
+  g3_nb75      a -0.84%  b +0.09%  held-out +0.15 pts  extrapolation max 0.32 pts
+  g4_spread    a -0.00%  b -0.01%  held-out +0.00 pts  extrapolation max 0.28 pts
+  g5_fft       a -0.34%  b +0.06%  held-out -0.01 pts  extrapolation max 0.12 pts
+  g6_gather    a -0.14%  b +0.02%  held-out -0.04 pts  extrapolation max 0.17 pts
+
+== GEMM-AI
+A. slope decomposition (fitted strides, relative-error weights): b_total = b_command + b_time
+  w1_q         b=  1133.4  b_cmd=    2.8  b_time=  1130.6   commands per request s100 1.000 to s6 1.000
+  w2_k         b=  1133.4  b_cmd=    2.8  b_time=  1130.5   commands per request s100 1.000 to s6 1.000
+  w3_v         b=  1133.7  b_cmd=    2.8  b_time=  1130.9   commands per request s100 1.000 to s6 1.000
+  w4_o         b=  1133.6  b_cmd=    2.8  b_time=  1130.7   commands per request s100 1.000 to s6 1.000
+  w5_ff1       b=  1151.6  b_cmd=    0.6  b_time=  1151.0   commands per request s100 1.000 to s6 1.000
+  w5_ff1_1M    b=  1151.6  b_cmd=    0.6  b_time=  1151.0   commands per request s100 1.000 to s6 1.000
+  w6_ff2       b=  1133.6  b_cmd=    2.8  b_time=  1130.7   commands per request s100 1.000 to s6 1.000

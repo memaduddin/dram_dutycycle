@@ -1,0 +1,1513 @@
+experiment,source,target,target_family,idle,non_tie_pairs,agree
+own calibration,w5_ff1,w5_ff1,GEMM-AI,self-refresh,47,47
+own calibration,w5_ff1,w5_ff1,GEMM-AI,precharge power-down,47,47
+own calibration,w5_ff1,w5_ff1,GEMM-AI,precharge standby,38,38
+own calibration,w5_ff1,w5_ff1,GEMM-AI,active standby,19,19
+own calibration,w1_q,w1_q,GEMM-AI,self-refresh,50,50
+own calibration,w1_q,w1_q,GEMM-AI,precharge power-down,49,49
+own calibration,w1_q,w1_q,GEMM-AI,precharge standby,40,40
+own calibration,w1_q,w1_q,GEMM-AI,active standby,25,25
+own calibration,w2_k,w2_k,GEMM-AI,self-refresh,50,50
+own calibration,w2_k,w2_k,GEMM-AI,precharge power-down,49,49
+own calibration,w2_k,w2_k,GEMM-AI,precharge standby,40,40
+own calibration,w2_k,w2_k,GEMM-AI,active standby,25,25
+own calibration,w3_v,w3_v,GEMM-AI,self-refresh,50,50
+own calibration,w3_v,w3_v,GEMM-AI,precharge power-down,49,49
+own calibration,w3_v,w3_v,GEMM-AI,precharge standby,40,40
+own calibration,w3_v,w3_v,GEMM-AI,active standby,24,24
+own calibration,w4_o,w4_o,GEMM-AI,self-refresh,50,50
+own calibration,w4_o,w4_o,GEMM-AI,precharge power-down,49,49
+own calibration,w4_o,w4_o,GEMM-AI,precharge standby,40,40
+own calibration,w4_o,w4_o,GEMM-AI,active standby,24,24
+own calibration,w6_ff2,w6_ff2,GEMM-AI,self-refresh,50,50
+own calibration,w6_ff2,w6_ff2,GEMM-AI,precharge power-down,50,50
+own calibration,w6_ff2,w6_ff2,GEMM-AI,precharge standby,41,41
+own calibration,w6_ff2,w6_ff2,GEMM-AI,active standby,23,23
+own calibration,g5_fft,g5_fft,GROMACS,self-refresh,53,53
+own calibration,g5_fft,g5_fft,GROMACS,precharge power-down,52,52
+own calibration,g5_fft,g5_fft,GROMACS,precharge standby,46,46
+own calibration,g5_fft,g5_fft,GROMACS,active standby,23,23
+own calibration,g6_gather,g6_gather,GROMACS,self-refresh,55,55
+own calibration,g6_gather,g6_gather,GROMACS,precharge power-down,51,51
+own calibration,g6_gather,g6_gather,GROMACS,precharge standby,46,46
+own calibration,g6_gather,g6_gather,GROMACS,active standby,18,18
+own calibration,g1_nb25,g1_nb25,GROMACS,self-refresh,52,52
+own calibration,g1_nb25,g1_nb25,GROMACS,precharge power-down,51,51
+own calibration,g1_nb25,g1_nb25,GROMACS,precharge standby,43,43
+own calibration,g1_nb25,g1_nb25,GROMACS,active standby,10,10
+own calibration,g2_nb50,g2_nb50,GROMACS,self-refresh,54,54
+own calibration,g2_nb50,g2_nb50,GROMACS,precharge power-down,51,51
+own calibration,g2_nb50,g2_nb50,GROMACS,precharge standby,44,44
+own calibration,g2_nb50,g2_nb50,GROMACS,active standby,14,14
+own calibration,g3_nb75,g3_nb75,GROMACS,self-refresh,53,53
+own calibration,g3_nb75,g3_nb75,GROMACS,precharge power-down,51,51
+own calibration,g3_nb75,g3_nb75,GROMACS,precharge standby,45,45
+own calibration,g3_nb75,g3_nb75,GROMACS,active standby,11,11
+own calibration,g4_spread,g4_spread,GROMACS,self-refresh,53,53
+own calibration,g4_spread,g4_spread,GROMACS,precharge power-down,51,51
+own calibration,g4_spread,g4_spread,GROMACS,precharge standby,45,45
+own calibration,g4_spread,g4_spread,GROMACS,active standby,19,19
+own calibration,sp_rand25,sp_rand25,SpMV,self-refresh,50,50
+own calibration,sp_rand25,sp_rand25,SpMV,precharge power-down,49,49
+own calibration,sp_rand25,sp_rand25,SpMV,precharge standby,41,41
+own calibration,sp_rand25,sp_rand25,SpMV,active standby,10,10
+own calibration,sp_rand50,sp_rand50,SpMV,self-refresh,50,50
+own calibration,sp_rand50,sp_rand50,SpMV,precharge power-down,49,49
+own calibration,sp_rand50,sp_rand50,SpMV,precharge standby,40,40
+own calibration,sp_rand50,sp_rand50,SpMV,active standby,10,10
+own calibration,sp_rand75,sp_rand75,SpMV,self-refresh,50,50
+own calibration,sp_rand75,sp_rand75,SpMV,precharge power-down,49,49
+own calibration,sp_rand75,sp_rand75,SpMV,precharge standby,41,41
+own calibration,sp_rand75,sp_rand75,SpMV,active standby,10,10
+own calibration,sp_sten25,sp_sten25,SpMV,self-refresh,50,50
+own calibration,sp_sten25,sp_sten25,SpMV,precharge power-down,50,50
+own calibration,sp_sten25,sp_sten25,SpMV,precharge standby,40,40
+own calibration,sp_sten25,sp_sten25,SpMV,active standby,28,28
+own calibration,sp_sten50,sp_sten50,SpMV,self-refresh,50,50
+own calibration,sp_sten50,sp_sten50,SpMV,precharge power-down,50,50
+own calibration,sp_sten50,sp_sten50,SpMV,precharge standby,41,41
+own calibration,sp_sten50,sp_sten50,SpMV,active standby,25,25
+own calibration,sp_sten75,sp_sten75,SpMV,self-refresh,51,51
+own calibration,sp_sten75,sp_sten75,SpMV,precharge power-down,50,50
+own calibration,sp_sten75,sp_sten75,SpMV,precharge standby,42,42
+own calibration,sp_sten75,sp_sten75,SpMV,active standby,9,9
+"B cross-pattern, same family",w5_ff1,w1_q,GEMM-AI,self-refresh,50,50
+"B cross-pattern, same family",w5_ff1,w1_q,GEMM-AI,precharge power-down,49,49
+"B cross-pattern, same family",w5_ff1,w1_q,GEMM-AI,precharge standby,40,40
+"B cross-pattern, same family",w5_ff1,w1_q,GEMM-AI,active standby,25,25
+"B cross-pattern, same family",w5_ff1,w2_k,GEMM-AI,self-refresh,50,50
+"B cross-pattern, same family",w5_ff1,w2_k,GEMM-AI,precharge power-down,49,49
+"B cross-pattern, same family",w5_ff1,w2_k,GEMM-AI,precharge standby,40,40
+"B cross-pattern, same family",w5_ff1,w2_k,GEMM-AI,active standby,25,25
+"B cross-pattern, same family",w5_ff1,w3_v,GEMM-AI,self-refresh,50,50
+"B cross-pattern, same family",w5_ff1,w3_v,GEMM-AI,precharge power-down,49,49
+"B cross-pattern, same family",w5_ff1,w3_v,GEMM-AI,precharge standby,40,40
+"B cross-pattern, same family",w5_ff1,w3_v,GEMM-AI,active standby,24,24
+"B cross-pattern, same family",w5_ff1,w4_o,GEMM-AI,self-refresh,50,50
+"B cross-pattern, same family",w5_ff1,w4_o,GEMM-AI,precharge power-down,49,49
+"B cross-pattern, same family",w5_ff1,w4_o,GEMM-AI,precharge standby,40,40
+"B cross-pattern, same family",w5_ff1,w4_o,GEMM-AI,active standby,24,24
+"B cross-pattern, same family",w5_ff1,w6_ff2,GEMM-AI,self-refresh,50,50
+"B cross-pattern, same family",w5_ff1,w6_ff2,GEMM-AI,precharge power-down,50,50
+"B cross-pattern, same family",w5_ff1,w6_ff2,GEMM-AI,precharge standby,41,41
+"B cross-pattern, same family",w5_ff1,w6_ff2,GEMM-AI,active standby,23,23
+C cross-application,w5_ff1,g5_fft,GROMACS,self-refresh,53,53
+C cross-application,w5_ff1,g5_fft,GROMACS,precharge power-down,52,52
+C cross-application,w5_ff1,g5_fft,GROMACS,precharge standby,46,46
+C cross-application,w5_ff1,g5_fft,GROMACS,active standby,23,22
+C cross-application,w5_ff1,g6_gather,GROMACS,self-refresh,55,55
+C cross-application,w5_ff1,g6_gather,GROMACS,precharge power-down,51,51
+C cross-application,w5_ff1,g6_gather,GROMACS,precharge standby,46,46
+C cross-application,w5_ff1,g6_gather,GROMACS,active standby,18,18
+C cross-application,w5_ff1,g1_nb25,GROMACS,self-refresh,52,52
+C cross-application,w5_ff1,g1_nb25,GROMACS,precharge power-down,51,51
+C cross-application,w5_ff1,g1_nb25,GROMACS,precharge standby,43,43
+C cross-application,w5_ff1,g1_nb25,GROMACS,active standby,10,10
+C cross-application,w5_ff1,g2_nb50,GROMACS,self-refresh,54,54
+C cross-application,w5_ff1,g2_nb50,GROMACS,precharge power-down,51,51
+C cross-application,w5_ff1,g2_nb50,GROMACS,precharge standby,44,44
+C cross-application,w5_ff1,g2_nb50,GROMACS,active standby,14,14
+C cross-application,w5_ff1,g3_nb75,GROMACS,self-refresh,53,53
+C cross-application,w5_ff1,g3_nb75,GROMACS,precharge power-down,51,51
+C cross-application,w5_ff1,g3_nb75,GROMACS,precharge standby,45,45
+C cross-application,w5_ff1,g3_nb75,GROMACS,active standby,11,11
+C cross-application,w5_ff1,g4_spread,GROMACS,self-refresh,53,53
+C cross-application,w5_ff1,g4_spread,GROMACS,precharge power-down,51,51
+C cross-application,w5_ff1,g4_spread,GROMACS,precharge standby,45,45
+C cross-application,w5_ff1,g4_spread,GROMACS,active standby,19,19
+C cross-application,w5_ff1,sp_rand25,SpMV,self-refresh,50,50
+C cross-application,w5_ff1,sp_rand25,SpMV,precharge power-down,49,49
+C cross-application,w5_ff1,sp_rand25,SpMV,precharge standby,41,41
+C cross-application,w5_ff1,sp_rand25,SpMV,active standby,10,10
+C cross-application,w5_ff1,sp_rand50,SpMV,self-refresh,50,50
+C cross-application,w5_ff1,sp_rand50,SpMV,precharge power-down,49,49
+C cross-application,w5_ff1,sp_rand50,SpMV,precharge standby,40,40
+C cross-application,w5_ff1,sp_rand50,SpMV,active standby,10,10
+C cross-application,w5_ff1,sp_rand75,SpMV,self-refresh,50,50
+C cross-application,w5_ff1,sp_rand75,SpMV,precharge power-down,49,49
+C cross-application,w5_ff1,sp_rand75,SpMV,precharge standby,41,41
+C cross-application,w5_ff1,sp_rand75,SpMV,active standby,10,10
+C cross-application,w5_ff1,sp_sten25,SpMV,self-refresh,50,50
+C cross-application,w5_ff1,sp_sten25,SpMV,precharge power-down,50,50
+C cross-application,w5_ff1,sp_sten25,SpMV,precharge standby,40,40
+C cross-application,w5_ff1,sp_sten25,SpMV,active standby,28,28
+C cross-application,w5_ff1,sp_sten50,SpMV,self-refresh,50,50
+C cross-application,w5_ff1,sp_sten50,SpMV,precharge power-down,50,50
+C cross-application,w5_ff1,sp_sten50,SpMV,precharge standby,41,41
+C cross-application,w5_ff1,sp_sten50,SpMV,active standby,25,25
+C cross-application,w5_ff1,sp_sten75,SpMV,self-refresh,51,51
+C cross-application,w5_ff1,sp_sten75,SpMV,precharge power-down,50,50
+C cross-application,w5_ff1,sp_sten75,SpMV,precharge standby,42,42
+C cross-application,w5_ff1,sp_sten75,SpMV,active standby,9,9
+"B cross-pattern, same family",w1_q,w5_ff1,GEMM-AI,self-refresh,47,47
+"B cross-pattern, same family",w1_q,w5_ff1,GEMM-AI,precharge power-down,47,47
+"B cross-pattern, same family",w1_q,w5_ff1,GEMM-AI,precharge standby,38,38
+"B cross-pattern, same family",w1_q,w5_ff1,GEMM-AI,active standby,19,19
+"A cross-window, same pattern",w1_q,w2_k,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w1_q,w2_k,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w1_q,w2_k,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w1_q,w2_k,GEMM-AI,active standby,25,25
+"A cross-window, same pattern",w1_q,w3_v,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w1_q,w3_v,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w1_q,w3_v,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w1_q,w3_v,GEMM-AI,active standby,24,24
+"A cross-window, same pattern",w1_q,w4_o,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w1_q,w4_o,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w1_q,w4_o,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w1_q,w4_o,GEMM-AI,active standby,24,24
+"A cross-window, same pattern",w1_q,w6_ff2,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w1_q,w6_ff2,GEMM-AI,precharge power-down,50,50
+"A cross-window, same pattern",w1_q,w6_ff2,GEMM-AI,precharge standby,41,41
+"A cross-window, same pattern",w1_q,w6_ff2,GEMM-AI,active standby,23,23
+C cross-application,w1_q,g5_fft,GROMACS,self-refresh,53,53
+C cross-application,w1_q,g5_fft,GROMACS,precharge power-down,52,52
+C cross-application,w1_q,g5_fft,GROMACS,precharge standby,46,46
+C cross-application,w1_q,g5_fft,GROMACS,active standby,23,23
+C cross-application,w1_q,g6_gather,GROMACS,self-refresh,55,55
+C cross-application,w1_q,g6_gather,GROMACS,precharge power-down,51,51
+C cross-application,w1_q,g6_gather,GROMACS,precharge standby,46,46
+C cross-application,w1_q,g6_gather,GROMACS,active standby,18,18
+C cross-application,w1_q,g1_nb25,GROMACS,self-refresh,52,52
+C cross-application,w1_q,g1_nb25,GROMACS,precharge power-down,51,51
+C cross-application,w1_q,g1_nb25,GROMACS,precharge standby,43,43
+C cross-application,w1_q,g1_nb25,GROMACS,active standby,10,10
+C cross-application,w1_q,g2_nb50,GROMACS,self-refresh,54,54
+C cross-application,w1_q,g2_nb50,GROMACS,precharge power-down,51,51
+C cross-application,w1_q,g2_nb50,GROMACS,precharge standby,44,44
+C cross-application,w1_q,g2_nb50,GROMACS,active standby,14,14
+C cross-application,w1_q,g3_nb75,GROMACS,self-refresh,53,53
+C cross-application,w1_q,g3_nb75,GROMACS,precharge power-down,51,51
+C cross-application,w1_q,g3_nb75,GROMACS,precharge standby,45,45
+C cross-application,w1_q,g3_nb75,GROMACS,active standby,11,11
+C cross-application,w1_q,g4_spread,GROMACS,self-refresh,53,53
+C cross-application,w1_q,g4_spread,GROMACS,precharge power-down,51,51
+C cross-application,w1_q,g4_spread,GROMACS,precharge standby,45,45
+C cross-application,w1_q,g4_spread,GROMACS,active standby,19,19
+C cross-application,w1_q,sp_rand25,SpMV,self-refresh,50,50
+C cross-application,w1_q,sp_rand25,SpMV,precharge power-down,49,49
+C cross-application,w1_q,sp_rand25,SpMV,precharge standby,41,41
+C cross-application,w1_q,sp_rand25,SpMV,active standby,10,10
+C cross-application,w1_q,sp_rand50,SpMV,self-refresh,50,50
+C cross-application,w1_q,sp_rand50,SpMV,precharge power-down,49,49
+C cross-application,w1_q,sp_rand50,SpMV,precharge standby,40,40
+C cross-application,w1_q,sp_rand50,SpMV,active standby,10,10
+C cross-application,w1_q,sp_rand75,SpMV,self-refresh,50,50
+C cross-application,w1_q,sp_rand75,SpMV,precharge power-down,49,49
+C cross-application,w1_q,sp_rand75,SpMV,precharge standby,41,41
+C cross-application,w1_q,sp_rand75,SpMV,active standby,10,10
+C cross-application,w1_q,sp_sten25,SpMV,self-refresh,50,50
+C cross-application,w1_q,sp_sten25,SpMV,precharge power-down,50,50
+C cross-application,w1_q,sp_sten25,SpMV,precharge standby,40,40
+C cross-application,w1_q,sp_sten25,SpMV,active standby,28,28
+C cross-application,w1_q,sp_sten50,SpMV,self-refresh,50,50
+C cross-application,w1_q,sp_sten50,SpMV,precharge power-down,50,50
+C cross-application,w1_q,sp_sten50,SpMV,precharge standby,41,41
+C cross-application,w1_q,sp_sten50,SpMV,active standby,25,25
+C cross-application,w1_q,sp_sten75,SpMV,self-refresh,51,51
+C cross-application,w1_q,sp_sten75,SpMV,precharge power-down,50,50
+C cross-application,w1_q,sp_sten75,SpMV,precharge standby,42,42
+C cross-application,w1_q,sp_sten75,SpMV,active standby,9,9
+"B cross-pattern, same family",w2_k,w5_ff1,GEMM-AI,self-refresh,47,47
+"B cross-pattern, same family",w2_k,w5_ff1,GEMM-AI,precharge power-down,47,47
+"B cross-pattern, same family",w2_k,w5_ff1,GEMM-AI,precharge standby,38,38
+"B cross-pattern, same family",w2_k,w5_ff1,GEMM-AI,active standby,19,19
+"A cross-window, same pattern",w2_k,w1_q,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w2_k,w1_q,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w2_k,w1_q,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w2_k,w1_q,GEMM-AI,active standby,25,25
+"A cross-window, same pattern",w2_k,w3_v,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w2_k,w3_v,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w2_k,w3_v,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w2_k,w3_v,GEMM-AI,active standby,24,24
+"A cross-window, same pattern",w2_k,w4_o,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w2_k,w4_o,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w2_k,w4_o,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w2_k,w4_o,GEMM-AI,active standby,24,24
+"A cross-window, same pattern",w2_k,w6_ff2,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w2_k,w6_ff2,GEMM-AI,precharge power-down,50,50
+"A cross-window, same pattern",w2_k,w6_ff2,GEMM-AI,precharge standby,41,41
+"A cross-window, same pattern",w2_k,w6_ff2,GEMM-AI,active standby,23,23
+C cross-application,w2_k,g5_fft,GROMACS,self-refresh,53,53
+C cross-application,w2_k,g5_fft,GROMACS,precharge power-down,52,52
+C cross-application,w2_k,g5_fft,GROMACS,precharge standby,46,46
+C cross-application,w2_k,g5_fft,GROMACS,active standby,23,23
+C cross-application,w2_k,g6_gather,GROMACS,self-refresh,55,55
+C cross-application,w2_k,g6_gather,GROMACS,precharge power-down,51,51
+C cross-application,w2_k,g6_gather,GROMACS,precharge standby,46,46
+C cross-application,w2_k,g6_gather,GROMACS,active standby,18,18
+C cross-application,w2_k,g1_nb25,GROMACS,self-refresh,52,52
+C cross-application,w2_k,g1_nb25,GROMACS,precharge power-down,51,51
+C cross-application,w2_k,g1_nb25,GROMACS,precharge standby,43,43
+C cross-application,w2_k,g1_nb25,GROMACS,active standby,10,10
+C cross-application,w2_k,g2_nb50,GROMACS,self-refresh,54,54
+C cross-application,w2_k,g2_nb50,GROMACS,precharge power-down,51,51
+C cross-application,w2_k,g2_nb50,GROMACS,precharge standby,44,44
+C cross-application,w2_k,g2_nb50,GROMACS,active standby,14,14
+C cross-application,w2_k,g3_nb75,GROMACS,self-refresh,53,53
+C cross-application,w2_k,g3_nb75,GROMACS,precharge power-down,51,51
+C cross-application,w2_k,g3_nb75,GROMACS,precharge standby,45,45
+C cross-application,w2_k,g3_nb75,GROMACS,active standby,11,11
+C cross-application,w2_k,g4_spread,GROMACS,self-refresh,53,53
+C cross-application,w2_k,g4_spread,GROMACS,precharge power-down,51,51
+C cross-application,w2_k,g4_spread,GROMACS,precharge standby,45,45
+C cross-application,w2_k,g4_spread,GROMACS,active standby,19,19
+C cross-application,w2_k,sp_rand25,SpMV,self-refresh,50,50
+C cross-application,w2_k,sp_rand25,SpMV,precharge power-down,49,49
+C cross-application,w2_k,sp_rand25,SpMV,precharge standby,41,41
+C cross-application,w2_k,sp_rand25,SpMV,active standby,10,10
+C cross-application,w2_k,sp_rand50,SpMV,self-refresh,50,50
+C cross-application,w2_k,sp_rand50,SpMV,precharge power-down,49,49
+C cross-application,w2_k,sp_rand50,SpMV,precharge standby,40,40
+C cross-application,w2_k,sp_rand50,SpMV,active standby,10,10
+C cross-application,w2_k,sp_rand75,SpMV,self-refresh,50,50
+C cross-application,w2_k,sp_rand75,SpMV,precharge power-down,49,49
+C cross-application,w2_k,sp_rand75,SpMV,precharge standby,41,41
+C cross-application,w2_k,sp_rand75,SpMV,active standby,10,10
+C cross-application,w2_k,sp_sten25,SpMV,self-refresh,50,50
+C cross-application,w2_k,sp_sten25,SpMV,precharge power-down,50,50
+C cross-application,w2_k,sp_sten25,SpMV,precharge standby,40,40
+C cross-application,w2_k,sp_sten25,SpMV,active standby,28,28
+C cross-application,w2_k,sp_sten50,SpMV,self-refresh,50,50
+C cross-application,w2_k,sp_sten50,SpMV,precharge power-down,50,50
+C cross-application,w2_k,sp_sten50,SpMV,precharge standby,41,41
+C cross-application,w2_k,sp_sten50,SpMV,active standby,25,25
+C cross-application,w2_k,sp_sten75,SpMV,self-refresh,51,51
+C cross-application,w2_k,sp_sten75,SpMV,precharge power-down,50,50
+C cross-application,w2_k,sp_sten75,SpMV,precharge standby,42,42
+C cross-application,w2_k,sp_sten75,SpMV,active standby,9,9
+"B cross-pattern, same family",w3_v,w5_ff1,GEMM-AI,self-refresh,47,47
+"B cross-pattern, same family",w3_v,w5_ff1,GEMM-AI,precharge power-down,47,47
+"B cross-pattern, same family",w3_v,w5_ff1,GEMM-AI,precharge standby,38,38
+"B cross-pattern, same family",w3_v,w5_ff1,GEMM-AI,active standby,19,19
+"A cross-window, same pattern",w3_v,w1_q,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w3_v,w1_q,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w3_v,w1_q,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w3_v,w1_q,GEMM-AI,active standby,25,25
+"A cross-window, same pattern",w3_v,w2_k,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w3_v,w2_k,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w3_v,w2_k,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w3_v,w2_k,GEMM-AI,active standby,25,25
+"A cross-window, same pattern",w3_v,w4_o,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w3_v,w4_o,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w3_v,w4_o,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w3_v,w4_o,GEMM-AI,active standby,24,24
+"A cross-window, same pattern",w3_v,w6_ff2,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w3_v,w6_ff2,GEMM-AI,precharge power-down,50,50
+"A cross-window, same pattern",w3_v,w6_ff2,GEMM-AI,precharge standby,41,41
+"A cross-window, same pattern",w3_v,w6_ff2,GEMM-AI,active standby,23,23
+C cross-application,w3_v,g5_fft,GROMACS,self-refresh,53,53
+C cross-application,w3_v,g5_fft,GROMACS,precharge power-down,52,52
+C cross-application,w3_v,g5_fft,GROMACS,precharge standby,46,46
+C cross-application,w3_v,g5_fft,GROMACS,active standby,23,23
+C cross-application,w3_v,g6_gather,GROMACS,self-refresh,55,55
+C cross-application,w3_v,g6_gather,GROMACS,precharge power-down,51,51
+C cross-application,w3_v,g6_gather,GROMACS,precharge standby,46,46
+C cross-application,w3_v,g6_gather,GROMACS,active standby,18,18
+C cross-application,w3_v,g1_nb25,GROMACS,self-refresh,52,52
+C cross-application,w3_v,g1_nb25,GROMACS,precharge power-down,51,51
+C cross-application,w3_v,g1_nb25,GROMACS,precharge standby,43,43
+C cross-application,w3_v,g1_nb25,GROMACS,active standby,10,10
+C cross-application,w3_v,g2_nb50,GROMACS,self-refresh,54,54
+C cross-application,w3_v,g2_nb50,GROMACS,precharge power-down,51,51
+C cross-application,w3_v,g2_nb50,GROMACS,precharge standby,44,44
+C cross-application,w3_v,g2_nb50,GROMACS,active standby,14,14
+C cross-application,w3_v,g3_nb75,GROMACS,self-refresh,53,53
+C cross-application,w3_v,g3_nb75,GROMACS,precharge power-down,51,51
+C cross-application,w3_v,g3_nb75,GROMACS,precharge standby,45,45
+C cross-application,w3_v,g3_nb75,GROMACS,active standby,11,11
+C cross-application,w3_v,g4_spread,GROMACS,self-refresh,53,53
+C cross-application,w3_v,g4_spread,GROMACS,precharge power-down,51,51
+C cross-application,w3_v,g4_spread,GROMACS,precharge standby,45,45
+C cross-application,w3_v,g4_spread,GROMACS,active standby,19,19
+C cross-application,w3_v,sp_rand25,SpMV,self-refresh,50,50
+C cross-application,w3_v,sp_rand25,SpMV,precharge power-down,49,49
+C cross-application,w3_v,sp_rand25,SpMV,precharge standby,41,41
+C cross-application,w3_v,sp_rand25,SpMV,active standby,10,10
+C cross-application,w3_v,sp_rand50,SpMV,self-refresh,50,50
+C cross-application,w3_v,sp_rand50,SpMV,precharge power-down,49,49
+C cross-application,w3_v,sp_rand50,SpMV,precharge standby,40,40
+C cross-application,w3_v,sp_rand50,SpMV,active standby,10,10
+C cross-application,w3_v,sp_rand75,SpMV,self-refresh,50,50
+C cross-application,w3_v,sp_rand75,SpMV,precharge power-down,49,49
+C cross-application,w3_v,sp_rand75,SpMV,precharge standby,41,41
+C cross-application,w3_v,sp_rand75,SpMV,active standby,10,10
+C cross-application,w3_v,sp_sten25,SpMV,self-refresh,50,50
+C cross-application,w3_v,sp_sten25,SpMV,precharge power-down,50,50
+C cross-application,w3_v,sp_sten25,SpMV,precharge standby,40,40
+C cross-application,w3_v,sp_sten25,SpMV,active standby,28,28
+C cross-application,w3_v,sp_sten50,SpMV,self-refresh,50,50
+C cross-application,w3_v,sp_sten50,SpMV,precharge power-down,50,50
+C cross-application,w3_v,sp_sten50,SpMV,precharge standby,41,41
+C cross-application,w3_v,sp_sten50,SpMV,active standby,25,25
+C cross-application,w3_v,sp_sten75,SpMV,self-refresh,51,51
+C cross-application,w3_v,sp_sten75,SpMV,precharge power-down,50,50
+C cross-application,w3_v,sp_sten75,SpMV,precharge standby,42,42
+C cross-application,w3_v,sp_sten75,SpMV,active standby,9,9
+"B cross-pattern, same family",w4_o,w5_ff1,GEMM-AI,self-refresh,47,47
+"B cross-pattern, same family",w4_o,w5_ff1,GEMM-AI,precharge power-down,47,47
+"B cross-pattern, same family",w4_o,w5_ff1,GEMM-AI,precharge standby,38,38
+"B cross-pattern, same family",w4_o,w5_ff1,GEMM-AI,active standby,19,19
+"A cross-window, same pattern",w4_o,w1_q,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w4_o,w1_q,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w4_o,w1_q,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w4_o,w1_q,GEMM-AI,active standby,25,25
+"A cross-window, same pattern",w4_o,w2_k,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w4_o,w2_k,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w4_o,w2_k,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w4_o,w2_k,GEMM-AI,active standby,25,25
+"A cross-window, same pattern",w4_o,w3_v,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w4_o,w3_v,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w4_o,w3_v,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w4_o,w3_v,GEMM-AI,active standby,24,24
+"A cross-window, same pattern",w4_o,w6_ff2,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w4_o,w6_ff2,GEMM-AI,precharge power-down,50,50
+"A cross-window, same pattern",w4_o,w6_ff2,GEMM-AI,precharge standby,41,41
+"A cross-window, same pattern",w4_o,w6_ff2,GEMM-AI,active standby,23,23
+C cross-application,w4_o,g5_fft,GROMACS,self-refresh,53,53
+C cross-application,w4_o,g5_fft,GROMACS,precharge power-down,52,52
+C cross-application,w4_o,g5_fft,GROMACS,precharge standby,46,46
+C cross-application,w4_o,g5_fft,GROMACS,active standby,23,23
+C cross-application,w4_o,g6_gather,GROMACS,self-refresh,55,55
+C cross-application,w4_o,g6_gather,GROMACS,precharge power-down,51,51
+C cross-application,w4_o,g6_gather,GROMACS,precharge standby,46,46
+C cross-application,w4_o,g6_gather,GROMACS,active standby,18,18
+C cross-application,w4_o,g1_nb25,GROMACS,self-refresh,52,52
+C cross-application,w4_o,g1_nb25,GROMACS,precharge power-down,51,51
+C cross-application,w4_o,g1_nb25,GROMACS,precharge standby,43,43
+C cross-application,w4_o,g1_nb25,GROMACS,active standby,10,10
+C cross-application,w4_o,g2_nb50,GROMACS,self-refresh,54,54
+C cross-application,w4_o,g2_nb50,GROMACS,precharge power-down,51,51
+C cross-application,w4_o,g2_nb50,GROMACS,precharge standby,44,44
+C cross-application,w4_o,g2_nb50,GROMACS,active standby,14,14
+C cross-application,w4_o,g3_nb75,GROMACS,self-refresh,53,53
+C cross-application,w4_o,g3_nb75,GROMACS,precharge power-down,51,51
+C cross-application,w4_o,g3_nb75,GROMACS,precharge standby,45,45
+C cross-application,w4_o,g3_nb75,GROMACS,active standby,11,11
+C cross-application,w4_o,g4_spread,GROMACS,self-refresh,53,53
+C cross-application,w4_o,g4_spread,GROMACS,precharge power-down,51,51
+C cross-application,w4_o,g4_spread,GROMACS,precharge standby,45,45
+C cross-application,w4_o,g4_spread,GROMACS,active standby,19,19
+C cross-application,w4_o,sp_rand25,SpMV,self-refresh,50,50
+C cross-application,w4_o,sp_rand25,SpMV,precharge power-down,49,49
+C cross-application,w4_o,sp_rand25,SpMV,precharge standby,41,41
+C cross-application,w4_o,sp_rand25,SpMV,active standby,10,10
+C cross-application,w4_o,sp_rand50,SpMV,self-refresh,50,50
+C cross-application,w4_o,sp_rand50,SpMV,precharge power-down,49,49
+C cross-application,w4_o,sp_rand50,SpMV,precharge standby,40,40
+C cross-application,w4_o,sp_rand50,SpMV,active standby,10,10
+C cross-application,w4_o,sp_rand75,SpMV,self-refresh,50,50
+C cross-application,w4_o,sp_rand75,SpMV,precharge power-down,49,49
+C cross-application,w4_o,sp_rand75,SpMV,precharge standby,41,41
+C cross-application,w4_o,sp_rand75,SpMV,active standby,10,10
+C cross-application,w4_o,sp_sten25,SpMV,self-refresh,50,50
+C cross-application,w4_o,sp_sten25,SpMV,precharge power-down,50,50
+C cross-application,w4_o,sp_sten25,SpMV,precharge standby,40,40
+C cross-application,w4_o,sp_sten25,SpMV,active standby,28,28
+C cross-application,w4_o,sp_sten50,SpMV,self-refresh,50,50
+C cross-application,w4_o,sp_sten50,SpMV,precharge power-down,50,50
+C cross-application,w4_o,sp_sten50,SpMV,precharge standby,41,41
+C cross-application,w4_o,sp_sten50,SpMV,active standby,25,25
+C cross-application,w4_o,sp_sten75,SpMV,self-refresh,51,51
+C cross-application,w4_o,sp_sten75,SpMV,precharge power-down,50,50
+C cross-application,w4_o,sp_sten75,SpMV,precharge standby,42,42
+C cross-application,w4_o,sp_sten75,SpMV,active standby,9,9
+"B cross-pattern, same family",w6_ff2,w5_ff1,GEMM-AI,self-refresh,47,47
+"B cross-pattern, same family",w6_ff2,w5_ff1,GEMM-AI,precharge power-down,47,47
+"B cross-pattern, same family",w6_ff2,w5_ff1,GEMM-AI,precharge standby,38,38
+"B cross-pattern, same family",w6_ff2,w5_ff1,GEMM-AI,active standby,19,19
+"A cross-window, same pattern",w6_ff2,w1_q,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w6_ff2,w1_q,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w6_ff2,w1_q,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w6_ff2,w1_q,GEMM-AI,active standby,25,25
+"A cross-window, same pattern",w6_ff2,w2_k,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w6_ff2,w2_k,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w6_ff2,w2_k,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w6_ff2,w2_k,GEMM-AI,active standby,25,25
+"A cross-window, same pattern",w6_ff2,w3_v,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w6_ff2,w3_v,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w6_ff2,w3_v,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w6_ff2,w3_v,GEMM-AI,active standby,24,24
+"A cross-window, same pattern",w6_ff2,w4_o,GEMM-AI,self-refresh,50,50
+"A cross-window, same pattern",w6_ff2,w4_o,GEMM-AI,precharge power-down,49,49
+"A cross-window, same pattern",w6_ff2,w4_o,GEMM-AI,precharge standby,40,40
+"A cross-window, same pattern",w6_ff2,w4_o,GEMM-AI,active standby,24,24
+C cross-application,w6_ff2,g5_fft,GROMACS,self-refresh,53,53
+C cross-application,w6_ff2,g5_fft,GROMACS,precharge power-down,52,52
+C cross-application,w6_ff2,g5_fft,GROMACS,precharge standby,46,46
+C cross-application,w6_ff2,g5_fft,GROMACS,active standby,23,23
+C cross-application,w6_ff2,g6_gather,GROMACS,self-refresh,55,55
+C cross-application,w6_ff2,g6_gather,GROMACS,precharge power-down,51,51
+C cross-application,w6_ff2,g6_gather,GROMACS,precharge standby,46,46
+C cross-application,w6_ff2,g6_gather,GROMACS,active standby,18,18
+C cross-application,w6_ff2,g1_nb25,GROMACS,self-refresh,52,52
+C cross-application,w6_ff2,g1_nb25,GROMACS,precharge power-down,51,51
+C cross-application,w6_ff2,g1_nb25,GROMACS,precharge standby,43,43
+C cross-application,w6_ff2,g1_nb25,GROMACS,active standby,10,10
+C cross-application,w6_ff2,g2_nb50,GROMACS,self-refresh,54,54
+C cross-application,w6_ff2,g2_nb50,GROMACS,precharge power-down,51,51
+C cross-application,w6_ff2,g2_nb50,GROMACS,precharge standby,44,44
+C cross-application,w6_ff2,g2_nb50,GROMACS,active standby,14,14
+C cross-application,w6_ff2,g3_nb75,GROMACS,self-refresh,53,53
+C cross-application,w6_ff2,g3_nb75,GROMACS,precharge power-down,51,51
+C cross-application,w6_ff2,g3_nb75,GROMACS,precharge standby,45,45
+C cross-application,w6_ff2,g3_nb75,GROMACS,active standby,11,11
+C cross-application,w6_ff2,g4_spread,GROMACS,self-refresh,53,53
+C cross-application,w6_ff2,g4_spread,GROMACS,precharge power-down,51,51
+C cross-application,w6_ff2,g4_spread,GROMACS,precharge standby,45,45
+C cross-application,w6_ff2,g4_spread,GROMACS,active standby,19,19
+C cross-application,w6_ff2,sp_rand25,SpMV,self-refresh,50,50
+C cross-application,w6_ff2,sp_rand25,SpMV,precharge power-down,49,49
+C cross-application,w6_ff2,sp_rand25,SpMV,precharge standby,41,41
+C cross-application,w6_ff2,sp_rand25,SpMV,active standby,10,10
+C cross-application,w6_ff2,sp_rand50,SpMV,self-refresh,50,50
+C cross-application,w6_ff2,sp_rand50,SpMV,precharge power-down,49,49
+C cross-application,w6_ff2,sp_rand50,SpMV,precharge standby,40,40
+C cross-application,w6_ff2,sp_rand50,SpMV,active standby,10,10
+C cross-application,w6_ff2,sp_rand75,SpMV,self-refresh,50,50
+C cross-application,w6_ff2,sp_rand75,SpMV,precharge power-down,49,49
+C cross-application,w6_ff2,sp_rand75,SpMV,precharge standby,41,41
+C cross-application,w6_ff2,sp_rand75,SpMV,active standby,10,10
+C cross-application,w6_ff2,sp_sten25,SpMV,self-refresh,50,50
+C cross-application,w6_ff2,sp_sten25,SpMV,precharge power-down,50,50
+C cross-application,w6_ff2,sp_sten25,SpMV,precharge standby,40,40
+C cross-application,w6_ff2,sp_sten25,SpMV,active standby,28,28
+C cross-application,w6_ff2,sp_sten50,SpMV,self-refresh,50,50
+C cross-application,w6_ff2,sp_sten50,SpMV,precharge power-down,50,50
+C cross-application,w6_ff2,sp_sten50,SpMV,precharge standby,41,41
+C cross-application,w6_ff2,sp_sten50,SpMV,active standby,25,25
+C cross-application,w6_ff2,sp_sten75,SpMV,self-refresh,51,51
+C cross-application,w6_ff2,sp_sten75,SpMV,precharge power-down,50,50
+C cross-application,w6_ff2,sp_sten75,SpMV,precharge standby,42,42
+C cross-application,w6_ff2,sp_sten75,SpMV,active standby,9,9
+C cross-application,g5_fft,w5_ff1,GEMM-AI,self-refresh,47,47
+C cross-application,g5_fft,w5_ff1,GEMM-AI,precharge power-down,47,47
+C cross-application,g5_fft,w5_ff1,GEMM-AI,precharge standby,38,38
+C cross-application,g5_fft,w5_ff1,GEMM-AI,active standby,19,19
+C cross-application,g5_fft,w1_q,GEMM-AI,self-refresh,50,50
+C cross-application,g5_fft,w1_q,GEMM-AI,precharge power-down,49,49
+C cross-application,g5_fft,w1_q,GEMM-AI,precharge standby,40,40
+C cross-application,g5_fft,w1_q,GEMM-AI,active standby,25,25
+C cross-application,g5_fft,w2_k,GEMM-AI,self-refresh,50,50
+C cross-application,g5_fft,w2_k,GEMM-AI,precharge power-down,49,49
+C cross-application,g5_fft,w2_k,GEMM-AI,precharge standby,40,40
+C cross-application,g5_fft,w2_k,GEMM-AI,active standby,25,25
+C cross-application,g5_fft,w3_v,GEMM-AI,self-refresh,50,50
+C cross-application,g5_fft,w3_v,GEMM-AI,precharge power-down,49,49
+C cross-application,g5_fft,w3_v,GEMM-AI,precharge standby,40,40
+C cross-application,g5_fft,w3_v,GEMM-AI,active standby,24,24
+C cross-application,g5_fft,w4_o,GEMM-AI,self-refresh,50,50
+C cross-application,g5_fft,w4_o,GEMM-AI,precharge power-down,49,49
+C cross-application,g5_fft,w4_o,GEMM-AI,precharge standby,40,40
+C cross-application,g5_fft,w4_o,GEMM-AI,active standby,24,24
+C cross-application,g5_fft,w6_ff2,GEMM-AI,self-refresh,50,50
+C cross-application,g5_fft,w6_ff2,GEMM-AI,precharge power-down,50,50
+C cross-application,g5_fft,w6_ff2,GEMM-AI,precharge standby,41,41
+C cross-application,g5_fft,w6_ff2,GEMM-AI,active standby,23,23
+"B cross-pattern, same family",g5_fft,g6_gather,GROMACS,self-refresh,55,55
+"B cross-pattern, same family",g5_fft,g6_gather,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g5_fft,g6_gather,GROMACS,precharge standby,46,46
+"B cross-pattern, same family",g5_fft,g6_gather,GROMACS,active standby,18,18
+"B cross-pattern, same family",g5_fft,g1_nb25,GROMACS,self-refresh,52,52
+"B cross-pattern, same family",g5_fft,g1_nb25,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g5_fft,g1_nb25,GROMACS,precharge standby,43,43
+"B cross-pattern, same family",g5_fft,g1_nb25,GROMACS,active standby,10,10
+"B cross-pattern, same family",g5_fft,g2_nb50,GROMACS,self-refresh,54,54
+"B cross-pattern, same family",g5_fft,g2_nb50,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g5_fft,g2_nb50,GROMACS,precharge standby,44,44
+"B cross-pattern, same family",g5_fft,g2_nb50,GROMACS,active standby,14,14
+"B cross-pattern, same family",g5_fft,g3_nb75,GROMACS,self-refresh,53,53
+"B cross-pattern, same family",g5_fft,g3_nb75,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g5_fft,g3_nb75,GROMACS,precharge standby,45,45
+"B cross-pattern, same family",g5_fft,g3_nb75,GROMACS,active standby,11,11
+"B cross-pattern, same family",g5_fft,g4_spread,GROMACS,self-refresh,53,53
+"B cross-pattern, same family",g5_fft,g4_spread,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g5_fft,g4_spread,GROMACS,precharge standby,45,45
+"B cross-pattern, same family",g5_fft,g4_spread,GROMACS,active standby,19,19
+C cross-application,g5_fft,sp_rand25,SpMV,self-refresh,50,50
+C cross-application,g5_fft,sp_rand25,SpMV,precharge power-down,49,49
+C cross-application,g5_fft,sp_rand25,SpMV,precharge standby,41,41
+C cross-application,g5_fft,sp_rand25,SpMV,active standby,10,10
+C cross-application,g5_fft,sp_rand50,SpMV,self-refresh,50,50
+C cross-application,g5_fft,sp_rand50,SpMV,precharge power-down,49,49
+C cross-application,g5_fft,sp_rand50,SpMV,precharge standby,40,40
+C cross-application,g5_fft,sp_rand50,SpMV,active standby,10,10
+C cross-application,g5_fft,sp_rand75,SpMV,self-refresh,50,50
+C cross-application,g5_fft,sp_rand75,SpMV,precharge power-down,49,49
+C cross-application,g5_fft,sp_rand75,SpMV,precharge standby,41,41
+C cross-application,g5_fft,sp_rand75,SpMV,active standby,10,10
+C cross-application,g5_fft,sp_sten25,SpMV,self-refresh,50,50
+C cross-application,g5_fft,sp_sten25,SpMV,precharge power-down,50,50
+C cross-application,g5_fft,sp_sten25,SpMV,precharge standby,40,40
+C cross-application,g5_fft,sp_sten25,SpMV,active standby,28,28
+C cross-application,g5_fft,sp_sten50,SpMV,self-refresh,50,50
+C cross-application,g5_fft,sp_sten50,SpMV,precharge power-down,50,50
+C cross-application,g5_fft,sp_sten50,SpMV,precharge standby,41,41
+C cross-application,g5_fft,sp_sten50,SpMV,active standby,25,25
+C cross-application,g5_fft,sp_sten75,SpMV,self-refresh,51,51
+C cross-application,g5_fft,sp_sten75,SpMV,precharge power-down,50,50
+C cross-application,g5_fft,sp_sten75,SpMV,precharge standby,42,42
+C cross-application,g5_fft,sp_sten75,SpMV,active standby,9,9
+C cross-application,g6_gather,w5_ff1,GEMM-AI,self-refresh,47,47
+C cross-application,g6_gather,w5_ff1,GEMM-AI,precharge power-down,47,47
+C cross-application,g6_gather,w5_ff1,GEMM-AI,precharge standby,38,38
+C cross-application,g6_gather,w5_ff1,GEMM-AI,active standby,19,19
+C cross-application,g6_gather,w1_q,GEMM-AI,self-refresh,50,50
+C cross-application,g6_gather,w1_q,GEMM-AI,precharge power-down,49,49
+C cross-application,g6_gather,w1_q,GEMM-AI,precharge standby,40,40
+C cross-application,g6_gather,w1_q,GEMM-AI,active standby,25,25
+C cross-application,g6_gather,w2_k,GEMM-AI,self-refresh,50,50
+C cross-application,g6_gather,w2_k,GEMM-AI,precharge power-down,49,49
+C cross-application,g6_gather,w2_k,GEMM-AI,precharge standby,40,40
+C cross-application,g6_gather,w2_k,GEMM-AI,active standby,25,25
+C cross-application,g6_gather,w3_v,GEMM-AI,self-refresh,50,50
+C cross-application,g6_gather,w3_v,GEMM-AI,precharge power-down,49,49
+C cross-application,g6_gather,w3_v,GEMM-AI,precharge standby,40,40
+C cross-application,g6_gather,w3_v,GEMM-AI,active standby,24,24
+C cross-application,g6_gather,w4_o,GEMM-AI,self-refresh,50,50
+C cross-application,g6_gather,w4_o,GEMM-AI,precharge power-down,49,49
+C cross-application,g6_gather,w4_o,GEMM-AI,precharge standby,40,40
+C cross-application,g6_gather,w4_o,GEMM-AI,active standby,24,24
+C cross-application,g6_gather,w6_ff2,GEMM-AI,self-refresh,50,50
+C cross-application,g6_gather,w6_ff2,GEMM-AI,precharge power-down,50,50
+C cross-application,g6_gather,w6_ff2,GEMM-AI,precharge standby,41,41
+C cross-application,g6_gather,w6_ff2,GEMM-AI,active standby,23,23
+"B cross-pattern, same family",g6_gather,g5_fft,GROMACS,self-refresh,53,53
+"B cross-pattern, same family",g6_gather,g5_fft,GROMACS,precharge power-down,52,52
+"B cross-pattern, same family",g6_gather,g5_fft,GROMACS,precharge standby,46,46
+"B cross-pattern, same family",g6_gather,g5_fft,GROMACS,active standby,23,20
+"B cross-pattern, same family",g6_gather,g1_nb25,GROMACS,self-refresh,52,52
+"B cross-pattern, same family",g6_gather,g1_nb25,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g6_gather,g1_nb25,GROMACS,precharge standby,43,43
+"B cross-pattern, same family",g6_gather,g1_nb25,GROMACS,active standby,10,10
+"B cross-pattern, same family",g6_gather,g2_nb50,GROMACS,self-refresh,54,54
+"B cross-pattern, same family",g6_gather,g2_nb50,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g6_gather,g2_nb50,GROMACS,precharge standby,44,44
+"B cross-pattern, same family",g6_gather,g2_nb50,GROMACS,active standby,14,14
+"B cross-pattern, same family",g6_gather,g3_nb75,GROMACS,self-refresh,53,53
+"B cross-pattern, same family",g6_gather,g3_nb75,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g6_gather,g3_nb75,GROMACS,precharge standby,45,45
+"B cross-pattern, same family",g6_gather,g3_nb75,GROMACS,active standby,11,11
+"B cross-pattern, same family",g6_gather,g4_spread,GROMACS,self-refresh,53,53
+"B cross-pattern, same family",g6_gather,g4_spread,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g6_gather,g4_spread,GROMACS,precharge standby,45,45
+"B cross-pattern, same family",g6_gather,g4_spread,GROMACS,active standby,19,19
+C cross-application,g6_gather,sp_rand25,SpMV,self-refresh,50,50
+C cross-application,g6_gather,sp_rand25,SpMV,precharge power-down,49,49
+C cross-application,g6_gather,sp_rand25,SpMV,precharge standby,41,41
+C cross-application,g6_gather,sp_rand25,SpMV,active standby,10,10
+C cross-application,g6_gather,sp_rand50,SpMV,self-refresh,50,50
+C cross-application,g6_gather,sp_rand50,SpMV,precharge power-down,49,49
+C cross-application,g6_gather,sp_rand50,SpMV,precharge standby,40,40
+C cross-application,g6_gather,sp_rand50,SpMV,active standby,10,10
+C cross-application,g6_gather,sp_rand75,SpMV,self-refresh,50,50
+C cross-application,g6_gather,sp_rand75,SpMV,precharge power-down,49,49
+C cross-application,g6_gather,sp_rand75,SpMV,precharge standby,41,41
+C cross-application,g6_gather,sp_rand75,SpMV,active standby,10,10
+C cross-application,g6_gather,sp_sten25,SpMV,self-refresh,50,50
+C cross-application,g6_gather,sp_sten25,SpMV,precharge power-down,50,50
+C cross-application,g6_gather,sp_sten25,SpMV,precharge standby,40,40
+C cross-application,g6_gather,sp_sten25,SpMV,active standby,28,28
+C cross-application,g6_gather,sp_sten50,SpMV,self-refresh,50,50
+C cross-application,g6_gather,sp_sten50,SpMV,precharge power-down,50,50
+C cross-application,g6_gather,sp_sten50,SpMV,precharge standby,41,41
+C cross-application,g6_gather,sp_sten50,SpMV,active standby,25,25
+C cross-application,g6_gather,sp_sten75,SpMV,self-refresh,51,51
+C cross-application,g6_gather,sp_sten75,SpMV,precharge power-down,50,50
+C cross-application,g6_gather,sp_sten75,SpMV,precharge standby,42,42
+C cross-application,g6_gather,sp_sten75,SpMV,active standby,9,9
+C cross-application,g1_nb25,w5_ff1,GEMM-AI,self-refresh,47,47
+C cross-application,g1_nb25,w5_ff1,GEMM-AI,precharge power-down,47,47
+C cross-application,g1_nb25,w5_ff1,GEMM-AI,precharge standby,38,38
+C cross-application,g1_nb25,w5_ff1,GEMM-AI,active standby,19,19
+C cross-application,g1_nb25,w1_q,GEMM-AI,self-refresh,50,50
+C cross-application,g1_nb25,w1_q,GEMM-AI,precharge power-down,49,49
+C cross-application,g1_nb25,w1_q,GEMM-AI,precharge standby,40,40
+C cross-application,g1_nb25,w1_q,GEMM-AI,active standby,25,25
+C cross-application,g1_nb25,w2_k,GEMM-AI,self-refresh,50,50
+C cross-application,g1_nb25,w2_k,GEMM-AI,precharge power-down,49,49
+C cross-application,g1_nb25,w2_k,GEMM-AI,precharge standby,40,40
+C cross-application,g1_nb25,w2_k,GEMM-AI,active standby,25,25
+C cross-application,g1_nb25,w3_v,GEMM-AI,self-refresh,50,50
+C cross-application,g1_nb25,w3_v,GEMM-AI,precharge power-down,49,49
+C cross-application,g1_nb25,w3_v,GEMM-AI,precharge standby,40,40
+C cross-application,g1_nb25,w3_v,GEMM-AI,active standby,24,24
+C cross-application,g1_nb25,w4_o,GEMM-AI,self-refresh,50,50
+C cross-application,g1_nb25,w4_o,GEMM-AI,precharge power-down,49,49
+C cross-application,g1_nb25,w4_o,GEMM-AI,precharge standby,40,40
+C cross-application,g1_nb25,w4_o,GEMM-AI,active standby,24,24
+C cross-application,g1_nb25,w6_ff2,GEMM-AI,self-refresh,50,50
+C cross-application,g1_nb25,w6_ff2,GEMM-AI,precharge power-down,50,50
+C cross-application,g1_nb25,w6_ff2,GEMM-AI,precharge standby,41,41
+C cross-application,g1_nb25,w6_ff2,GEMM-AI,active standby,23,23
+"B cross-pattern, same family",g1_nb25,g5_fft,GROMACS,self-refresh,53,53
+"B cross-pattern, same family",g1_nb25,g5_fft,GROMACS,precharge power-down,52,52
+"B cross-pattern, same family",g1_nb25,g5_fft,GROMACS,precharge standby,46,46
+"B cross-pattern, same family",g1_nb25,g5_fft,GROMACS,active standby,23,20
+"B cross-pattern, same family",g1_nb25,g6_gather,GROMACS,self-refresh,55,55
+"B cross-pattern, same family",g1_nb25,g6_gather,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g1_nb25,g6_gather,GROMACS,precharge standby,46,46
+"B cross-pattern, same family",g1_nb25,g6_gather,GROMACS,active standby,18,18
+"A cross-window, same pattern",g1_nb25,g2_nb50,GROMACS,self-refresh,54,54
+"A cross-window, same pattern",g1_nb25,g2_nb50,GROMACS,precharge power-down,51,51
+"A cross-window, same pattern",g1_nb25,g2_nb50,GROMACS,precharge standby,44,44
+"A cross-window, same pattern",g1_nb25,g2_nb50,GROMACS,active standby,14,14
+"A cross-window, same pattern",g1_nb25,g3_nb75,GROMACS,self-refresh,53,53
+"A cross-window, same pattern",g1_nb25,g3_nb75,GROMACS,precharge power-down,51,51
+"A cross-window, same pattern",g1_nb25,g3_nb75,GROMACS,precharge standby,45,45
+"A cross-window, same pattern",g1_nb25,g3_nb75,GROMACS,active standby,11,11
+"B cross-pattern, same family",g1_nb25,g4_spread,GROMACS,self-refresh,53,53
+"B cross-pattern, same family",g1_nb25,g4_spread,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g1_nb25,g4_spread,GROMACS,precharge standby,45,45
+"B cross-pattern, same family",g1_nb25,g4_spread,GROMACS,active standby,19,19
+C cross-application,g1_nb25,sp_rand25,SpMV,self-refresh,50,50
+C cross-application,g1_nb25,sp_rand25,SpMV,precharge power-down,49,49
+C cross-application,g1_nb25,sp_rand25,SpMV,precharge standby,41,41
+C cross-application,g1_nb25,sp_rand25,SpMV,active standby,10,10
+C cross-application,g1_nb25,sp_rand50,SpMV,self-refresh,50,50
+C cross-application,g1_nb25,sp_rand50,SpMV,precharge power-down,49,49
+C cross-application,g1_nb25,sp_rand50,SpMV,precharge standby,40,40
+C cross-application,g1_nb25,sp_rand50,SpMV,active standby,10,10
+C cross-application,g1_nb25,sp_rand75,SpMV,self-refresh,50,50
+C cross-application,g1_nb25,sp_rand75,SpMV,precharge power-down,49,49
+C cross-application,g1_nb25,sp_rand75,SpMV,precharge standby,41,41
+C cross-application,g1_nb25,sp_rand75,SpMV,active standby,10,10
+C cross-application,g1_nb25,sp_sten25,SpMV,self-refresh,50,50
+C cross-application,g1_nb25,sp_sten25,SpMV,precharge power-down,50,50
+C cross-application,g1_nb25,sp_sten25,SpMV,precharge standby,40,40
+C cross-application,g1_nb25,sp_sten25,SpMV,active standby,28,28
+C cross-application,g1_nb25,sp_sten50,SpMV,self-refresh,50,50
+C cross-application,g1_nb25,sp_sten50,SpMV,precharge power-down,50,50
+C cross-application,g1_nb25,sp_sten50,SpMV,precharge standby,41,41
+C cross-application,g1_nb25,sp_sten50,SpMV,active standby,25,25
+C cross-application,g1_nb25,sp_sten75,SpMV,self-refresh,51,51
+C cross-application,g1_nb25,sp_sten75,SpMV,precharge power-down,50,50
+C cross-application,g1_nb25,sp_sten75,SpMV,precharge standby,42,42
+C cross-application,g1_nb25,sp_sten75,SpMV,active standby,9,9
+C cross-application,g2_nb50,w5_ff1,GEMM-AI,self-refresh,47,47
+C cross-application,g2_nb50,w5_ff1,GEMM-AI,precharge power-down,47,47
+C cross-application,g2_nb50,w5_ff1,GEMM-AI,precharge standby,38,38
+C cross-application,g2_nb50,w5_ff1,GEMM-AI,active standby,19,19
+C cross-application,g2_nb50,w1_q,GEMM-AI,self-refresh,50,50
+C cross-application,g2_nb50,w1_q,GEMM-AI,precharge power-down,49,49
+C cross-application,g2_nb50,w1_q,GEMM-AI,precharge standby,40,40
+C cross-application,g2_nb50,w1_q,GEMM-AI,active standby,25,25
+C cross-application,g2_nb50,w2_k,GEMM-AI,self-refresh,50,50
+C cross-application,g2_nb50,w2_k,GEMM-AI,precharge power-down,49,49
+C cross-application,g2_nb50,w2_k,GEMM-AI,precharge standby,40,40
+C cross-application,g2_nb50,w2_k,GEMM-AI,active standby,25,25
+C cross-application,g2_nb50,w3_v,GEMM-AI,self-refresh,50,50
+C cross-application,g2_nb50,w3_v,GEMM-AI,precharge power-down,49,49
+C cross-application,g2_nb50,w3_v,GEMM-AI,precharge standby,40,40
+C cross-application,g2_nb50,w3_v,GEMM-AI,active standby,24,24
+C cross-application,g2_nb50,w4_o,GEMM-AI,self-refresh,50,50
+C cross-application,g2_nb50,w4_o,GEMM-AI,precharge power-down,49,49
+C cross-application,g2_nb50,w4_o,GEMM-AI,precharge standby,40,40
+C cross-application,g2_nb50,w4_o,GEMM-AI,active standby,24,24
+C cross-application,g2_nb50,w6_ff2,GEMM-AI,self-refresh,50,50
+C cross-application,g2_nb50,w6_ff2,GEMM-AI,precharge power-down,50,50
+C cross-application,g2_nb50,w6_ff2,GEMM-AI,precharge standby,41,41
+C cross-application,g2_nb50,w6_ff2,GEMM-AI,active standby,23,23
+"B cross-pattern, same family",g2_nb50,g5_fft,GROMACS,self-refresh,53,53
+"B cross-pattern, same family",g2_nb50,g5_fft,GROMACS,precharge power-down,52,52
+"B cross-pattern, same family",g2_nb50,g5_fft,GROMACS,precharge standby,46,46
+"B cross-pattern, same family",g2_nb50,g5_fft,GROMACS,active standby,23,23
+"B cross-pattern, same family",g2_nb50,g6_gather,GROMACS,self-refresh,55,55
+"B cross-pattern, same family",g2_nb50,g6_gather,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g2_nb50,g6_gather,GROMACS,precharge standby,46,46
+"B cross-pattern, same family",g2_nb50,g6_gather,GROMACS,active standby,18,18
+"A cross-window, same pattern",g2_nb50,g1_nb25,GROMACS,self-refresh,52,52
+"A cross-window, same pattern",g2_nb50,g1_nb25,GROMACS,precharge power-down,51,51
+"A cross-window, same pattern",g2_nb50,g1_nb25,GROMACS,precharge standby,43,43
+"A cross-window, same pattern",g2_nb50,g1_nb25,GROMACS,active standby,10,10
+"A cross-window, same pattern",g2_nb50,g3_nb75,GROMACS,self-refresh,53,53
+"A cross-window, same pattern",g2_nb50,g3_nb75,GROMACS,precharge power-down,51,51
+"A cross-window, same pattern",g2_nb50,g3_nb75,GROMACS,precharge standby,45,45
+"A cross-window, same pattern",g2_nb50,g3_nb75,GROMACS,active standby,11,11
+"B cross-pattern, same family",g2_nb50,g4_spread,GROMACS,self-refresh,53,53
+"B cross-pattern, same family",g2_nb50,g4_spread,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g2_nb50,g4_spread,GROMACS,precharge standby,45,45
+"B cross-pattern, same family",g2_nb50,g4_spread,GROMACS,active standby,19,19
+C cross-application,g2_nb50,sp_rand25,SpMV,self-refresh,50,50
+C cross-application,g2_nb50,sp_rand25,SpMV,precharge power-down,49,49
+C cross-application,g2_nb50,sp_rand25,SpMV,precharge standby,41,41
+C cross-application,g2_nb50,sp_rand25,SpMV,active standby,10,10
+C cross-application,g2_nb50,sp_rand50,SpMV,self-refresh,50,50
+C cross-application,g2_nb50,sp_rand50,SpMV,precharge power-down,49,49
+C cross-application,g2_nb50,sp_rand50,SpMV,precharge standby,40,40
+C cross-application,g2_nb50,sp_rand50,SpMV,active standby,10,10
+C cross-application,g2_nb50,sp_rand75,SpMV,self-refresh,50,50
+C cross-application,g2_nb50,sp_rand75,SpMV,precharge power-down,49,49
+C cross-application,g2_nb50,sp_rand75,SpMV,precharge standby,41,41
+C cross-application,g2_nb50,sp_rand75,SpMV,active standby,10,10
+C cross-application,g2_nb50,sp_sten25,SpMV,self-refresh,50,50
+C cross-application,g2_nb50,sp_sten25,SpMV,precharge power-down,50,50
+C cross-application,g2_nb50,sp_sten25,SpMV,precharge standby,40,40
+C cross-application,g2_nb50,sp_sten25,SpMV,active standby,28,28
+C cross-application,g2_nb50,sp_sten50,SpMV,self-refresh,50,50
+C cross-application,g2_nb50,sp_sten50,SpMV,precharge power-down,50,50
+C cross-application,g2_nb50,sp_sten50,SpMV,precharge standby,41,41
+C cross-application,g2_nb50,sp_sten50,SpMV,active standby,25,25
+C cross-application,g2_nb50,sp_sten75,SpMV,self-refresh,51,51
+C cross-application,g2_nb50,sp_sten75,SpMV,precharge power-down,50,50
+C cross-application,g2_nb50,sp_sten75,SpMV,precharge standby,42,42
+C cross-application,g2_nb50,sp_sten75,SpMV,active standby,9,9
+C cross-application,g3_nb75,w5_ff1,GEMM-AI,self-refresh,47,47
+C cross-application,g3_nb75,w5_ff1,GEMM-AI,precharge power-down,47,47
+C cross-application,g3_nb75,w5_ff1,GEMM-AI,precharge standby,38,38
+C cross-application,g3_nb75,w5_ff1,GEMM-AI,active standby,19,19
+C cross-application,g3_nb75,w1_q,GEMM-AI,self-refresh,50,50
+C cross-application,g3_nb75,w1_q,GEMM-AI,precharge power-down,49,49
+C cross-application,g3_nb75,w1_q,GEMM-AI,precharge standby,40,40
+C cross-application,g3_nb75,w1_q,GEMM-AI,active standby,25,25
+C cross-application,g3_nb75,w2_k,GEMM-AI,self-refresh,50,50
+C cross-application,g3_nb75,w2_k,GEMM-AI,precharge power-down,49,49
+C cross-application,g3_nb75,w2_k,GEMM-AI,precharge standby,40,40
+C cross-application,g3_nb75,w2_k,GEMM-AI,active standby,25,25
+C cross-application,g3_nb75,w3_v,GEMM-AI,self-refresh,50,50
+C cross-application,g3_nb75,w3_v,GEMM-AI,precharge power-down,49,49
+C cross-application,g3_nb75,w3_v,GEMM-AI,precharge standby,40,40
+C cross-application,g3_nb75,w3_v,GEMM-AI,active standby,24,24
+C cross-application,g3_nb75,w4_o,GEMM-AI,self-refresh,50,50
+C cross-application,g3_nb75,w4_o,GEMM-AI,precharge power-down,49,49
+C cross-application,g3_nb75,w4_o,GEMM-AI,precharge standby,40,40
+C cross-application,g3_nb75,w4_o,GEMM-AI,active standby,24,24
+C cross-application,g3_nb75,w6_ff2,GEMM-AI,self-refresh,50,50
+C cross-application,g3_nb75,w6_ff2,GEMM-AI,precharge power-down,50,50
+C cross-application,g3_nb75,w6_ff2,GEMM-AI,precharge standby,41,41
+C cross-application,g3_nb75,w6_ff2,GEMM-AI,active standby,23,23
+"B cross-pattern, same family",g3_nb75,g5_fft,GROMACS,self-refresh,53,53
+"B cross-pattern, same family",g3_nb75,g5_fft,GROMACS,precharge power-down,52,52
+"B cross-pattern, same family",g3_nb75,g5_fft,GROMACS,precharge standby,46,46
+"B cross-pattern, same family",g3_nb75,g5_fft,GROMACS,active standby,23,22
+"B cross-pattern, same family",g3_nb75,g6_gather,GROMACS,self-refresh,55,55
+"B cross-pattern, same family",g3_nb75,g6_gather,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g3_nb75,g6_gather,GROMACS,precharge standby,46,46
+"B cross-pattern, same family",g3_nb75,g6_gather,GROMACS,active standby,18,18
+"A cross-window, same pattern",g3_nb75,g1_nb25,GROMACS,self-refresh,52,52
+"A cross-window, same pattern",g3_nb75,g1_nb25,GROMACS,precharge power-down,51,51
+"A cross-window, same pattern",g3_nb75,g1_nb25,GROMACS,precharge standby,43,43
+"A cross-window, same pattern",g3_nb75,g1_nb25,GROMACS,active standby,10,10
+"A cross-window, same pattern",g3_nb75,g2_nb50,GROMACS,self-refresh,54,54
+"A cross-window, same pattern",g3_nb75,g2_nb50,GROMACS,precharge power-down,51,51
+"A cross-window, same pattern",g3_nb75,g2_nb50,GROMACS,precharge standby,44,44
+"A cross-window, same pattern",g3_nb75,g2_nb50,GROMACS,active standby,14,14
+"B cross-pattern, same family",g3_nb75,g4_spread,GROMACS,self-refresh,53,53
+"B cross-pattern, same family",g3_nb75,g4_spread,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g3_nb75,g4_spread,GROMACS,precharge standby,45,45
+"B cross-pattern, same family",g3_nb75,g4_spread,GROMACS,active standby,19,19
+C cross-application,g3_nb75,sp_rand25,SpMV,self-refresh,50,50
+C cross-application,g3_nb75,sp_rand25,SpMV,precharge power-down,49,49
+C cross-application,g3_nb75,sp_rand25,SpMV,precharge standby,41,41
+C cross-application,g3_nb75,sp_rand25,SpMV,active standby,10,10
+C cross-application,g3_nb75,sp_rand50,SpMV,self-refresh,50,50
+C cross-application,g3_nb75,sp_rand50,SpMV,precharge power-down,49,49
+C cross-application,g3_nb75,sp_rand50,SpMV,precharge standby,40,40
+C cross-application,g3_nb75,sp_rand50,SpMV,active standby,10,10
+C cross-application,g3_nb75,sp_rand75,SpMV,self-refresh,50,50
+C cross-application,g3_nb75,sp_rand75,SpMV,precharge power-down,49,49
+C cross-application,g3_nb75,sp_rand75,SpMV,precharge standby,41,41
+C cross-application,g3_nb75,sp_rand75,SpMV,active standby,10,10
+C cross-application,g3_nb75,sp_sten25,SpMV,self-refresh,50,50
+C cross-application,g3_nb75,sp_sten25,SpMV,precharge power-down,50,50
+C cross-application,g3_nb75,sp_sten25,SpMV,precharge standby,40,40
+C cross-application,g3_nb75,sp_sten25,SpMV,active standby,28,28
+C cross-application,g3_nb75,sp_sten50,SpMV,self-refresh,50,50
+C cross-application,g3_nb75,sp_sten50,SpMV,precharge power-down,50,50
+C cross-application,g3_nb75,sp_sten50,SpMV,precharge standby,41,41
+C cross-application,g3_nb75,sp_sten50,SpMV,active standby,25,25
+C cross-application,g3_nb75,sp_sten75,SpMV,self-refresh,51,51
+C cross-application,g3_nb75,sp_sten75,SpMV,precharge power-down,50,50
+C cross-application,g3_nb75,sp_sten75,SpMV,precharge standby,42,42
+C cross-application,g3_nb75,sp_sten75,SpMV,active standby,9,9
+C cross-application,g4_spread,w5_ff1,GEMM-AI,self-refresh,47,47
+C cross-application,g4_spread,w5_ff1,GEMM-AI,precharge power-down,47,47
+C cross-application,g4_spread,w5_ff1,GEMM-AI,precharge standby,38,38
+C cross-application,g4_spread,w5_ff1,GEMM-AI,active standby,19,19
+C cross-application,g4_spread,w1_q,GEMM-AI,self-refresh,50,50
+C cross-application,g4_spread,w1_q,GEMM-AI,precharge power-down,49,49
+C cross-application,g4_spread,w1_q,GEMM-AI,precharge standby,40,40
+C cross-application,g4_spread,w1_q,GEMM-AI,active standby,25,25
+C cross-application,g4_spread,w2_k,GEMM-AI,self-refresh,50,50
+C cross-application,g4_spread,w2_k,GEMM-AI,precharge power-down,49,49
+C cross-application,g4_spread,w2_k,GEMM-AI,precharge standby,40,40
+C cross-application,g4_spread,w2_k,GEMM-AI,active standby,25,25
+C cross-application,g4_spread,w3_v,GEMM-AI,self-refresh,50,50
+C cross-application,g4_spread,w3_v,GEMM-AI,precharge power-down,49,49
+C cross-application,g4_spread,w3_v,GEMM-AI,precharge standby,40,40
+C cross-application,g4_spread,w3_v,GEMM-AI,active standby,24,24
+C cross-application,g4_spread,w4_o,GEMM-AI,self-refresh,50,50
+C cross-application,g4_spread,w4_o,GEMM-AI,precharge power-down,49,49
+C cross-application,g4_spread,w4_o,GEMM-AI,precharge standby,40,40
+C cross-application,g4_spread,w4_o,GEMM-AI,active standby,24,24
+C cross-application,g4_spread,w6_ff2,GEMM-AI,self-refresh,50,50
+C cross-application,g4_spread,w6_ff2,GEMM-AI,precharge power-down,50,50
+C cross-application,g4_spread,w6_ff2,GEMM-AI,precharge standby,41,41
+C cross-application,g4_spread,w6_ff2,GEMM-AI,active standby,23,23
+"B cross-pattern, same family",g4_spread,g5_fft,GROMACS,self-refresh,53,53
+"B cross-pattern, same family",g4_spread,g5_fft,GROMACS,precharge power-down,52,52
+"B cross-pattern, same family",g4_spread,g5_fft,GROMACS,precharge standby,46,46
+"B cross-pattern, same family",g4_spread,g5_fft,GROMACS,active standby,23,23
+"B cross-pattern, same family",g4_spread,g6_gather,GROMACS,self-refresh,55,55
+"B cross-pattern, same family",g4_spread,g6_gather,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g4_spread,g6_gather,GROMACS,precharge standby,46,46
+"B cross-pattern, same family",g4_spread,g6_gather,GROMACS,active standby,18,18
+"B cross-pattern, same family",g4_spread,g1_nb25,GROMACS,self-refresh,52,52
+"B cross-pattern, same family",g4_spread,g1_nb25,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g4_spread,g1_nb25,GROMACS,precharge standby,43,43
+"B cross-pattern, same family",g4_spread,g1_nb25,GROMACS,active standby,10,10
+"B cross-pattern, same family",g4_spread,g2_nb50,GROMACS,self-refresh,54,54
+"B cross-pattern, same family",g4_spread,g2_nb50,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g4_spread,g2_nb50,GROMACS,precharge standby,44,44
+"B cross-pattern, same family",g4_spread,g2_nb50,GROMACS,active standby,14,14
+"B cross-pattern, same family",g4_spread,g3_nb75,GROMACS,self-refresh,53,53
+"B cross-pattern, same family",g4_spread,g3_nb75,GROMACS,precharge power-down,51,51
+"B cross-pattern, same family",g4_spread,g3_nb75,GROMACS,precharge standby,45,45
+"B cross-pattern, same family",g4_spread,g3_nb75,GROMACS,active standby,11,11
+C cross-application,g4_spread,sp_rand25,SpMV,self-refresh,50,50
+C cross-application,g4_spread,sp_rand25,SpMV,precharge power-down,49,49
+C cross-application,g4_spread,sp_rand25,SpMV,precharge standby,41,41
+C cross-application,g4_spread,sp_rand25,SpMV,active standby,10,10
+C cross-application,g4_spread,sp_rand50,SpMV,self-refresh,50,50
+C cross-application,g4_spread,sp_rand50,SpMV,precharge power-down,49,49
+C cross-application,g4_spread,sp_rand50,SpMV,precharge standby,40,40
+C cross-application,g4_spread,sp_rand50,SpMV,active standby,10,10
+C cross-application,g4_spread,sp_rand75,SpMV,self-refresh,50,50
+C cross-application,g4_spread,sp_rand75,SpMV,precharge power-down,49,49
+C cross-application,g4_spread,sp_rand75,SpMV,precharge standby,41,41
+C cross-application,g4_spread,sp_rand75,SpMV,active standby,10,10
+C cross-application,g4_spread,sp_sten25,SpMV,self-refresh,50,50
+C cross-application,g4_spread,sp_sten25,SpMV,precharge power-down,50,50
+C cross-application,g4_spread,sp_sten25,SpMV,precharge standby,40,40
+C cross-application,g4_spread,sp_sten25,SpMV,active standby,28,28
+C cross-application,g4_spread,sp_sten50,SpMV,self-refresh,50,50
+C cross-application,g4_spread,sp_sten50,SpMV,precharge power-down,50,50
+C cross-application,g4_spread,sp_sten50,SpMV,precharge standby,41,41
+C cross-application,g4_spread,sp_sten50,SpMV,active standby,25,25
+C cross-application,g4_spread,sp_sten75,SpMV,self-refresh,51,51
+C cross-application,g4_spread,sp_sten75,SpMV,precharge power-down,50,50
+C cross-application,g4_spread,sp_sten75,SpMV,precharge standby,42,42
+C cross-application,g4_spread,sp_sten75,SpMV,active standby,9,9
+C cross-application,sp_rand25,w5_ff1,GEMM-AI,self-refresh,47,47
+C cross-application,sp_rand25,w5_ff1,GEMM-AI,precharge power-down,47,47
+C cross-application,sp_rand25,w5_ff1,GEMM-AI,precharge standby,38,38
+C cross-application,sp_rand25,w5_ff1,GEMM-AI,active standby,19,19
+C cross-application,sp_rand25,w1_q,GEMM-AI,self-refresh,50,50
+C cross-application,sp_rand25,w1_q,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_rand25,w1_q,GEMM-AI,precharge standby,40,40
+C cross-application,sp_rand25,w1_q,GEMM-AI,active standby,25,25
+C cross-application,sp_rand25,w2_k,GEMM-AI,self-refresh,50,50
+C cross-application,sp_rand25,w2_k,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_rand25,w2_k,GEMM-AI,precharge standby,40,40
+C cross-application,sp_rand25,w2_k,GEMM-AI,active standby,25,25
+C cross-application,sp_rand25,w3_v,GEMM-AI,self-refresh,50,50
+C cross-application,sp_rand25,w3_v,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_rand25,w3_v,GEMM-AI,precharge standby,40,40
+C cross-application,sp_rand25,w3_v,GEMM-AI,active standby,24,24
+C cross-application,sp_rand25,w4_o,GEMM-AI,self-refresh,50,50
+C cross-application,sp_rand25,w4_o,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_rand25,w4_o,GEMM-AI,precharge standby,40,40
+C cross-application,sp_rand25,w4_o,GEMM-AI,active standby,24,24
+C cross-application,sp_rand25,w6_ff2,GEMM-AI,self-refresh,50,50
+C cross-application,sp_rand25,w6_ff2,GEMM-AI,precharge power-down,50,50
+C cross-application,sp_rand25,w6_ff2,GEMM-AI,precharge standby,41,41
+C cross-application,sp_rand25,w6_ff2,GEMM-AI,active standby,23,23
+C cross-application,sp_rand25,g5_fft,GROMACS,self-refresh,53,53
+C cross-application,sp_rand25,g5_fft,GROMACS,precharge power-down,52,52
+C cross-application,sp_rand25,g5_fft,GROMACS,precharge standby,46,46
+C cross-application,sp_rand25,g5_fft,GROMACS,active standby,23,15
+C cross-application,sp_rand25,g6_gather,GROMACS,self-refresh,55,55
+C cross-application,sp_rand25,g6_gather,GROMACS,precharge power-down,51,51
+C cross-application,sp_rand25,g6_gather,GROMACS,precharge standby,46,46
+C cross-application,sp_rand25,g6_gather,GROMACS,active standby,18,17
+C cross-application,sp_rand25,g1_nb25,GROMACS,self-refresh,52,52
+C cross-application,sp_rand25,g1_nb25,GROMACS,precharge power-down,51,51
+C cross-application,sp_rand25,g1_nb25,GROMACS,precharge standby,43,43
+C cross-application,sp_rand25,g1_nb25,GROMACS,active standby,10,10
+C cross-application,sp_rand25,g2_nb50,GROMACS,self-refresh,54,54
+C cross-application,sp_rand25,g2_nb50,GROMACS,precharge power-down,51,51
+C cross-application,sp_rand25,g2_nb50,GROMACS,precharge standby,44,44
+C cross-application,sp_rand25,g2_nb50,GROMACS,active standby,14,14
+C cross-application,sp_rand25,g3_nb75,GROMACS,self-refresh,53,53
+C cross-application,sp_rand25,g3_nb75,GROMACS,precharge power-down,51,51
+C cross-application,sp_rand25,g3_nb75,GROMACS,precharge standby,45,45
+C cross-application,sp_rand25,g3_nb75,GROMACS,active standby,11,11
+C cross-application,sp_rand25,g4_spread,GROMACS,self-refresh,53,53
+C cross-application,sp_rand25,g4_spread,GROMACS,precharge power-down,51,51
+C cross-application,sp_rand25,g4_spread,GROMACS,precharge standby,45,45
+C cross-application,sp_rand25,g4_spread,GROMACS,active standby,19,18
+"A cross-window, same pattern",sp_rand25,sp_rand50,SpMV,self-refresh,50,50
+"A cross-window, same pattern",sp_rand25,sp_rand50,SpMV,precharge power-down,49,49
+"A cross-window, same pattern",sp_rand25,sp_rand50,SpMV,precharge standby,40,40
+"A cross-window, same pattern",sp_rand25,sp_rand50,SpMV,active standby,10,10
+"A cross-window, same pattern",sp_rand25,sp_rand75,SpMV,self-refresh,50,50
+"A cross-window, same pattern",sp_rand25,sp_rand75,SpMV,precharge power-down,49,49
+"A cross-window, same pattern",sp_rand25,sp_rand75,SpMV,precharge standby,41,41
+"A cross-window, same pattern",sp_rand25,sp_rand75,SpMV,active standby,10,10
+"B cross-pattern, same family",sp_rand25,sp_sten25,SpMV,self-refresh,50,50
+"B cross-pattern, same family",sp_rand25,sp_sten25,SpMV,precharge power-down,50,50
+"B cross-pattern, same family",sp_rand25,sp_sten25,SpMV,precharge standby,40,40
+"B cross-pattern, same family",sp_rand25,sp_sten25,SpMV,active standby,28,28
+"B cross-pattern, same family",sp_rand25,sp_sten50,SpMV,self-refresh,50,50
+"B cross-pattern, same family",sp_rand25,sp_sten50,SpMV,precharge power-down,50,50
+"B cross-pattern, same family",sp_rand25,sp_sten50,SpMV,precharge standby,41,41
+"B cross-pattern, same family",sp_rand25,sp_sten50,SpMV,active standby,25,25
+"B cross-pattern, same family",sp_rand25,sp_sten75,SpMV,self-refresh,51,51
+"B cross-pattern, same family",sp_rand25,sp_sten75,SpMV,precharge power-down,50,50
+"B cross-pattern, same family",sp_rand25,sp_sten75,SpMV,precharge standby,42,42
+"B cross-pattern, same family",sp_rand25,sp_sten75,SpMV,active standby,9,9
+C cross-application,sp_rand50,w5_ff1,GEMM-AI,self-refresh,47,47
+C cross-application,sp_rand50,w5_ff1,GEMM-AI,precharge power-down,47,47
+C cross-application,sp_rand50,w5_ff1,GEMM-AI,precharge standby,38,38
+C cross-application,sp_rand50,w5_ff1,GEMM-AI,active standby,19,19
+C cross-application,sp_rand50,w1_q,GEMM-AI,self-refresh,50,50
+C cross-application,sp_rand50,w1_q,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_rand50,w1_q,GEMM-AI,precharge standby,40,40
+C cross-application,sp_rand50,w1_q,GEMM-AI,active standby,25,25
+C cross-application,sp_rand50,w2_k,GEMM-AI,self-refresh,50,50
+C cross-application,sp_rand50,w2_k,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_rand50,w2_k,GEMM-AI,precharge standby,40,40
+C cross-application,sp_rand50,w2_k,GEMM-AI,active standby,25,25
+C cross-application,sp_rand50,w3_v,GEMM-AI,self-refresh,50,50
+C cross-application,sp_rand50,w3_v,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_rand50,w3_v,GEMM-AI,precharge standby,40,40
+C cross-application,sp_rand50,w3_v,GEMM-AI,active standby,24,24
+C cross-application,sp_rand50,w4_o,GEMM-AI,self-refresh,50,50
+C cross-application,sp_rand50,w4_o,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_rand50,w4_o,GEMM-AI,precharge standby,40,40
+C cross-application,sp_rand50,w4_o,GEMM-AI,active standby,24,24
+C cross-application,sp_rand50,w6_ff2,GEMM-AI,self-refresh,50,50
+C cross-application,sp_rand50,w6_ff2,GEMM-AI,precharge power-down,50,50
+C cross-application,sp_rand50,w6_ff2,GEMM-AI,precharge standby,41,41
+C cross-application,sp_rand50,w6_ff2,GEMM-AI,active standby,23,23
+C cross-application,sp_rand50,g5_fft,GROMACS,self-refresh,53,53
+C cross-application,sp_rand50,g5_fft,GROMACS,precharge power-down,52,52
+C cross-application,sp_rand50,g5_fft,GROMACS,precharge standby,46,46
+C cross-application,sp_rand50,g5_fft,GROMACS,active standby,23,15
+C cross-application,sp_rand50,g6_gather,GROMACS,self-refresh,55,55
+C cross-application,sp_rand50,g6_gather,GROMACS,precharge power-down,51,51
+C cross-application,sp_rand50,g6_gather,GROMACS,precharge standby,46,46
+C cross-application,sp_rand50,g6_gather,GROMACS,active standby,18,17
+C cross-application,sp_rand50,g1_nb25,GROMACS,self-refresh,52,52
+C cross-application,sp_rand50,g1_nb25,GROMACS,precharge power-down,51,51
+C cross-application,sp_rand50,g1_nb25,GROMACS,precharge standby,43,43
+C cross-application,sp_rand50,g1_nb25,GROMACS,active standby,10,10
+C cross-application,sp_rand50,g2_nb50,GROMACS,self-refresh,54,54
+C cross-application,sp_rand50,g2_nb50,GROMACS,precharge power-down,51,51
+C cross-application,sp_rand50,g2_nb50,GROMACS,precharge standby,44,44
+C cross-application,sp_rand50,g2_nb50,GROMACS,active standby,14,14
+C cross-application,sp_rand50,g3_nb75,GROMACS,self-refresh,53,53
+C cross-application,sp_rand50,g3_nb75,GROMACS,precharge power-down,51,51
+C cross-application,sp_rand50,g3_nb75,GROMACS,precharge standby,45,45
+C cross-application,sp_rand50,g3_nb75,GROMACS,active standby,11,11
+C cross-application,sp_rand50,g4_spread,GROMACS,self-refresh,53,53
+C cross-application,sp_rand50,g4_spread,GROMACS,precharge power-down,51,51
+C cross-application,sp_rand50,g4_spread,GROMACS,precharge standby,45,45
+C cross-application,sp_rand50,g4_spread,GROMACS,active standby,19,18
+"A cross-window, same pattern",sp_rand50,sp_rand25,SpMV,self-refresh,50,50
+"A cross-window, same pattern",sp_rand50,sp_rand25,SpMV,precharge power-down,49,49
+"A cross-window, same pattern",sp_rand50,sp_rand25,SpMV,precharge standby,41,41
+"A cross-window, same pattern",sp_rand50,sp_rand25,SpMV,active standby,10,10
+"A cross-window, same pattern",sp_rand50,sp_rand75,SpMV,self-refresh,50,50
+"A cross-window, same pattern",sp_rand50,sp_rand75,SpMV,precharge power-down,49,49
+"A cross-window, same pattern",sp_rand50,sp_rand75,SpMV,precharge standby,41,41
+"A cross-window, same pattern",sp_rand50,sp_rand75,SpMV,active standby,10,10
+"B cross-pattern, same family",sp_rand50,sp_sten25,SpMV,self-refresh,50,50
+"B cross-pattern, same family",sp_rand50,sp_sten25,SpMV,precharge power-down,50,50
+"B cross-pattern, same family",sp_rand50,sp_sten25,SpMV,precharge standby,40,40
+"B cross-pattern, same family",sp_rand50,sp_sten25,SpMV,active standby,28,28
+"B cross-pattern, same family",sp_rand50,sp_sten50,SpMV,self-refresh,50,50
+"B cross-pattern, same family",sp_rand50,sp_sten50,SpMV,precharge power-down,50,50
+"B cross-pattern, same family",sp_rand50,sp_sten50,SpMV,precharge standby,41,41
+"B cross-pattern, same family",sp_rand50,sp_sten50,SpMV,active standby,25,25
+"B cross-pattern, same family",sp_rand50,sp_sten75,SpMV,self-refresh,51,51
+"B cross-pattern, same family",sp_rand50,sp_sten75,SpMV,precharge power-down,50,50
+"B cross-pattern, same family",sp_rand50,sp_sten75,SpMV,precharge standby,42,42
+"B cross-pattern, same family",sp_rand50,sp_sten75,SpMV,active standby,9,9
+C cross-application,sp_rand75,w5_ff1,GEMM-AI,self-refresh,47,47
+C cross-application,sp_rand75,w5_ff1,GEMM-AI,precharge power-down,47,47
+C cross-application,sp_rand75,w5_ff1,GEMM-AI,precharge standby,38,38
+C cross-application,sp_rand75,w5_ff1,GEMM-AI,active standby,19,19
+C cross-application,sp_rand75,w1_q,GEMM-AI,self-refresh,50,50
+C cross-application,sp_rand75,w1_q,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_rand75,w1_q,GEMM-AI,precharge standby,40,40
+C cross-application,sp_rand75,w1_q,GEMM-AI,active standby,25,25
+C cross-application,sp_rand75,w2_k,GEMM-AI,self-refresh,50,50
+C cross-application,sp_rand75,w2_k,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_rand75,w2_k,GEMM-AI,precharge standby,40,40
+C cross-application,sp_rand75,w2_k,GEMM-AI,active standby,25,25
+C cross-application,sp_rand75,w3_v,GEMM-AI,self-refresh,50,50
+C cross-application,sp_rand75,w3_v,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_rand75,w3_v,GEMM-AI,precharge standby,40,40
+C cross-application,sp_rand75,w3_v,GEMM-AI,active standby,24,24
+C cross-application,sp_rand75,w4_o,GEMM-AI,self-refresh,50,50
+C cross-application,sp_rand75,w4_o,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_rand75,w4_o,GEMM-AI,precharge standby,40,40
+C cross-application,sp_rand75,w4_o,GEMM-AI,active standby,24,24
+C cross-application,sp_rand75,w6_ff2,GEMM-AI,self-refresh,50,50
+C cross-application,sp_rand75,w6_ff2,GEMM-AI,precharge power-down,50,50
+C cross-application,sp_rand75,w6_ff2,GEMM-AI,precharge standby,41,41
+C cross-application,sp_rand75,w6_ff2,GEMM-AI,active standby,23,23
+C cross-application,sp_rand75,g5_fft,GROMACS,self-refresh,53,53
+C cross-application,sp_rand75,g5_fft,GROMACS,precharge power-down,52,52
+C cross-application,sp_rand75,g5_fft,GROMACS,precharge standby,46,46
+C cross-application,sp_rand75,g5_fft,GROMACS,active standby,23,15
+C cross-application,sp_rand75,g6_gather,GROMACS,self-refresh,55,55
+C cross-application,sp_rand75,g6_gather,GROMACS,precharge power-down,51,51
+C cross-application,sp_rand75,g6_gather,GROMACS,precharge standby,46,46
+C cross-application,sp_rand75,g6_gather,GROMACS,active standby,18,17
+C cross-application,sp_rand75,g1_nb25,GROMACS,self-refresh,52,52
+C cross-application,sp_rand75,g1_nb25,GROMACS,precharge power-down,51,51
+C cross-application,sp_rand75,g1_nb25,GROMACS,precharge standby,43,43
+C cross-application,sp_rand75,g1_nb25,GROMACS,active standby,10,10
+C cross-application,sp_rand75,g2_nb50,GROMACS,self-refresh,54,54
+C cross-application,sp_rand75,g2_nb50,GROMACS,precharge power-down,51,51
+C cross-application,sp_rand75,g2_nb50,GROMACS,precharge standby,44,44
+C cross-application,sp_rand75,g2_nb50,GROMACS,active standby,14,14
+C cross-application,sp_rand75,g3_nb75,GROMACS,self-refresh,53,53
+C cross-application,sp_rand75,g3_nb75,GROMACS,precharge power-down,51,51
+C cross-application,sp_rand75,g3_nb75,GROMACS,precharge standby,45,45
+C cross-application,sp_rand75,g3_nb75,GROMACS,active standby,11,11
+C cross-application,sp_rand75,g4_spread,GROMACS,self-refresh,53,53
+C cross-application,sp_rand75,g4_spread,GROMACS,precharge power-down,51,51
+C cross-application,sp_rand75,g4_spread,GROMACS,precharge standby,45,45
+C cross-application,sp_rand75,g4_spread,GROMACS,active standby,19,18
+"A cross-window, same pattern",sp_rand75,sp_rand25,SpMV,self-refresh,50,50
+"A cross-window, same pattern",sp_rand75,sp_rand25,SpMV,precharge power-down,49,49
+"A cross-window, same pattern",sp_rand75,sp_rand25,SpMV,precharge standby,41,41
+"A cross-window, same pattern",sp_rand75,sp_rand25,SpMV,active standby,10,10
+"A cross-window, same pattern",sp_rand75,sp_rand50,SpMV,self-refresh,50,50
+"A cross-window, same pattern",sp_rand75,sp_rand50,SpMV,precharge power-down,49,49
+"A cross-window, same pattern",sp_rand75,sp_rand50,SpMV,precharge standby,40,40
+"A cross-window, same pattern",sp_rand75,sp_rand50,SpMV,active standby,10,10
+"B cross-pattern, same family",sp_rand75,sp_sten25,SpMV,self-refresh,50,50
+"B cross-pattern, same family",sp_rand75,sp_sten25,SpMV,precharge power-down,50,50
+"B cross-pattern, same family",sp_rand75,sp_sten25,SpMV,precharge standby,40,40
+"B cross-pattern, same family",sp_rand75,sp_sten25,SpMV,active standby,28,28
+"B cross-pattern, same family",sp_rand75,sp_sten50,SpMV,self-refresh,50,50
+"B cross-pattern, same family",sp_rand75,sp_sten50,SpMV,precharge power-down,50,50
+"B cross-pattern, same family",sp_rand75,sp_sten50,SpMV,precharge standby,41,41
+"B cross-pattern, same family",sp_rand75,sp_sten50,SpMV,active standby,25,25
+"B cross-pattern, same family",sp_rand75,sp_sten75,SpMV,self-refresh,51,51
+"B cross-pattern, same family",sp_rand75,sp_sten75,SpMV,precharge power-down,50,50
+"B cross-pattern, same family",sp_rand75,sp_sten75,SpMV,precharge standby,42,42
+"B cross-pattern, same family",sp_rand75,sp_sten75,SpMV,active standby,9,9
+C cross-application,sp_sten25,w5_ff1,GEMM-AI,self-refresh,47,47
+C cross-application,sp_sten25,w5_ff1,GEMM-AI,precharge power-down,47,47
+C cross-application,sp_sten25,w5_ff1,GEMM-AI,precharge standby,38,38
+C cross-application,sp_sten25,w5_ff1,GEMM-AI,active standby,19,19
+C cross-application,sp_sten25,w1_q,GEMM-AI,self-refresh,50,50
+C cross-application,sp_sten25,w1_q,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_sten25,w1_q,GEMM-AI,precharge standby,40,40
+C cross-application,sp_sten25,w1_q,GEMM-AI,active standby,25,25
+C cross-application,sp_sten25,w2_k,GEMM-AI,self-refresh,50,50
+C cross-application,sp_sten25,w2_k,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_sten25,w2_k,GEMM-AI,precharge standby,40,40
+C cross-application,sp_sten25,w2_k,GEMM-AI,active standby,25,25
+C cross-application,sp_sten25,w3_v,GEMM-AI,self-refresh,50,50
+C cross-application,sp_sten25,w3_v,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_sten25,w3_v,GEMM-AI,precharge standby,40,40
+C cross-application,sp_sten25,w3_v,GEMM-AI,active standby,24,24
+C cross-application,sp_sten25,w4_o,GEMM-AI,self-refresh,50,50
+C cross-application,sp_sten25,w4_o,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_sten25,w4_o,GEMM-AI,precharge standby,40,40
+C cross-application,sp_sten25,w4_o,GEMM-AI,active standby,24,24
+C cross-application,sp_sten25,w6_ff2,GEMM-AI,self-refresh,50,50
+C cross-application,sp_sten25,w6_ff2,GEMM-AI,precharge power-down,50,50
+C cross-application,sp_sten25,w6_ff2,GEMM-AI,precharge standby,41,41
+C cross-application,sp_sten25,w6_ff2,GEMM-AI,active standby,23,23
+C cross-application,sp_sten25,g5_fft,GROMACS,self-refresh,53,53
+C cross-application,sp_sten25,g5_fft,GROMACS,precharge power-down,52,52
+C cross-application,sp_sten25,g5_fft,GROMACS,precharge standby,46,46
+C cross-application,sp_sten25,g5_fft,GROMACS,active standby,23,23
+C cross-application,sp_sten25,g6_gather,GROMACS,self-refresh,55,55
+C cross-application,sp_sten25,g6_gather,GROMACS,precharge power-down,51,51
+C cross-application,sp_sten25,g6_gather,GROMACS,precharge standby,46,46
+C cross-application,sp_sten25,g6_gather,GROMACS,active standby,18,18
+C cross-application,sp_sten25,g1_nb25,GROMACS,self-refresh,52,52
+C cross-application,sp_sten25,g1_nb25,GROMACS,precharge power-down,51,51
+C cross-application,sp_sten25,g1_nb25,GROMACS,precharge standby,43,43
+C cross-application,sp_sten25,g1_nb25,GROMACS,active standby,10,10
+C cross-application,sp_sten25,g2_nb50,GROMACS,self-refresh,54,54
+C cross-application,sp_sten25,g2_nb50,GROMACS,precharge power-down,51,51
+C cross-application,sp_sten25,g2_nb50,GROMACS,precharge standby,44,44
+C cross-application,sp_sten25,g2_nb50,GROMACS,active standby,14,14
+C cross-application,sp_sten25,g3_nb75,GROMACS,self-refresh,53,53
+C cross-application,sp_sten25,g3_nb75,GROMACS,precharge power-down,51,51
+C cross-application,sp_sten25,g3_nb75,GROMACS,precharge standby,45,45
+C cross-application,sp_sten25,g3_nb75,GROMACS,active standby,11,11
+C cross-application,sp_sten25,g4_spread,GROMACS,self-refresh,53,53
+C cross-application,sp_sten25,g4_spread,GROMACS,precharge power-down,51,51
+C cross-application,sp_sten25,g4_spread,GROMACS,precharge standby,45,45
+C cross-application,sp_sten25,g4_spread,GROMACS,active standby,19,19
+"B cross-pattern, same family",sp_sten25,sp_rand25,SpMV,self-refresh,50,50
+"B cross-pattern, same family",sp_sten25,sp_rand25,SpMV,precharge power-down,49,49
+"B cross-pattern, same family",sp_sten25,sp_rand25,SpMV,precharge standby,41,41
+"B cross-pattern, same family",sp_sten25,sp_rand25,SpMV,active standby,10,10
+"B cross-pattern, same family",sp_sten25,sp_rand50,SpMV,self-refresh,50,50
+"B cross-pattern, same family",sp_sten25,sp_rand50,SpMV,precharge power-down,49,49
+"B cross-pattern, same family",sp_sten25,sp_rand50,SpMV,precharge standby,40,40
+"B cross-pattern, same family",sp_sten25,sp_rand50,SpMV,active standby,10,10
+"B cross-pattern, same family",sp_sten25,sp_rand75,SpMV,self-refresh,50,50
+"B cross-pattern, same family",sp_sten25,sp_rand75,SpMV,precharge power-down,49,49
+"B cross-pattern, same family",sp_sten25,sp_rand75,SpMV,precharge standby,41,41
+"B cross-pattern, same family",sp_sten25,sp_rand75,SpMV,active standby,10,10
+"A cross-window, same pattern",sp_sten25,sp_sten50,SpMV,self-refresh,50,50
+"A cross-window, same pattern",sp_sten25,sp_sten50,SpMV,precharge power-down,50,50
+"A cross-window, same pattern",sp_sten25,sp_sten50,SpMV,precharge standby,41,41
+"A cross-window, same pattern",sp_sten25,sp_sten50,SpMV,active standby,25,25
+"A cross-window, same pattern",sp_sten25,sp_sten75,SpMV,self-refresh,51,51
+"A cross-window, same pattern",sp_sten25,sp_sten75,SpMV,precharge power-down,50,50
+"A cross-window, same pattern",sp_sten25,sp_sten75,SpMV,precharge standby,42,42
+"A cross-window, same pattern",sp_sten25,sp_sten75,SpMV,active standby,9,9
+C cross-application,sp_sten50,w5_ff1,GEMM-AI,self-refresh,47,47
+C cross-application,sp_sten50,w5_ff1,GEMM-AI,precharge power-down,47,47
+C cross-application,sp_sten50,w5_ff1,GEMM-AI,precharge standby,38,38
+C cross-application,sp_sten50,w5_ff1,GEMM-AI,active standby,19,19
+C cross-application,sp_sten50,w1_q,GEMM-AI,self-refresh,50,50
+C cross-application,sp_sten50,w1_q,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_sten50,w1_q,GEMM-AI,precharge standby,40,40
+C cross-application,sp_sten50,w1_q,GEMM-AI,active standby,25,25
+C cross-application,sp_sten50,w2_k,GEMM-AI,self-refresh,50,50
+C cross-application,sp_sten50,w2_k,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_sten50,w2_k,GEMM-AI,precharge standby,40,40
+C cross-application,sp_sten50,w2_k,GEMM-AI,active standby,25,25
+C cross-application,sp_sten50,w3_v,GEMM-AI,self-refresh,50,50
+C cross-application,sp_sten50,w3_v,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_sten50,w3_v,GEMM-AI,precharge standby,40,40
+C cross-application,sp_sten50,w3_v,GEMM-AI,active standby,24,24
+C cross-application,sp_sten50,w4_o,GEMM-AI,self-refresh,50,50
+C cross-application,sp_sten50,w4_o,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_sten50,w4_o,GEMM-AI,precharge standby,40,40
+C cross-application,sp_sten50,w4_o,GEMM-AI,active standby,24,24
+C cross-application,sp_sten50,w6_ff2,GEMM-AI,self-refresh,50,50
+C cross-application,sp_sten50,w6_ff2,GEMM-AI,precharge power-down,50,50
+C cross-application,sp_sten50,w6_ff2,GEMM-AI,precharge standby,41,41
+C cross-application,sp_sten50,w6_ff2,GEMM-AI,active standby,23,23
+C cross-application,sp_sten50,g5_fft,GROMACS,self-refresh,53,53
+C cross-application,sp_sten50,g5_fft,GROMACS,precharge power-down,52,52
+C cross-application,sp_sten50,g5_fft,GROMACS,precharge standby,46,46
+C cross-application,sp_sten50,g5_fft,GROMACS,active standby,23,23
+C cross-application,sp_sten50,g6_gather,GROMACS,self-refresh,55,55
+C cross-application,sp_sten50,g6_gather,GROMACS,precharge power-down,51,51
+C cross-application,sp_sten50,g6_gather,GROMACS,precharge standby,46,46
+C cross-application,sp_sten50,g6_gather,GROMACS,active standby,18,18
+C cross-application,sp_sten50,g1_nb25,GROMACS,self-refresh,52,52
+C cross-application,sp_sten50,g1_nb25,GROMACS,precharge power-down,51,51
+C cross-application,sp_sten50,g1_nb25,GROMACS,precharge standby,43,43
+C cross-application,sp_sten50,g1_nb25,GROMACS,active standby,10,10
+C cross-application,sp_sten50,g2_nb50,GROMACS,self-refresh,54,54
+C cross-application,sp_sten50,g2_nb50,GROMACS,precharge power-down,51,51
+C cross-application,sp_sten50,g2_nb50,GROMACS,precharge standby,44,44
+C cross-application,sp_sten50,g2_nb50,GROMACS,active standby,14,14
+C cross-application,sp_sten50,g3_nb75,GROMACS,self-refresh,53,53
+C cross-application,sp_sten50,g3_nb75,GROMACS,precharge power-down,51,51
+C cross-application,sp_sten50,g3_nb75,GROMACS,precharge standby,45,45
+C cross-application,sp_sten50,g3_nb75,GROMACS,active standby,11,11
+C cross-application,sp_sten50,g4_spread,GROMACS,self-refresh,53,53
+C cross-application,sp_sten50,g4_spread,GROMACS,precharge power-down,51,51
+C cross-application,sp_sten50,g4_spread,GROMACS,precharge standby,45,45
+C cross-application,sp_sten50,g4_spread,GROMACS,active standby,19,19
+"B cross-pattern, same family",sp_sten50,sp_rand25,SpMV,self-refresh,50,50
+"B cross-pattern, same family",sp_sten50,sp_rand25,SpMV,precharge power-down,49,49
+"B cross-pattern, same family",sp_sten50,sp_rand25,SpMV,precharge standby,41,41
+"B cross-pattern, same family",sp_sten50,sp_rand25,SpMV,active standby,10,10
+"B cross-pattern, same family",sp_sten50,sp_rand50,SpMV,self-refresh,50,50
+"B cross-pattern, same family",sp_sten50,sp_rand50,SpMV,precharge power-down,49,49
+"B cross-pattern, same family",sp_sten50,sp_rand50,SpMV,precharge standby,40,40
+"B cross-pattern, same family",sp_sten50,sp_rand50,SpMV,active standby,10,10
+"B cross-pattern, same family",sp_sten50,sp_rand75,SpMV,self-refresh,50,50
+"B cross-pattern, same family",sp_sten50,sp_rand75,SpMV,precharge power-down,49,49
+"B cross-pattern, same family",sp_sten50,sp_rand75,SpMV,precharge standby,41,41
+"B cross-pattern, same family",sp_sten50,sp_rand75,SpMV,active standby,10,10
+"A cross-window, same pattern",sp_sten50,sp_sten25,SpMV,self-refresh,50,50
+"A cross-window, same pattern",sp_sten50,sp_sten25,SpMV,precharge power-down,50,50
+"A cross-window, same pattern",sp_sten50,sp_sten25,SpMV,precharge standby,40,40
+"A cross-window, same pattern",sp_sten50,sp_sten25,SpMV,active standby,28,28
+"A cross-window, same pattern",sp_sten50,sp_sten75,SpMV,self-refresh,51,51
+"A cross-window, same pattern",sp_sten50,sp_sten75,SpMV,precharge power-down,50,50
+"A cross-window, same pattern",sp_sten50,sp_sten75,SpMV,precharge standby,42,42
+"A cross-window, same pattern",sp_sten50,sp_sten75,SpMV,active standby,9,9
+C cross-application,sp_sten75,w5_ff1,GEMM-AI,self-refresh,47,47
+C cross-application,sp_sten75,w5_ff1,GEMM-AI,precharge power-down,47,47
+C cross-application,sp_sten75,w5_ff1,GEMM-AI,precharge standby,38,38
+C cross-application,sp_sten75,w5_ff1,GEMM-AI,active standby,19,19
+C cross-application,sp_sten75,w1_q,GEMM-AI,self-refresh,50,50
+C cross-application,sp_sten75,w1_q,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_sten75,w1_q,GEMM-AI,precharge standby,40,40
+C cross-application,sp_sten75,w1_q,GEMM-AI,active standby,25,25
+C cross-application,sp_sten75,w2_k,GEMM-AI,self-refresh,50,50
+C cross-application,sp_sten75,w2_k,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_sten75,w2_k,GEMM-AI,precharge standby,40,40
+C cross-application,sp_sten75,w2_k,GEMM-AI,active standby,25,25
+C cross-application,sp_sten75,w3_v,GEMM-AI,self-refresh,50,50
+C cross-application,sp_sten75,w3_v,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_sten75,w3_v,GEMM-AI,precharge standby,40,40
+C cross-application,sp_sten75,w3_v,GEMM-AI,active standby,24,24
+C cross-application,sp_sten75,w4_o,GEMM-AI,self-refresh,50,50
+C cross-application,sp_sten75,w4_o,GEMM-AI,precharge power-down,49,49
+C cross-application,sp_sten75,w4_o,GEMM-AI,precharge standby,40,40
+C cross-application,sp_sten75,w4_o,GEMM-AI,active standby,24,24
+C cross-application,sp_sten75,w6_ff2,GEMM-AI,self-refresh,50,50
+C cross-application,sp_sten75,w6_ff2,GEMM-AI,precharge power-down,50,50
+C cross-application,sp_sten75,w6_ff2,GEMM-AI,precharge standby,41,41
+C cross-application,sp_sten75,w6_ff2,GEMM-AI,active standby,23,23
+C cross-application,sp_sten75,g5_fft,GROMACS,self-refresh,53,53
+C cross-application,sp_sten75,g5_fft,GROMACS,precharge power-down,52,52
+C cross-application,sp_sten75,g5_fft,GROMACS,precharge standby,46,46
+C cross-application,sp_sten75,g5_fft,GROMACS,active standby,23,20
+C cross-application,sp_sten75,g6_gather,GROMACS,self-refresh,55,55
+C cross-application,sp_sten75,g6_gather,GROMACS,precharge power-down,51,51
+C cross-application,sp_sten75,g6_gather,GROMACS,precharge standby,46,46
+C cross-application,sp_sten75,g6_gather,GROMACS,active standby,18,18
+C cross-application,sp_sten75,g1_nb25,GROMACS,self-refresh,52,52
+C cross-application,sp_sten75,g1_nb25,GROMACS,precharge power-down,51,51
+C cross-application,sp_sten75,g1_nb25,GROMACS,precharge standby,43,43
+C cross-application,sp_sten75,g1_nb25,GROMACS,active standby,10,10
+C cross-application,sp_sten75,g2_nb50,GROMACS,self-refresh,54,54
+C cross-application,sp_sten75,g2_nb50,GROMACS,precharge power-down,51,51
+C cross-application,sp_sten75,g2_nb50,GROMACS,precharge standby,44,44
+C cross-application,sp_sten75,g2_nb50,GROMACS,active standby,14,14
+C cross-application,sp_sten75,g3_nb75,GROMACS,self-refresh,53,53
+C cross-application,sp_sten75,g3_nb75,GROMACS,precharge power-down,51,51
+C cross-application,sp_sten75,g3_nb75,GROMACS,precharge standby,45,45
+C cross-application,sp_sten75,g3_nb75,GROMACS,active standby,11,11
+C cross-application,sp_sten75,g4_spread,GROMACS,self-refresh,53,53
+C cross-application,sp_sten75,g4_spread,GROMACS,precharge power-down,51,51
+C cross-application,sp_sten75,g4_spread,GROMACS,precharge standby,45,45
+C cross-application,sp_sten75,g4_spread,GROMACS,active standby,19,19
+"B cross-pattern, same family",sp_sten75,sp_rand25,SpMV,self-refresh,50,50
+"B cross-pattern, same family",sp_sten75,sp_rand25,SpMV,precharge power-down,49,49
+"B cross-pattern, same family",sp_sten75,sp_rand25,SpMV,precharge standby,41,41
+"B cross-pattern, same family",sp_sten75,sp_rand25,SpMV,active standby,10,10
+"B cross-pattern, same family",sp_sten75,sp_rand50,SpMV,self-refresh,50,50
+"B cross-pattern, same family",sp_sten75,sp_rand50,SpMV,precharge power-down,49,49
+"B cross-pattern, same family",sp_sten75,sp_rand50,SpMV,precharge standby,40,40
+"B cross-pattern, same family",sp_sten75,sp_rand50,SpMV,active standby,10,10
+"B cross-pattern, same family",sp_sten75,sp_rand75,SpMV,self-refresh,50,50
+"B cross-pattern, same family",sp_sten75,sp_rand75,SpMV,precharge power-down,49,49
+"B cross-pattern, same family",sp_sten75,sp_rand75,SpMV,precharge standby,41,41
+"B cross-pattern, same family",sp_sten75,sp_rand75,SpMV,active standby,10,10
+"A cross-window, same pattern",sp_sten75,sp_sten25,SpMV,self-refresh,50,50
+"A cross-window, same pattern",sp_sten75,sp_sten25,SpMV,precharge power-down,50,50
+"A cross-window, same pattern",sp_sten75,sp_sten25,SpMV,precharge standby,40,40
+"A cross-window, same pattern",sp_sten75,sp_sten25,SpMV,active standby,28,28
+"A cross-window, same pattern",sp_sten75,sp_sten50,SpMV,self-refresh,50,50
+"A cross-window, same pattern",sp_sten75,sp_sten50,SpMV,precharge power-down,50,50
+"A cross-window, same pattern",sp_sten75,sp_sten50,SpMV,precharge standby,41,41
+"A cross-window, same pattern",sp_sten75,sp_sten50,SpMV,active standby,25,25
+"D pooled, leave one window out",all other windows,w5_ff1,GEMM-AI,self-refresh,47,47
+"D pooled, leave one window out",all other windows,w5_ff1,GEMM-AI,precharge power-down,47,47
+"D pooled, leave one window out",all other windows,w5_ff1,GEMM-AI,precharge standby,38,38
+"D pooled, leave one window out",all other windows,w5_ff1,GEMM-AI,active standby,19,19
+"D pooled, leave one window out",all other windows,w1_q,GEMM-AI,self-refresh,50,50
+"D pooled, leave one window out",all other windows,w1_q,GEMM-AI,precharge power-down,49,49
+"D pooled, leave one window out",all other windows,w1_q,GEMM-AI,precharge standby,40,40
+"D pooled, leave one window out",all other windows,w1_q,GEMM-AI,active standby,25,25
+"D pooled, leave one window out",all other windows,w2_k,GEMM-AI,self-refresh,50,50
+"D pooled, leave one window out",all other windows,w2_k,GEMM-AI,precharge power-down,49,49
+"D pooled, leave one window out",all other windows,w2_k,GEMM-AI,precharge standby,40,40
+"D pooled, leave one window out",all other windows,w2_k,GEMM-AI,active standby,25,25
+"D pooled, leave one window out",all other windows,w3_v,GEMM-AI,self-refresh,50,50
+"D pooled, leave one window out",all other windows,w3_v,GEMM-AI,precharge power-down,49,49
+"D pooled, leave one window out",all other windows,w3_v,GEMM-AI,precharge standby,40,40
+"D pooled, leave one window out",all other windows,w3_v,GEMM-AI,active standby,24,24
+"D pooled, leave one window out",all other windows,w4_o,GEMM-AI,self-refresh,50,50
+"D pooled, leave one window out",all other windows,w4_o,GEMM-AI,precharge power-down,49,49
+"D pooled, leave one window out",all other windows,w4_o,GEMM-AI,precharge standby,40,40
+"D pooled, leave one window out",all other windows,w4_o,GEMM-AI,active standby,24,24
+"D pooled, leave one window out",all other windows,w6_ff2,GEMM-AI,self-refresh,50,50
+"D pooled, leave one window out",all other windows,w6_ff2,GEMM-AI,precharge power-down,50,50
+"D pooled, leave one window out",all other windows,w6_ff2,GEMM-AI,precharge standby,41,41
+"D pooled, leave one window out",all other windows,w6_ff2,GEMM-AI,active standby,23,23
+"D pooled, leave one window out",all other windows,g5_fft,GROMACS,self-refresh,53,53
+"D pooled, leave one window out",all other windows,g5_fft,GROMACS,precharge power-down,52,52
+"D pooled, leave one window out",all other windows,g5_fft,GROMACS,precharge standby,46,46
+"D pooled, leave one window out",all other windows,g5_fft,GROMACS,active standby,23,23
+"D pooled, leave one window out",all other windows,g6_gather,GROMACS,self-refresh,55,55
+"D pooled, leave one window out",all other windows,g6_gather,GROMACS,precharge power-down,51,51
+"D pooled, leave one window out",all other windows,g6_gather,GROMACS,precharge standby,46,46
+"D pooled, leave one window out",all other windows,g6_gather,GROMACS,active standby,18,18
+"D pooled, leave one window out",all other windows,g1_nb25,GROMACS,self-refresh,52,52
+"D pooled, leave one window out",all other windows,g1_nb25,GROMACS,precharge power-down,51,51
+"D pooled, leave one window out",all other windows,g1_nb25,GROMACS,precharge standby,43,43
+"D pooled, leave one window out",all other windows,g1_nb25,GROMACS,active standby,10,10
+"D pooled, leave one window out",all other windows,g2_nb50,GROMACS,self-refresh,54,54
+"D pooled, leave one window out",all other windows,g2_nb50,GROMACS,precharge power-down,51,51
+"D pooled, leave one window out",all other windows,g2_nb50,GROMACS,precharge standby,44,44
+"D pooled, leave one window out",all other windows,g2_nb50,GROMACS,active standby,14,14
+"D pooled, leave one window out",all other windows,g3_nb75,GROMACS,self-refresh,53,53
+"D pooled, leave one window out",all other windows,g3_nb75,GROMACS,precharge power-down,51,51
+"D pooled, leave one window out",all other windows,g3_nb75,GROMACS,precharge standby,45,45
+"D pooled, leave one window out",all other windows,g3_nb75,GROMACS,active standby,11,11
+"D pooled, leave one window out",all other windows,g4_spread,GROMACS,self-refresh,53,53
+"D pooled, leave one window out",all other windows,g4_spread,GROMACS,precharge power-down,51,51
+"D pooled, leave one window out",all other windows,g4_spread,GROMACS,precharge standby,45,45
+"D pooled, leave one window out",all other windows,g4_spread,GROMACS,active standby,19,19
+"D pooled, leave one window out",all other windows,sp_rand25,SpMV,self-refresh,50,50
+"D pooled, leave one window out",all other windows,sp_rand25,SpMV,precharge power-down,49,49
+"D pooled, leave one window out",all other windows,sp_rand25,SpMV,precharge standby,41,41
+"D pooled, leave one window out",all other windows,sp_rand25,SpMV,active standby,10,10
+"D pooled, leave one window out",all other windows,sp_rand50,SpMV,self-refresh,50,50
+"D pooled, leave one window out",all other windows,sp_rand50,SpMV,precharge power-down,49,49
+"D pooled, leave one window out",all other windows,sp_rand50,SpMV,precharge standby,40,40
+"D pooled, leave one window out",all other windows,sp_rand50,SpMV,active standby,10,10
+"D pooled, leave one window out",all other windows,sp_rand75,SpMV,self-refresh,50,50
+"D pooled, leave one window out",all other windows,sp_rand75,SpMV,precharge power-down,49,49
+"D pooled, leave one window out",all other windows,sp_rand75,SpMV,precharge standby,41,41
+"D pooled, leave one window out",all other windows,sp_rand75,SpMV,active standby,10,10
+"D pooled, leave one window out",all other windows,sp_sten25,SpMV,self-refresh,50,50
+"D pooled, leave one window out",all other windows,sp_sten25,SpMV,precharge power-down,50,50
+"D pooled, leave one window out",all other windows,sp_sten25,SpMV,precharge standby,40,40
+"D pooled, leave one window out",all other windows,sp_sten25,SpMV,active standby,28,28
+"D pooled, leave one window out",all other windows,sp_sten50,SpMV,self-refresh,50,50
+"D pooled, leave one window out",all other windows,sp_sten50,SpMV,precharge power-down,50,50
+"D pooled, leave one window out",all other windows,sp_sten50,SpMV,precharge standby,41,41
+"D pooled, leave one window out",all other windows,sp_sten50,SpMV,active standby,25,25
+"D pooled, leave one window out",all other windows,sp_sten75,SpMV,self-refresh,51,51
+"D pooled, leave one window out",all other windows,sp_sten75,SpMV,precharge power-down,50,50
+"D pooled, leave one window out",all other windows,sp_sten75,SpMV,precharge standby,42,42
+"D pooled, leave one window out",all other windows,sp_sten75,SpMV,active standby,9,9
+E leave one family out,pooled GROMACS+SpMV,w5_ff1,GEMM-AI,self-refresh,47,47
+E leave one family out,pooled GROMACS+SpMV,w5_ff1,GEMM-AI,precharge power-down,47,47
+E leave one family out,pooled GROMACS+SpMV,w5_ff1,GEMM-AI,precharge standby,38,38
+E leave one family out,pooled GROMACS+SpMV,w5_ff1,GEMM-AI,active standby,19,19
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w5_ff1,GEMM-AI,self-refresh,47,47
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w5_ff1,GEMM-AI,precharge power-down,47,47
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w5_ff1,GEMM-AI,precharge standby,38,38
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w5_ff1,GEMM-AI,active standby,19,19
+E leave one family out,pooled GROMACS+SpMV,w1_q,GEMM-AI,self-refresh,50,50
+E leave one family out,pooled GROMACS+SpMV,w1_q,GEMM-AI,precharge power-down,49,49
+E leave one family out,pooled GROMACS+SpMV,w1_q,GEMM-AI,precharge standby,40,40
+E leave one family out,pooled GROMACS+SpMV,w1_q,GEMM-AI,active standby,25,25
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w1_q,GEMM-AI,self-refresh,50,50
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w1_q,GEMM-AI,precharge power-down,49,49
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w1_q,GEMM-AI,precharge standby,40,40
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w1_q,GEMM-AI,active standby,25,25
+E leave one family out,pooled GROMACS+SpMV,w2_k,GEMM-AI,self-refresh,50,50
+E leave one family out,pooled GROMACS+SpMV,w2_k,GEMM-AI,precharge power-down,49,49
+E leave one family out,pooled GROMACS+SpMV,w2_k,GEMM-AI,precharge standby,40,40
+E leave one family out,pooled GROMACS+SpMV,w2_k,GEMM-AI,active standby,25,25
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w2_k,GEMM-AI,self-refresh,50,50
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w2_k,GEMM-AI,precharge power-down,49,49
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w2_k,GEMM-AI,precharge standby,40,40
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w2_k,GEMM-AI,active standby,25,25
+E leave one family out,pooled GROMACS+SpMV,w3_v,GEMM-AI,self-refresh,50,50
+E leave one family out,pooled GROMACS+SpMV,w3_v,GEMM-AI,precharge power-down,49,49
+E leave one family out,pooled GROMACS+SpMV,w3_v,GEMM-AI,precharge standby,40,40
+E leave one family out,pooled GROMACS+SpMV,w3_v,GEMM-AI,active standby,24,24
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w3_v,GEMM-AI,self-refresh,50,50
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w3_v,GEMM-AI,precharge power-down,49,49
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w3_v,GEMM-AI,precharge standby,40,40
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w3_v,GEMM-AI,active standby,24,24
+E leave one family out,pooled GROMACS+SpMV,w4_o,GEMM-AI,self-refresh,50,50
+E leave one family out,pooled GROMACS+SpMV,w4_o,GEMM-AI,precharge power-down,49,49
+E leave one family out,pooled GROMACS+SpMV,w4_o,GEMM-AI,precharge standby,40,40
+E leave one family out,pooled GROMACS+SpMV,w4_o,GEMM-AI,active standby,24,24
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w4_o,GEMM-AI,self-refresh,50,50
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w4_o,GEMM-AI,precharge power-down,49,49
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w4_o,GEMM-AI,precharge standby,40,40
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w4_o,GEMM-AI,active standby,24,24
+E leave one family out,pooled GROMACS+SpMV,w6_ff2,GEMM-AI,self-refresh,50,50
+E leave one family out,pooled GROMACS+SpMV,w6_ff2,GEMM-AI,precharge power-down,50,50
+E leave one family out,pooled GROMACS+SpMV,w6_ff2,GEMM-AI,precharge standby,41,41
+E leave one family out,pooled GROMACS+SpMV,w6_ff2,GEMM-AI,active standby,23,23
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w6_ff2,GEMM-AI,self-refresh,50,50
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w6_ff2,GEMM-AI,precharge power-down,50,50
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w6_ff2,GEMM-AI,precharge standby,41,41
+"F3 transfer b, recalibrate a",pooled GROMACS+SpMV,w6_ff2,GEMM-AI,active standby,23,23
+E leave one family out,pooled GEMM-AI+SpMV,g5_fft,GROMACS,self-refresh,53,53
+E leave one family out,pooled GEMM-AI+SpMV,g5_fft,GROMACS,precharge power-down,52,52
+E leave one family out,pooled GEMM-AI+SpMV,g5_fft,GROMACS,precharge standby,46,46
+E leave one family out,pooled GEMM-AI+SpMV,g5_fft,GROMACS,active standby,23,23
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g5_fft,GROMACS,self-refresh,53,53
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g5_fft,GROMACS,precharge power-down,52,52
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g5_fft,GROMACS,precharge standby,46,46
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g5_fft,GROMACS,active standby,23,23
+E leave one family out,pooled GEMM-AI+SpMV,g6_gather,GROMACS,self-refresh,55,55
+E leave one family out,pooled GEMM-AI+SpMV,g6_gather,GROMACS,precharge power-down,51,51
+E leave one family out,pooled GEMM-AI+SpMV,g6_gather,GROMACS,precharge standby,46,46
+E leave one family out,pooled GEMM-AI+SpMV,g6_gather,GROMACS,active standby,18,18
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g6_gather,GROMACS,self-refresh,55,55
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g6_gather,GROMACS,precharge power-down,51,51
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g6_gather,GROMACS,precharge standby,46,46
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g6_gather,GROMACS,active standby,18,18
+E leave one family out,pooled GEMM-AI+SpMV,g1_nb25,GROMACS,self-refresh,52,52
+E leave one family out,pooled GEMM-AI+SpMV,g1_nb25,GROMACS,precharge power-down,51,51
+E leave one family out,pooled GEMM-AI+SpMV,g1_nb25,GROMACS,precharge standby,43,43
+E leave one family out,pooled GEMM-AI+SpMV,g1_nb25,GROMACS,active standby,10,10
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g1_nb25,GROMACS,self-refresh,52,52
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g1_nb25,GROMACS,precharge power-down,51,51
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g1_nb25,GROMACS,precharge standby,43,43
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g1_nb25,GROMACS,active standby,10,10
+E leave one family out,pooled GEMM-AI+SpMV,g2_nb50,GROMACS,self-refresh,54,54
+E leave one family out,pooled GEMM-AI+SpMV,g2_nb50,GROMACS,precharge power-down,51,51
+E leave one family out,pooled GEMM-AI+SpMV,g2_nb50,GROMACS,precharge standby,44,44
+E leave one family out,pooled GEMM-AI+SpMV,g2_nb50,GROMACS,active standby,14,14
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g2_nb50,GROMACS,self-refresh,54,54
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g2_nb50,GROMACS,precharge power-down,51,51
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g2_nb50,GROMACS,precharge standby,44,44
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g2_nb50,GROMACS,active standby,14,14
+E leave one family out,pooled GEMM-AI+SpMV,g3_nb75,GROMACS,self-refresh,53,53
+E leave one family out,pooled GEMM-AI+SpMV,g3_nb75,GROMACS,precharge power-down,51,51
+E leave one family out,pooled GEMM-AI+SpMV,g3_nb75,GROMACS,precharge standby,45,45
+E leave one family out,pooled GEMM-AI+SpMV,g3_nb75,GROMACS,active standby,11,11
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g3_nb75,GROMACS,self-refresh,53,53
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g3_nb75,GROMACS,precharge power-down,51,51
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g3_nb75,GROMACS,precharge standby,45,45
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g3_nb75,GROMACS,active standby,11,11
+E leave one family out,pooled GEMM-AI+SpMV,g4_spread,GROMACS,self-refresh,53,53
+E leave one family out,pooled GEMM-AI+SpMV,g4_spread,GROMACS,precharge power-down,51,51
+E leave one family out,pooled GEMM-AI+SpMV,g4_spread,GROMACS,precharge standby,45,45
+E leave one family out,pooled GEMM-AI+SpMV,g4_spread,GROMACS,active standby,19,19
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g4_spread,GROMACS,self-refresh,53,53
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g4_spread,GROMACS,precharge power-down,51,51
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g4_spread,GROMACS,precharge standby,45,45
+"F3 transfer b, recalibrate a",pooled GEMM-AI+SpMV,g4_spread,GROMACS,active standby,19,19
+E leave one family out,pooled GEMM-AI+GROMACS,sp_rand25,SpMV,self-refresh,50,50
+E leave one family out,pooled GEMM-AI+GROMACS,sp_rand25,SpMV,precharge power-down,49,49
+E leave one family out,pooled GEMM-AI+GROMACS,sp_rand25,SpMV,precharge standby,41,41
+E leave one family out,pooled GEMM-AI+GROMACS,sp_rand25,SpMV,active standby,10,10
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_rand25,SpMV,self-refresh,50,50
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_rand25,SpMV,precharge power-down,49,49
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_rand25,SpMV,precharge standby,41,41
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_rand25,SpMV,active standby,10,10
+E leave one family out,pooled GEMM-AI+GROMACS,sp_rand50,SpMV,self-refresh,50,50
+E leave one family out,pooled GEMM-AI+GROMACS,sp_rand50,SpMV,precharge power-down,49,49
+E leave one family out,pooled GEMM-AI+GROMACS,sp_rand50,SpMV,precharge standby,40,40
+E leave one family out,pooled GEMM-AI+GROMACS,sp_rand50,SpMV,active standby,10,10
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_rand50,SpMV,self-refresh,50,50
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_rand50,SpMV,precharge power-down,49,49
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_rand50,SpMV,precharge standby,40,40
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_rand50,SpMV,active standby,10,10
+E leave one family out,pooled GEMM-AI+GROMACS,sp_rand75,SpMV,self-refresh,50,50
+E leave one family out,pooled GEMM-AI+GROMACS,sp_rand75,SpMV,precharge power-down,49,49
+E leave one family out,pooled GEMM-AI+GROMACS,sp_rand75,SpMV,precharge standby,41,41
+E leave one family out,pooled GEMM-AI+GROMACS,sp_rand75,SpMV,active standby,10,10
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_rand75,SpMV,self-refresh,50,50
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_rand75,SpMV,precharge power-down,49,49
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_rand75,SpMV,precharge standby,41,41
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_rand75,SpMV,active standby,10,10
+E leave one family out,pooled GEMM-AI+GROMACS,sp_sten25,SpMV,self-refresh,50,50
+E leave one family out,pooled GEMM-AI+GROMACS,sp_sten25,SpMV,precharge power-down,50,50
+E leave one family out,pooled GEMM-AI+GROMACS,sp_sten25,SpMV,precharge standby,40,40
+E leave one family out,pooled GEMM-AI+GROMACS,sp_sten25,SpMV,active standby,28,28
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_sten25,SpMV,self-refresh,50,50
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_sten25,SpMV,precharge power-down,50,50
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_sten25,SpMV,precharge standby,40,40
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_sten25,SpMV,active standby,28,28
+E leave one family out,pooled GEMM-AI+GROMACS,sp_sten50,SpMV,self-refresh,50,50
+E leave one family out,pooled GEMM-AI+GROMACS,sp_sten50,SpMV,precharge power-down,50,50
+E leave one family out,pooled GEMM-AI+GROMACS,sp_sten50,SpMV,precharge standby,41,41
+E leave one family out,pooled GEMM-AI+GROMACS,sp_sten50,SpMV,active standby,25,25
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_sten50,SpMV,self-refresh,50,50
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_sten50,SpMV,precharge power-down,50,50
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_sten50,SpMV,precharge standby,41,41
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_sten50,SpMV,active standby,25,25
+E leave one family out,pooled GEMM-AI+GROMACS,sp_sten75,SpMV,self-refresh,51,51
+E leave one family out,pooled GEMM-AI+GROMACS,sp_sten75,SpMV,precharge power-down,50,50
+E leave one family out,pooled GEMM-AI+GROMACS,sp_sten75,SpMV,precharge standby,42,42
+E leave one family out,pooled GEMM-AI+GROMACS,sp_sten75,SpMV,active standby,9,9
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_sten75,SpMV,self-refresh,51,51
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_sten75,SpMV,precharge power-down,50,50
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_sten75,SpMV,precharge standby,42,42
+"F3 transfer b, recalibrate a",pooled GEMM-AI+GROMACS,sp_sten75,SpMV,active standby,9,9

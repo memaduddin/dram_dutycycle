@@ -1,0 +1,721 @@
+variant,family,window,state,constraint,choice,best,regret,feasible,violates,subopt
+"own coefficients, fitted and held-out candidates",GEMM-AI,w1_q,none,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w1_q,none,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w1_q,self-refresh,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w1_q,self-refresh,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w1_q,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w1_q,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w1_q,precharge standby,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w1_q,precharge standby,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w1_q,active standby,none,100.0,100.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w1_q,active standby,latency,100.0,100.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w2_k,none,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w2_k,none,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w2_k,self-refresh,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w2_k,self-refresh,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w2_k,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w2_k,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w2_k,precharge standby,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w2_k,precharge standby,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w2_k,active standby,none,100.0,100.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w2_k,active standby,latency,100.0,100.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w3_v,none,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w3_v,none,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w3_v,self-refresh,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w3_v,self-refresh,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w3_v,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w3_v,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w3_v,precharge standby,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w3_v,precharge standby,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w3_v,active standby,none,100.0,100.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w3_v,active standby,latency,100.0,100.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w4_o,none,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w4_o,none,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w4_o,self-refresh,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w4_o,self-refresh,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w4_o,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w4_o,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w4_o,precharge standby,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w4_o,precharge standby,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w4_o,active standby,none,100.0,100.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w4_o,active standby,latency,100.0,100.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w5_ff1,none,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w5_ff1,none,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w5_ff1,self-refresh,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w5_ff1,self-refresh,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w5_ff1,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w5_ff1,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w5_ff1,precharge standby,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w5_ff1,precharge standby,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w5_ff1,active standby,none,100.0,100.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w5_ff1,active standby,latency,100.0,100.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w6_ff2,none,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w6_ff2,none,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w6_ff2,self-refresh,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w6_ff2,self-refresh,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w6_ff2,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w6_ff2,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w6_ff2,precharge standby,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w6_ff2,precharge standby,latency,12.0,12.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w6_ff2,active standby,none,100.0,100.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",GEMM-AI,w6_ff2,active standby,latency,100.0,100.0,0.0,4,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g1_nb25,none,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g1_nb25,none,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g1_nb25,self-refresh,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g1_nb25,self-refresh,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g1_nb25,precharge power-down,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g1_nb25,precharge power-down,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g1_nb25,precharge standby,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g1_nb25,precharge standby,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g1_nb25,active standby,none,100.0,100.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g1_nb25,active standby,latency,100.0,100.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g2_nb50,none,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g2_nb50,none,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g2_nb50,self-refresh,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g2_nb50,self-refresh,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g2_nb50,precharge power-down,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g2_nb50,precharge power-down,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g2_nb50,precharge standby,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g2_nb50,precharge standby,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g2_nb50,active standby,none,100.0,100.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g2_nb50,active standby,latency,100.0,100.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g3_nb75,none,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g3_nb75,none,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g3_nb75,self-refresh,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g3_nb75,self-refresh,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g3_nb75,precharge power-down,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g3_nb75,precharge power-down,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g3_nb75,precharge standby,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g3_nb75,precharge standby,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g3_nb75,active standby,none,100.0,100.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g3_nb75,active standby,latency,100.0,100.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g4_spread,none,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g4_spread,none,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g4_spread,self-refresh,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g4_spread,self-refresh,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g4_spread,precharge power-down,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g4_spread,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g4_spread,precharge standby,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g4_spread,precharge standby,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g4_spread,active standby,none,100.0,100.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g4_spread,active standby,latency,100.0,100.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g5_fft,none,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g5_fft,none,latency,25.0,25.0,0.0,3,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g5_fft,self-refresh,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g5_fft,self-refresh,latency,25.0,25.0,0.0,3,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g5_fft,precharge power-down,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g5_fft,precharge power-down,latency,25.0,25.0,0.0,3,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g5_fft,precharge standby,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g5_fft,precharge standby,latency,25.0,25.0,0.0,3,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g5_fft,active standby,none,100.0,100.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g5_fft,active standby,latency,100.0,100.0,0.0,3,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g6_gather,none,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g6_gather,none,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g6_gather,self-refresh,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g6_gather,self-refresh,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g6_gather,precharge power-down,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g6_gather,precharge power-down,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g6_gather,precharge standby,none,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g6_gather,precharge standby,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g6_gather,active standby,none,100.0,100.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",GROMACS,g6_gather,active standby,latency,100.0,100.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand25,none,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand25,none,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand25,self-refresh,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand25,self-refresh,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand25,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand25,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand25,precharge standby,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand25,precharge standby,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand25,active standby,none,100.0,100.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand25,active standby,latency,100.0,100.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand50,none,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand50,none,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand50,self-refresh,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand50,self-refresh,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand50,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand50,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand50,precharge standby,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand50,precharge standby,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand50,active standby,none,100.0,100.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand50,active standby,latency,100.0,100.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand75,none,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand75,none,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand75,self-refresh,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand75,self-refresh,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand75,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand75,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand75,precharge standby,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand75,precharge standby,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand75,active standby,none,100.0,100.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_rand75,active standby,latency,100.0,100.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten25,none,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten25,none,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten25,self-refresh,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten25,self-refresh,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten25,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten25,precharge power-down,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten25,precharge standby,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten25,precharge standby,latency,8.0,8.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten25,active standby,none,100.0,100.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten25,active standby,latency,100.0,100.0,0.0,7,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten50,none,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten50,none,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten50,self-refresh,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten50,self-refresh,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten50,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten50,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten50,precharge standby,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten50,precharge standby,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten50,active standby,none,100.0,100.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten50,active standby,latency,100.0,100.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten75,none,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten75,none,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten75,self-refresh,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten75,self-refresh,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten75,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten75,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten75,precharge standby,none,6.0,6.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten75,precharge standby,latency,9.0,9.0,0.0,6,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten75,active standby,none,100.0,100.0,0.0,9,False,False
+"own coefficients, fitted and held-out candidates",SpMV,sp48_sten75,active standby,latency,100.0,100.0,0.0,6,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w1_q,none,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w1_q,none,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w1_q,self-refresh,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w1_q,self-refresh,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w1_q,precharge power-down,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w1_q,precharge power-down,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w1_q,precharge standby,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w1_q,precharge standby,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w1_q,active standby,none,10.0,10.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w1_q,active standby,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w2_k,none,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w2_k,none,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w2_k,self-refresh,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w2_k,self-refresh,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w2_k,precharge power-down,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w2_k,precharge power-down,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w2_k,precharge standby,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w2_k,precharge standby,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w2_k,active standby,none,10.0,10.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w2_k,active standby,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w3_v,none,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w3_v,none,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w3_v,self-refresh,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w3_v,self-refresh,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w3_v,precharge power-down,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w3_v,precharge power-down,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w3_v,precharge standby,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w3_v,precharge standby,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w3_v,active standby,none,10.0,10.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w3_v,active standby,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w4_o,none,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w4_o,none,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w4_o,self-refresh,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w4_o,self-refresh,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w4_o,precharge power-down,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w4_o,precharge power-down,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w4_o,precharge standby,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w4_o,precharge standby,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w4_o,active standby,none,10.0,10.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w4_o,active standby,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w5_ff1,none,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w5_ff1,none,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w5_ff1,self-refresh,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w5_ff1,self-refresh,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w5_ff1,precharge power-down,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w5_ff1,precharge power-down,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w5_ff1,precharge standby,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w5_ff1,precharge standby,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w5_ff1,active standby,none,10.0,10.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w5_ff1,active standby,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w6_ff2,none,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w6_ff2,none,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w6_ff2,self-refresh,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w6_ff2,self-refresh,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w6_ff2,precharge power-down,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w6_ff2,precharge power-down,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w6_ff2,precharge standby,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w6_ff2,precharge standby,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w6_ff2,active standby,none,10.0,10.0,0.0,4,False,False
+"own coefficients, held-out candidates only",GEMM-AI,w6_ff2,active standby,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GROMACS,g1_nb25,none,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g1_nb25,none,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g1_nb25,self-refresh,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g1_nb25,self-refresh,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g1_nb25,precharge power-down,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g1_nb25,precharge power-down,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g1_nb25,precharge standby,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g1_nb25,precharge standby,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g1_nb25,active standby,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g1_nb25,active standby,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g2_nb50,none,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g2_nb50,none,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g2_nb50,self-refresh,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g2_nb50,self-refresh,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g2_nb50,precharge power-down,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g2_nb50,precharge power-down,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g2_nb50,precharge standby,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g2_nb50,precharge standby,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g2_nb50,active standby,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g2_nb50,active standby,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g3_nb75,none,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g3_nb75,none,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g3_nb75,self-refresh,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g3_nb75,self-refresh,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g3_nb75,precharge power-down,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g3_nb75,precharge power-down,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g3_nb75,precharge standby,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g3_nb75,precharge standby,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g3_nb75,active standby,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g3_nb75,active standby,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g4_spread,none,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g4_spread,none,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",GROMACS,g4_spread,self-refresh,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g4_spread,self-refresh,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",GROMACS,g4_spread,precharge power-down,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g4_spread,precharge power-down,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",GROMACS,g4_spread,precharge standby,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g4_spread,precharge standby,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",GROMACS,g4_spread,active standby,none,10.0,8.0,0.059883264351201504,3,False,True
+"own coefficients, held-out candidates only",GROMACS,g4_spread,active standby,latency,10.0,9.0,0.0028425220784056293,2,False,True
+"own coefficients, held-out candidates only",GROMACS,g5_fft,none,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g5_fft,none,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GROMACS,g5_fft,self-refresh,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g5_fft,self-refresh,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GROMACS,g5_fft,precharge power-down,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g5_fft,precharge power-down,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GROMACS,g5_fft,precharge standby,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g5_fft,precharge standby,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GROMACS,g5_fft,active standby,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g5_fft,active standby,latency,,,,0,False,False
+"own coefficients, held-out candidates only",GROMACS,g6_gather,none,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g6_gather,none,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g6_gather,self-refresh,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g6_gather,self-refresh,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g6_gather,precharge power-down,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g6_gather,precharge power-down,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g6_gather,precharge standby,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g6_gather,precharge standby,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g6_gather,active standby,none,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",GROMACS,g6_gather,active standby,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand25,none,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand25,none,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand25,self-refresh,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand25,self-refresh,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand25,precharge power-down,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand25,precharge power-down,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand25,precharge standby,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand25,precharge standby,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand25,active standby,none,10.0,10.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand25,active standby,latency,10.0,10.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand50,none,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand50,none,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand50,self-refresh,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand50,self-refresh,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand50,precharge power-down,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand50,precharge power-down,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand50,precharge standby,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand50,precharge standby,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand50,active standby,none,10.0,10.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand50,active standby,latency,10.0,10.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand75,none,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand75,none,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand75,self-refresh,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand75,self-refresh,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand75,precharge power-down,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand75,precharge power-down,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand75,precharge standby,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand75,precharge standby,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand75,active standby,none,10.0,10.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_rand75,active standby,latency,10.0,10.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten25,none,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten25,none,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten25,self-refresh,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten25,self-refresh,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten25,precharge power-down,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten25,precharge power-down,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten25,precharge standby,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten25,precharge standby,latency,8.0,8.0,0.0,3,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten25,active standby,none,10.0,10.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten25,active standby,latency,10.0,10.0,0.0,3,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten50,none,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten50,none,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten50,self-refresh,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten50,self-refresh,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten50,precharge power-down,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten50,precharge power-down,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten50,precharge standby,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten50,precharge standby,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten50,active standby,none,10.0,7.0,0.020853361271133686,4,False,True
+"own coefficients, held-out candidates only",SpMV,sp48_sten50,active standby,latency,10.0,10.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten75,none,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten75,none,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten75,self-refresh,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten75,self-refresh,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten75,precharge power-down,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten75,precharge power-down,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten75,precharge standby,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten75,precharge standby,latency,9.0,9.0,0.0,2,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten75,active standby,none,7.0,7.0,0.0,4,False,False
+"own coefficients, held-out candidates only",SpMV,sp48_sten75,active standby,latency,10.0,10.0,0.0,2,False,False
+other application coefficients,GEMM-AI,w1_q,none,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w1_q,none,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w1_q,self-refresh,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w1_q,self-refresh,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w1_q,precharge power-down,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w1_q,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w1_q,precharge standby,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w1_q,precharge standby,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w1_q,active standby,none,100.0,100.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w1_q,active standby,latency,100.0,100.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w2_k,none,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w2_k,none,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w2_k,self-refresh,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w2_k,self-refresh,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w2_k,precharge power-down,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w2_k,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w2_k,precharge standby,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w2_k,precharge standby,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w2_k,active standby,none,100.0,100.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w2_k,active standby,latency,100.0,100.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w3_v,none,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w3_v,none,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w3_v,self-refresh,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w3_v,self-refresh,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w3_v,precharge power-down,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w3_v,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w3_v,precharge standby,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w3_v,precharge standby,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w3_v,active standby,none,100.0,100.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w3_v,active standby,latency,100.0,100.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w4_o,none,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w4_o,none,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w4_o,self-refresh,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w4_o,self-refresh,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w4_o,precharge power-down,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w4_o,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w4_o,precharge standby,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w4_o,precharge standby,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w4_o,active standby,none,100.0,100.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w4_o,active standby,latency,100.0,100.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w5_ff1,none,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w5_ff1,none,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w5_ff1,self-refresh,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w5_ff1,self-refresh,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w5_ff1,precharge power-down,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w5_ff1,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w5_ff1,precharge standby,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w5_ff1,precharge standby,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w5_ff1,active standby,none,100.0,100.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w5_ff1,active standby,latency,100.0,100.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w6_ff2,none,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w6_ff2,none,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w6_ff2,self-refresh,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w6_ff2,self-refresh,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w6_ff2,precharge power-down,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w6_ff2,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w6_ff2,precharge standby,none,6.0,6.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w6_ff2,precharge standby,latency,12.0,12.0,0.0,4,False,False
+other application coefficients,GEMM-AI,w6_ff2,active standby,none,100.0,100.0,0.0,9,False,False
+other application coefficients,GEMM-AI,w6_ff2,active standby,latency,100.0,100.0,0.0,4,False,False
+other application coefficients,GROMACS,g1_nb25,none,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g1_nb25,none,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g1_nb25,self-refresh,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g1_nb25,self-refresh,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g1_nb25,precharge power-down,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g1_nb25,precharge power-down,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g1_nb25,precharge standby,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g1_nb25,precharge standby,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g1_nb25,active standby,none,100.0,100.0,0.0,7,False,False
+other application coefficients,GROMACS,g1_nb25,active standby,latency,100.0,100.0,0.0,7,False,False
+other application coefficients,GROMACS,g2_nb50,none,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g2_nb50,none,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g2_nb50,self-refresh,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g2_nb50,self-refresh,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g2_nb50,precharge power-down,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g2_nb50,precharge power-down,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g2_nb50,precharge standby,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g2_nb50,precharge standby,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g2_nb50,active standby,none,100.0,100.0,0.0,7,False,False
+other application coefficients,GROMACS,g2_nb50,active standby,latency,100.0,100.0,0.0,7,False,False
+other application coefficients,GROMACS,g3_nb75,none,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g3_nb75,none,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g3_nb75,self-refresh,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g3_nb75,self-refresh,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g3_nb75,precharge power-down,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g3_nb75,precharge power-down,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g3_nb75,precharge standby,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g3_nb75,precharge standby,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g3_nb75,active standby,none,100.0,100.0,0.0,7,False,False
+other application coefficients,GROMACS,g3_nb75,active standby,latency,100.0,100.0,0.0,7,False,False
+other application coefficients,GROMACS,g4_spread,none,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g4_spread,none,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,GROMACS,g4_spread,self-refresh,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g4_spread,self-refresh,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,GROMACS,g4_spread,precharge power-down,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g4_spread,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,GROMACS,g4_spread,precharge standby,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g4_spread,precharge standby,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,GROMACS,g4_spread,active standby,none,100.0,100.0,0.0,7,False,False
+other application coefficients,GROMACS,g4_spread,active standby,latency,100.0,100.0,0.0,6,False,False
+other application coefficients,GROMACS,g5_fft,none,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g5_fft,none,latency,25.0,25.0,0.0,3,False,False
+other application coefficients,GROMACS,g5_fft,self-refresh,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g5_fft,self-refresh,latency,25.0,25.0,0.0,3,False,False
+other application coefficients,GROMACS,g5_fft,precharge power-down,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g5_fft,precharge power-down,latency,25.0,25.0,0.0,3,False,False
+other application coefficients,GROMACS,g5_fft,precharge standby,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g5_fft,precharge standby,latency,25.0,25.0,0.0,3,False,False
+other application coefficients,GROMACS,g5_fft,active standby,none,100.0,100.0,0.0,7,False,False
+other application coefficients,GROMACS,g5_fft,active standby,latency,100.0,100.0,0.0,3,False,False
+other application coefficients,GROMACS,g6_gather,none,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g6_gather,none,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g6_gather,self-refresh,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g6_gather,self-refresh,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g6_gather,precharge power-down,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g6_gather,precharge power-down,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g6_gather,precharge standby,none,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g6_gather,precharge standby,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,GROMACS,g6_gather,active standby,none,100.0,100.0,0.0,7,False,False
+other application coefficients,GROMACS,g6_gather,active standby,latency,100.0,100.0,0.0,7,False,False
+other application coefficients,SpMV,sp48_rand25,none,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_rand25,none,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_rand25,self-refresh,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_rand25,self-refresh,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_rand25,precharge power-down,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_rand25,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_rand25,precharge standby,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_rand25,precharge standby,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_rand25,active standby,none,100.0,100.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_rand25,active standby,latency,100.0,100.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_rand50,none,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_rand50,none,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_rand50,self-refresh,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_rand50,self-refresh,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_rand50,precharge power-down,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_rand50,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_rand50,precharge standby,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_rand50,precharge standby,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_rand50,active standby,none,100.0,100.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_rand50,active standby,latency,100.0,100.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_rand75,none,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_rand75,none,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_rand75,self-refresh,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_rand75,self-refresh,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_rand75,precharge power-down,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_rand75,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_rand75,precharge standby,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_rand75,precharge standby,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_rand75,active standby,none,100.0,100.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_rand75,active standby,latency,100.0,100.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_sten25,none,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_sten25,none,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,SpMV,sp48_sten25,self-refresh,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_sten25,self-refresh,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,SpMV,sp48_sten25,precharge power-down,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_sten25,precharge power-down,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,SpMV,sp48_sten25,precharge standby,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_sten25,precharge standby,latency,8.0,8.0,0.0,7,False,False
+other application coefficients,SpMV,sp48_sten25,active standby,none,100.0,100.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_sten25,active standby,latency,100.0,100.0,0.0,7,False,False
+other application coefficients,SpMV,sp48_sten50,none,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_sten50,none,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_sten50,self-refresh,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_sten50,self-refresh,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_sten50,precharge power-down,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_sten50,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_sten50,precharge standby,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_sten50,precharge standby,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_sten50,active standby,none,100.0,100.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_sten50,active standby,latency,100.0,100.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_sten75,none,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_sten75,none,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_sten75,self-refresh,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_sten75,self-refresh,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_sten75,precharge power-down,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_sten75,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_sten75,precharge standby,none,6.0,6.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_sten75,precharge standby,latency,9.0,9.0,0.0,6,False,False
+other application coefficients,SpMV,sp48_sten75,active standby,none,100.0,100.0,0.0,9,False,False
+other application coefficients,SpMV,sp48_sten75,active standby,latency,100.0,100.0,0.0,6,False,False
+"b transferred, a from stride 8",GEMM-AI,w1_q,none,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w1_q,none,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w1_q,self-refresh,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w1_q,self-refresh,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w1_q,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w1_q,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w1_q,precharge standby,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w1_q,precharge standby,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w1_q,active standby,none,100.0,100.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w1_q,active standby,latency,100.0,100.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w2_k,none,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w2_k,none,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w2_k,self-refresh,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w2_k,self-refresh,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w2_k,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w2_k,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w2_k,precharge standby,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w2_k,precharge standby,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w2_k,active standby,none,100.0,100.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w2_k,active standby,latency,100.0,100.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w3_v,none,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w3_v,none,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w3_v,self-refresh,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w3_v,self-refresh,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w3_v,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w3_v,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w3_v,precharge standby,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w3_v,precharge standby,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w3_v,active standby,none,100.0,100.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w3_v,active standby,latency,100.0,100.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w4_o,none,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w4_o,none,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w4_o,self-refresh,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w4_o,self-refresh,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w4_o,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w4_o,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w4_o,precharge standby,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w4_o,precharge standby,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w4_o,active standby,none,100.0,100.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w4_o,active standby,latency,100.0,100.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w5_ff1,none,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w5_ff1,none,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w5_ff1,self-refresh,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w5_ff1,self-refresh,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w5_ff1,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w5_ff1,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w5_ff1,precharge standby,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w5_ff1,precharge standby,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w5_ff1,active standby,none,100.0,100.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w5_ff1,active standby,latency,100.0,100.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w6_ff2,none,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w6_ff2,none,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w6_ff2,self-refresh,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w6_ff2,self-refresh,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w6_ff2,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w6_ff2,precharge power-down,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w6_ff2,precharge standby,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w6_ff2,precharge standby,latency,12.0,12.0,0.0,4,False,False
+"b transferred, a from stride 8",GEMM-AI,w6_ff2,active standby,none,100.0,100.0,0.0,9,False,False
+"b transferred, a from stride 8",GEMM-AI,w6_ff2,active standby,latency,100.0,100.0,0.0,4,False,False
+"b transferred, a from stride 8",GROMACS,g1_nb25,none,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g1_nb25,none,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g1_nb25,self-refresh,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g1_nb25,self-refresh,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g1_nb25,precharge power-down,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g1_nb25,precharge power-down,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g1_nb25,precharge standby,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g1_nb25,precharge standby,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g1_nb25,active standby,none,100.0,100.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g1_nb25,active standby,latency,100.0,100.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g2_nb50,none,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g2_nb50,none,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g2_nb50,self-refresh,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g2_nb50,self-refresh,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g2_nb50,precharge power-down,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g2_nb50,precharge power-down,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g2_nb50,precharge standby,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g2_nb50,precharge standby,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g2_nb50,active standby,none,100.0,100.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g2_nb50,active standby,latency,100.0,100.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g3_nb75,none,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g3_nb75,none,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g3_nb75,self-refresh,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g3_nb75,self-refresh,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g3_nb75,precharge power-down,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g3_nb75,precharge power-down,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g3_nb75,precharge standby,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g3_nb75,precharge standby,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g3_nb75,active standby,none,100.0,100.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g3_nb75,active standby,latency,100.0,100.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g4_spread,none,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g4_spread,none,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",GROMACS,g4_spread,self-refresh,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g4_spread,self-refresh,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",GROMACS,g4_spread,precharge power-down,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g4_spread,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",GROMACS,g4_spread,precharge standby,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g4_spread,precharge standby,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",GROMACS,g4_spread,active standby,none,100.0,100.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g4_spread,active standby,latency,100.0,100.0,0.0,6,False,False
+"b transferred, a from stride 8",GROMACS,g5_fft,none,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g5_fft,none,latency,25.0,25.0,0.0,3,False,False
+"b transferred, a from stride 8",GROMACS,g5_fft,self-refresh,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g5_fft,self-refresh,latency,25.0,25.0,0.0,3,False,False
+"b transferred, a from stride 8",GROMACS,g5_fft,precharge power-down,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g5_fft,precharge power-down,latency,25.0,25.0,0.0,3,False,False
+"b transferred, a from stride 8",GROMACS,g5_fft,precharge standby,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g5_fft,precharge standby,latency,25.0,25.0,0.0,3,False,False
+"b transferred, a from stride 8",GROMACS,g5_fft,active standby,none,100.0,100.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g5_fft,active standby,latency,100.0,100.0,0.0,3,False,False
+"b transferred, a from stride 8",GROMACS,g6_gather,none,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g6_gather,none,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g6_gather,self-refresh,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g6_gather,self-refresh,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g6_gather,precharge power-down,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g6_gather,precharge power-down,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g6_gather,precharge standby,none,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g6_gather,precharge standby,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g6_gather,active standby,none,100.0,100.0,0.0,7,False,False
+"b transferred, a from stride 8",GROMACS,g6_gather,active standby,latency,100.0,100.0,0.0,7,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand25,none,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand25,none,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand25,self-refresh,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand25,self-refresh,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand25,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand25,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand25,precharge standby,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand25,precharge standby,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand25,active standby,none,100.0,100.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand25,active standby,latency,100.0,100.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand50,none,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand50,none,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand50,self-refresh,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand50,self-refresh,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand50,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand50,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand50,precharge standby,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand50,precharge standby,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand50,active standby,none,100.0,100.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand50,active standby,latency,100.0,100.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand75,none,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand75,none,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand75,self-refresh,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand75,self-refresh,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand75,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand75,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand75,precharge standby,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand75,precharge standby,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand75,active standby,none,100.0,100.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_rand75,active standby,latency,100.0,100.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten25,none,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten25,none,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten25,self-refresh,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten25,self-refresh,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten25,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten25,precharge power-down,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten25,precharge standby,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten25,precharge standby,latency,8.0,8.0,0.0,7,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten25,active standby,none,100.0,100.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten25,active standby,latency,100.0,100.0,0.0,7,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten50,none,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten50,none,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten50,self-refresh,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten50,self-refresh,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten50,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten50,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten50,precharge standby,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten50,precharge standby,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten50,active standby,none,100.0,100.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten50,active standby,latency,100.0,100.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten75,none,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten75,none,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten75,self-refresh,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten75,self-refresh,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten75,precharge power-down,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten75,precharge power-down,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten75,precharge standby,none,6.0,6.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten75,precharge standby,latency,9.0,9.0,0.0,6,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten75,active standby,none,100.0,100.0,0.0,9,False,False
+"b transferred, a from stride 8",SpMV,sp48_sten75,active standby,latency,100.0,100.0,0.0,6,False,False

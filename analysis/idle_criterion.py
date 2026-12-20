@@ -73,7 +73,7 @@ for key, pts in sorted(groups.items()):
     if not all(s in pts for s in (SLOW, MATCHED, FAST)) or key not in fits:
         continue
     a, b = fits[key]["intercept"], fits[key]["slope"]
-    N = pts[MATCHED]["completed"]
+    N = pts[MATCHED]["units"]
     E = {s: p["E_total"] for s, p in pts.items()}; T = {s: p["cycles"] for s, p in pts.items()}
     H = T[SLOW]
     EH = lambda s, p: E[s] + (H - T[s]) * p

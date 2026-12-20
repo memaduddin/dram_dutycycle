@@ -1,0 +1,87 @@
+claim,computed,printed,in_source
+"pooled other application, mean (abstract)",3.357824985378054,err by 3\% on average and up to 17\%,True
+"pooled other application, mean (introduction)",3.357824985378054,err by 3.4\% on average,True
+"pooled other application, text",3.357824985378054,application err by 3.36\% on average and up to 17.11\%,True
+GEMM-AI cross-pattern,12.25505478674556,within GEMM-AI costs 12.3\%,True
+"pooled error lowest at stride 50, and at stride 5","(np.float64(50.0), np.float64(1.2113464954854374), np.float64(5.387651014237069))","The error is lowest, 1.2\%, at 8\% of peak and grows to 5.4\% at 80\%",True
+"slope carried, intercept from stride 8; reverse","(np.float64(0.7027009335367813), np.float64(3.861823606850251), np.float64(3.3791459739174043), np.float64(28.769994972430997))",run gives 0.70\% mean and 3.86\% maximum error; the reverse gives 3.38\% and 28.77\%,True
+one-run calibration by stride,"(np.float64(0.7027009335367813), np.float64(0.8530038653589747), np.float64(1.5447742042183985), np.float64(8.585856434019163), np.float64(24.80858494360525))","between 12 and 5 the refitted intercept gives 0.7\% to 0.9\% mean error, from stride 25 1.5\%, from stride 100 8.6\%, and from stride 200 25\%",True
+Table VII main: Own fit (reference),"(np.float64(0.479753799915054), np.float64(2.600567477084872))",& 0.48 (2.60) &,True
+"Table VII main: Other access pattern, same application","(np.float64(6.625423526274097), np.float64(22.19866023155952))",& 6.63 (22.20) &,True
+"Table VII main: Other application, pooled","(np.float64(3.357824985378054), np.float64(17.111363812670177))",& 3.36 (17.11) &,True
+"Table VII main: Slope carried over, intercept from one run","(np.float64(0.7027009335367813), np.float64(3.861823606850251))",& 0.70 (3.86) &,True
+"Table VII main: Intercept carried over, slope from one run","(np.float64(3.3791459739174043), np.float64(28.769994972430997))",& 3.38 (28.77) &,True
+Table VII main: Two target runs,"(np.float64(0.4923534272870606), np.float64(1.8325661180532573))",& 0.49 (1.83) &,True
+two-run cost share of own-fit cycles,"(np.float64(0.556772867648177), np.float64(0.5775448348648521))",at 56\% to 58\% of its simulated cycles,True
+"correlations a-activations, b-residency over 18 windows","(np.float64(0.9775324888205159), np.float64(0.9783350645678034), 18)",correlation 0.98 for $a$ with $\alpha$ and for $b$ with $f$ across the 18 windows,True
+activations per command fold; a fold; residency range; b spread,"(np.float64(16.18489993099882), np.float64(1.7683356576608313), np.float64(0.887808059206065), np.float64(0.9529659006604192), np.float64(3.5405422812998966))",$\alpha$ varies sixteenfold,True
+"a fold and residency, b spread",,"so $a$ varies 1.8-fold, while $f$ varies only from 0.89 to 0.95, so $b$ varies by 3.5\%",True
+active standby agreement GROMACS,"(168.0, 0.7619047619047619, 0.9047619047619048)",76.2\% of 168 GROMACS pairs,True
+active standby agreement SpMV,"(330.0, 0.7666666666666667, 0.9121212121212121)",in 76.7\% and 91.2\% of 330 SpMV pairs,True
+GEMM-AI rules coincide; lower states always agree,"(np.True_, np.True_)",for GEMM-AI they coincide,True
+transferred coefficients: suboptimal of 180,"(0, 180)",in all 180 cases despite run-energy errors of up to 17.1\%,True
+held-out candidates only,"(145, 3, np.float64(0.06), 35)",choose suboptimally in 3 of 145 feasible cases,True
+best point always fastest or slowest,"(180, 180)",since the best point is always the fastest or slowest,True
+"Table IV stencil: read hit rate, a, b",,90.8--91.3\%,True
+Table IV stencil: a,,"4{,}590.2--4{,}631.1",True
+Table IV stencil: b,,"1{,}152.6--1{,}162.9",True
+Table IV stencil: loo_mape,,0.22--0.86\%,True
+Table IV stencil: held_max,,0.01--0.13\%,True
+Table IV stencil: extr_200,,0.46--2.49\%,True
+Table IV stencil: extr_5,,0.27--0.62\%,True
+Table IV stencil: read_share_100,,3.65--3.70\%,True
+Table IV stencil: read_share_hi,,37.79--38.08\%,True
+Table IV stencil: sr_share_100,,95.59--95.68\%,True
+Table IV stencil: sr_share_hi,,60.04--60.48\%,True
+Table IV stencil: held-out MAPE,,${<}0.01$--0.08\%,True
+"Table IV random: read hit rate, a, b",,70.1--70.3\%,True
+Table IV random: a,,"6{,}114.8--6{,}141.1",True
+Table IV random: b,,"1{,}160.8--1{,}161.2",True
+Table IV random: loo_mape,,0.12--0.13\%,True
+Table IV random: held_max,,0.02--0.05\%,True
+Table IV random: extr_200,,0.33--0.45\%,True
+Table IV random: extr_5,,0.13--0.16\%,True
+Table IV random: read_share_100,,3.60--3.61\%,True
+Table IV random: read_share_hi,,33.53--33.61\%,True
+Table IV random: sr_share_100,,94.58\%,True
+Table IV random: sr_share_hi,,53.00--53.09\%,True
+Table IV random: held-out MAPE,,0.01--0.03\%,True
+"Table V SpMV held-out MAPE, Eq. 1","(0.0041867571295317, 0.0756091233158784)",${<}0.01$--0.08,True
+"Table V SpMV held-out MAPE, Linear in u","(0.019490504271924, 0.1148519108995688)",0.02--0.11,True
+"Table V SpMV held-out MAPE, Quadratic in u","(0.0064138255755546, 0.2739628707345731)",0.01--0.27,True
+"Table V SpMV held-out MAPE, Constant power","(14.86997802264282, 17.864183403932664)",14.9--17.9,True
+Table V per byte SpMV,"(303.8009251686698, 337.18342604178645)",304--337,True
+Table V worst extrapolation per byte,511.64304832131575,& 512  &,True
+Table V per byte regret with idle,83.70729456041481,84\%$^{\ddagger}$,True
+"per byte worst regret with idle, text",83.70729456041481,"with an idle state charged, and wastes up to 84\%",True
+"constant power: 36 suboptimal, all in active standby; worst","(36, np.float64(3.84541883608458))","races in all 36 active-standby cases, where idling is cheaper, and wastes up to 3.8\%",True
+"per byte: 144 suboptimal, all but 36 with idle","(144, 108)","The per-byte model chooses wrongly in 144 cases, all but 36 of them with an idle state charged",True
+Table VIII None (fixed work),"(445.5417746813791, 0.0, 0.0, -81.66959806911129, -46.13159704782069, -46.13159704782069)",& 445.5,True
+Table VIII None (fixed work) model vs default,,$-81.7$ to $-46.1$,True
+Table VIII Self-refresh,"(39.47808605755618, 0.0, 0.0, -28.30414954307976, -15.299917231073202, -15.299917231073202)",& 39.5,True
+Table VIII Self-refresh model vs default,,$-28.3$ to $-15.3$,True
+Table VIII Precharge power-down,"(31.15555529148384, 0.0, 0.0, -23.754659283964628, -12.695660358312889, -12.695660358312889)",& 31.2,True
+Table VIII Precharge power-down model vs default,,$-23.8$ to $-12.7$,True
+Table VIII Precharge standby,"(13.26137894526731, 0.0, 0.0, -11.708650440920175, -5.820144245572923, -5.820144245572923)",& 13.3,True
+Table VIII Precharge standby model vs default,,$-11.7$ to $-5.8$,True
+Table VIII active standby,"(2.8080277639079387, 3.84541883608458, 0.0, -2.731331224791511, -0.4383424478218822, 1.0480686705057307)",$-2.7$ to $-0.4$,True
+Table VI SpMV stencil P*,1160.1820670986547,"1{,}160.2",True
+Table VI SpMV random P*,1161.5966004126462,"1{,}161.6",True
+"Table VI SpMV stencil, None (fixed work)",-77.849,-77.8,True
+"Table VI SpMV random, None (fixed work)",-75.989,-76.0,True
+"Table VI SpMV stencil, Self-refresh",-39.199,-39.2,True
+"Table VI SpMV random, Self-refresh",-38.308,-38.3,True
+"Table VI SpMV stencil, Precharge power-down",-34.193,-34.2,True
+"Table VI SpMV random, Precharge power-down",-33.428,-33.4,True
+"Table VI SpMV stencil, Precharge standby",-18.733,-18.7,True
+"Table VI SpMV random, Precharge standby",-18.356,-18.4,True
+"Table VI SpMV stencil, Active standby",0.592,0.6,True
+"Table VI SpMV random, Active standby",0.484,0.5,True
+break-even range over all pairs; pairs above active standby,"(828, np.float64(1086.7331077646588), np.float64(1386.6280641856963), 119)","Over all 828 pairs of operating points in the 18 windows it ranges from 1{,}086.7 to 1{,}386.6 units per cycle and exceeds active standby in 119 pairs",True
+pairs above active standby: faster run at 33% of peak or more; commands removed; GEMM-AI pairs,"(np.float64(12.0), np.int64(13), np.int64(5383), 2, 0)","issues 13 to 5{,}383 fewer commands and fewer activations, and two saturated GEMM-AI",True
+SpMV share spread at 2% of peak and maximum,"(np.float64(0.5571614427580585), np.float64(7.477286354702606))",from 0.56 points to 7.48,True
+slope range over 18 windows; spread,"(np.float64(1123.1634437786654), np.float64(1162.9295203937531), np.float64(3.5405422812998966))","1{,}123.2 to 1{,}162.9 across the three workloads",True
+time-proportional power spread,3.5405422812998966,varies by only 3.5\%,True
+random hit rate; activations ratio,"(np.float64(70.22907200707016), np.float64(3.195211786372007), np.float64(3.391076115485564))","70\% for the random matrix, which issues 3.2 to 3.4 times",True
+SpMV commands per request range,"(np.float64(0.96951),)",0.97 to 1.00 per request for SpMV,True
+"SpMV energy-latency minimum strides (9 = 44%, 10 = 40%)","[np.float64(9.0), np.float64(10.0)]",40\% to 44\% of channel peak for the 85\% GEMM-AI pattern and both SpMV matrices,True

@@ -27,3 +27,6 @@ IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
 CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
 TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+extended/configs/HBM2_8Gb_x128.ini is an unmodified copy of DRAMsim3's configs/HBM2_8Gb_x128.ini at the
+same commit. extended/configs/DDR4_8Gb_x8_3200_4ch.ini is DRAMsim3's configs/DDR4_8Gb_x8_3200.ini with two
+lines changed: channels = 4 and address_mapping = rorababgcoch (cache-line interleaving across channels).

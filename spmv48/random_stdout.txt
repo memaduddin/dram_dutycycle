@@ -1,0 +1,1 @@
+rows 110592 nonzeros 2863288 checksum 159512.600000

@@ -1,0 +1,9 @@
+{
+ "window": "sp_sten25",
+ "arrival": "uniform",
+ "stride": 3.125,
+ "records": 100000,
+ "config": "HBM2_8Gb_x128.ini",
+ "returncode": 0,
+ "stderr_tail": ""
+}

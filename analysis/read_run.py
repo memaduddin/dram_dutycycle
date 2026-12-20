@@ -1,6 +1,10 @@
 """read_run.py -- reads one run directory and returns every derived quantity,
 with each energy total checked against the simulator's own total."""
-import json
+import json, os
+# The paper's model is per read or write command (Section VI-B). DUTYCYCLE_UNIT=request
+# normalizes per completed request instead; the two coincide when every request
+# issues one command, as in every GEMM-AI run.
+UNIT = os.environ.get('DUTYCYCLE_UNIT', 'command')
 TCK_NS = 0.63
 ACT_E, RD_E, WR_E = 6720.0, 4454.4, 3763.2   # per-command increments, from the .ini (simulator units)
 def load(d):
@@ -40,4 +44,9 @@ def load(d):
               "rw_fallbacks": cpu['rw_fallbacks'], "stall_cycles": cpu['stall_cycles'],
               "cpu_ok": cpu['trace_exhausted'] and cpu['memory_idle'] and cpu['added_reads'] == cpu['done_reads']
                         and cpu['added_writes'] == cpu['done_writes'] and n == meta['records']})
+    if UNIT == 'command':
+        k = r['read_cmds'] + r['write_cmds']
+        r.update({'c_per_req': cyc / k, 'E_per_req': tot / k, 'E_per_req_pJ': tot / k * TCK_NS, 'units': k})
+    else:
+        r['units'] = n
     return r

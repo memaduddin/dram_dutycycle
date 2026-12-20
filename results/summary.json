@@ -7,18 +7,18 @@
  "integrity_failures": [],
  "fits": {
   "w1_q/poisson": {
-   "intercept": 5520.845753790869,
-   "slope": 1132.722117766095,
+   "intercept": 5520.8457537908635,
+   "slope": 1132.7221177660945,
    "r2": 0.9997936804735389,
-   "insample_mape": 0.5943951841959894,
-   "loo_mape": 1.144519997471714,
-   "holdout_mape": 0.13525642284250705,
-   "holdout_max": 0.26131569656833314,
-   "holdout_mape_unsaturated": 0.13525642284250705,
-   "holdout_max_unsaturated": 0.26131569656833314,
+   "insample_mape": 0.594395184196,
+   "loo_mape": 1.1445199974717126,
+   "holdout_mape": 0.13525642284250516,
+   "holdout_max": 0.26131569656826537,
+   "holdout_mape_unsaturated": 0.13525642284250516,
+   "holdout_max_unsaturated": 0.26131569656826537,
    "extrapolation_err": {
-    "200": 2.5175001045382537,
-    "5": 0.5797098194230369
+    "200": 2.517500104538215,
+    "5": 0.5797098194229602
    },
    "saturated_strides": [
     5
@@ -47,7 +47,7 @@
    "slope": 1133.402541994993,
    "r2": 0.9997922008560927,
    "insample_mape": 0.5843959677298094,
-   "loo_mape": 1.116189577771054,
+   "loo_mape": 1.116189577771066,
    "holdout_mape": 0.13332713282255593,
    "holdout_max": 0.2547871281886345,
    "holdout_mape_unsaturated": 0.13332713282255593,
@@ -79,18 +79,18 @@
    "slope_within_bracket": true
   },
   "w2_k/poisson": {
-   "intercept": 5544.351421444842,
-   "slope": 1130.2662965262323,
+   "intercept": 5544.351421444847,
+   "slope": 1130.2662965262327,
    "r2": 0.9997783391183386,
-   "insample_mape": 0.6428713209943936,
-   "loo_mape": 1.2445365961331543,
-   "holdout_mape": 0.16463601098875819,
-   "holdout_max": 0.28798468126547816,
-   "holdout_mape_unsaturated": 0.16463601098875819,
-   "holdout_max_unsaturated": 0.28798468126547816,
+   "insample_mape": 0.6428713209943886,
+   "loo_mape": 1.2445365961331496,
+   "holdout_mape": 0.164636010988759,
+   "holdout_max": 0.2879846812655323,
+   "holdout_mape_unsaturated": 0.164636010988759,
+   "holdout_max_unsaturated": 0.2879846812655323,
    "extrapolation_err": {
-    "200": 2.3591086074146657,
-    "5": 0.6181009555687683
+    "200": 2.3591086074147043,
+    "5": 0.6181009555688296
    },
    "saturated_strides": [
     5
@@ -115,18 +115,18 @@
    "slope_within_bracket": true
   },
   "w2_k/uniform": {
-   "intercept": 5519.23395431621,
-   "slope": 1133.3650403420972,
+   "intercept": 5519.233954316213,
+   "slope": 1133.365040342097,
    "r2": 0.9997902806633089,
-   "insample_mape": 0.586131776133168,
-   "loo_mape": 1.1183997267648353,
+   "insample_mape": 0.5861317761331686,
+   "loo_mape": 1.1183997267648451,
    "holdout_mape": 0.13421784732512027,
    "holdout_max": 0.25902327600177577,
    "holdout_mape_unsaturated": 0.13421784732512027,
    "holdout_max_unsaturated": 0.25902327600177577,
    "extrapolation_err": {
-    "200": 2.5724319506360787,
-    "5": 0.5444296822569815
+    "200": 2.572431950636066,
+    "5": 0.5444296822570122
    },
    "saturated_strides": [
     5
@@ -155,7 +155,7 @@
    "slope": 1132.5895977286998,
    "r2": 0.9997830230338068,
    "insample_mape": 0.6215905877153667,
-   "loo_mape": 1.1977440411415325,
+   "loo_mape": 1.1977440411415305,
    "holdout_mape": 0.14064499124337004,
    "holdout_max": 0.29844137955751726,
    "holdout_mape_unsaturated": 0.14064499124337004,
@@ -191,7 +191,7 @@
    "slope": 1133.702855807971,
    "r2": 0.9997887660320645,
    "insample_mape": 0.5852841936186725,
-   "loo_mape": 1.1151177857027192,
+   "loo_mape": 1.1151177857027084,
    "holdout_mape": 0.13142206287963787,
    "holdout_max": 0.25135815054942323,
    "holdout_mape_unsaturated": 0.13142206287963787,
@@ -227,7 +227,7 @@
    "slope": 1132.157923806716,
    "r2": 0.9997614590116122,
    "insample_mape": 0.6316003745043892,
-   "loo_mape": 1.2107103442896472,
+   "loo_mape": 1.210710344289645,
    "holdout_mape": 0.13525973266556585,
    "holdout_max": 0.26540347921251656,
    "holdout_mape_unsaturated": 0.13525973266556585,
@@ -263,7 +263,7 @@
    "slope": 1133.570905154652,
    "r2": 0.9997835412190841,
    "insample_mape": 0.5911405203536371,
-   "loo_mape": 1.1259224900473839,
+   "loo_mape": 1.1259224900473759,
    "holdout_mape": 0.13257107555387176,
    "holdout_max": 0.2541375723973104,
    "holdout_mape_unsaturated": 0.13257107555387176,
@@ -299,7 +299,7 @@
    "slope": 1151.6356856990492,
    "r2": 0.99998947122033,
    "insample_mape": 0.12539908430490748,
-   "loo_mape": 0.2278578510614711,
+   "loo_mape": 0.227857851061471,
    "holdout_mape": 0.03130416360709174,
    "holdout_max": 0.0831701428173115,
    "holdout_mape_unsaturated": 0.014015503870351819,
@@ -333,17 +333,17 @@
    "slope_within_bracket": true
   },
   "w5_ff1/uniform": {
-   "intercept": 7959.312284467834,
-   "slope": 1151.6160600687263,
+   "intercept": 7959.3122844678355,
+   "slope": 1151.616060068726,
    "r2": 0.999988284697405,
-   "insample_mape": 0.133224204032628,
-   "loo_mape": 0.24341337320016634,
-   "holdout_mape": 0.029469171162387647,
-   "holdout_max": 0.060692171018700815,
-   "holdout_mape_unsaturated": 0.01906150454361659,
+   "insample_mape": 0.13322420403263738,
+   "loo_mape": 0.2434133732001725,
+   "holdout_mape": 0.029469171162395155,
+   "holdout_max": 0.060692171018712174,
+   "holdout_mape_unsaturated": 0.019061504543622817,
    "holdout_max_unsaturated": 0.03339502457258722,
    "extrapolation_err": {
-    "200": 1.100291299481299,
+    "200": 1.1002912994812868,
     "5": 0.10451403130686963
    },
    "saturated_strides": [
@@ -372,16 +372,16 @@
   },
   "w5_ff1_1M/uniform": {
    "intercept": 7965.841196353476,
-   "slope": 1151.5669920508553,
+   "slope": 1151.566992050855,
    "r2": 0.9999884989062281,
-   "insample_mape": 0.12959087547098158,
-   "loo_mape": 0.235625276197013,
-   "holdout_mape": 0.044655518849913034,
+   "insample_mape": 0.12959087547098985,
+   "loo_mape": 0.2356252761970024,
+   "holdout_mape": 0.0446555188499034,
    "holdout_max": 0.09315143106464471,
-   "holdout_mape_unsaturated": 0.02849021477833581,
+   "holdout_mape_unsaturated": 0.028490214778322965,
    "holdout_max_unsaturated": 0.05418594401388565,
    "extrapolation_err": {
-    "200": 1.1011246978688662,
+    "200": 1.1011246978688538,
     "5": 0.09670877629835284
    },
    "saturated_strides": [
@@ -409,18 +409,18 @@
    "slope_within_bracket": true
   },
   "w6_ff2/poisson": {
-   "intercept": 5531.529391464827,
-   "slope": 1132.3327573536467,
+   "intercept": 5531.529391464829,
+   "slope": 1132.3327573536465,
    "r2": 0.9997982027972795,
-   "insample_mape": 0.6083109500342252,
-   "loo_mape": 1.1824830521604657,
+   "insample_mape": 0.608310950034233,
+   "loo_mape": 1.1824830521604592,
    "holdout_mape": 0.14905530100879547,
    "holdout_max": 0.3049175992314738,
    "holdout_mape_unsaturated": 0.14905530100879547,
    "holdout_max_unsaturated": 0.3049175992314738,
    "extrapolation_err": {
-    "200": 2.5985872629179583,
-    "5": 0.6746322106393233
+    "200": 2.5985872629179325,
+    "5": 0.6746322106393388
    },
    "saturated_strides": [
     5
@@ -449,7 +449,7 @@
    "slope": 1133.5509351526432,
    "r2": 0.9997671361456918,
    "insample_mape": 0.6101579167326595,
-   "loo_mape": 1.1608317900946847,
+   "loo_mape": 1.1608317900946694,
    "holdout_mape": 0.13438510125681408,
    "holdout_max": 0.260825323490246,
    "holdout_mape_unsaturated": 0.13438510125681408,
@@ -487,7 +487,7 @@
    "slope": 1120.1886943691652,
    "r2": 0.9999313382949127,
    "insample_mape": 1.015083513720484,
-   "loo_mape": 1.74879223458434,
+   "loo_mape": 1.7487922345843459,
    "holdout_mape": 1.6624089563736177,
    "holdout_max": 2.199020987460045,
    "holdout_mape_unsaturated": 1.6624089563736177,
@@ -519,18 +519,18 @@
    "slope_within_bracket": true
   },
   "w1_q/uniform": {
-   "intercept": 5859.83944484618,
-   "slope": 1120.9385051904055,
+   "intercept": 5859.839444846182,
+   "slope": 1120.9385051904057,
    "r2": 0.9999279529953196,
-   "insample_mape": 1.024156006355176,
-   "loo_mape": 1.7676046720207403,
-   "holdout_mape": 1.6560839135636114,
-   "holdout_max": 2.1955311097764287,
-   "holdout_mape_unsaturated": 1.6560839135636114,
-   "holdout_max_unsaturated": 2.1955311097764287,
+   "insample_mape": 1.0241560063551831,
+   "loo_mape": 1.7676046720207133,
+   "holdout_mape": 1.6560839135636356,
+   "holdout_max": 2.195531109776456,
+   "holdout_mape_unsaturated": 1.6560839135636356,
+   "holdout_max_unsaturated": 2.195531109776456,
    "extrapolation_err": {
-    "200": 1.6282986521169303,
-    "5": 2.875376255508948
+    "200": 1.628298652116956,
+    "5": 2.8753762555089786
    },
    "saturated_strides": [
     5
@@ -559,7 +559,7 @@
    "slope": 1117.048719387388,
    "r2": 0.9999329213883965,
    "insample_mape": 1.0604855743366488,
-   "loo_mape": 1.8050041790429525,
+   "loo_mape": 1.8050041790429305,
    "holdout_mape": 1.699073187862284,
    "holdout_max": 2.305805470123164,
    "holdout_mape_unsaturated": 1.699073187862284,
@@ -591,18 +591,18 @@
    "slope_within_bracket": true
   },
   "w2_k/uniform": {
-   "intercept": 5868.633430098981,
+   "intercept": 5868.633430098984,
    "slope": 1120.834274468935,
    "r2": 0.9999275193196587,
-   "insample_mape": 1.0317246205396489,
-   "loo_mape": 1.7789300122043659,
-   "holdout_mape": 1.6666118200824136,
-   "holdout_max": 2.2091466802304613,
-   "holdout_mape_unsaturated": 1.6666118200824136,
-   "holdout_max_unsaturated": 2.2091466802304613,
+   "insample_mape": 1.0317246205396555,
+   "loo_mape": 1.778930012204362,
+   "holdout_mape": 1.6666118200824287,
+   "holdout_max": 2.209146680230475,
+   "holdout_mape_unsaturated": 1.6666118200824287,
+   "holdout_max_unsaturated": 2.209146680230475,
    "extrapolation_err": {
-    "200": 1.6196729253311792,
-    "5": 2.894883756680314
+    "200": 1.619672925331192,
+    "5": 2.8948837566803447
    },
    "saturated_strides": [
     5
@@ -627,18 +627,18 @@
    "slope_within_bracket": true
   },
   "w3_v/poisson": {
-   "intercept": 5882.53095705018,
+   "intercept": 5882.530957050171,
    "slope": 1119.6250117821405,
    "r2": 0.9999307834219362,
-   "insample_mape": 1.0504409223998237,
-   "loo_mape": 1.797405207472829,
-   "holdout_mape": 1.7289378091158967,
-   "holdout_max": 2.2952739408696945,
-   "holdout_mape_unsaturated": 1.7289378091158967,
-   "holdout_max_unsaturated": 2.2952739408696945,
+   "insample_mape": 1.0504409223997988,
+   "loo_mape": 1.797405207472823,
+   "holdout_mape": 1.7289378091158358,
+   "holdout_max": 2.2952739408696403,
+   "holdout_mape_unsaturated": 1.7289378091158358,
+   "holdout_max_unsaturated": 2.2952739408696403,
    "extrapolation_err": {
     "200": 1.647956856724001,
-    "5": 3.0080093394252656
+    "5": 3.008009339425204
    },
    "saturated_strides": [
     5
@@ -663,18 +663,18 @@
    "slope_within_bracket": true
   },
   "w3_v/uniform": {
-   "intercept": 5860.5783968441865,
-   "slope": 1121.1497196730581,
+   "intercept": 5860.578396844194,
+   "slope": 1121.1497196730584,
    "r2": 0.999926364218441,
-   "insample_mape": 1.0361734562067308,
-   "loo_mape": 1.787550072562975,
-   "holdout_mape": 1.6700264219967882,
-   "holdout_max": 2.2079649659553406,
-   "holdout_mape_unsaturated": 1.6700264219967882,
-   "holdout_max_unsaturated": 2.2079649659553406,
+   "insample_mape": 1.0361734562067422,
+   "loo_mape": 1.7875500725629614,
+   "holdout_mape": 1.6700264219968428,
+   "holdout_max": 2.207964965955395,
+   "holdout_mape_unsaturated": 1.6700264219968428,
+   "holdout_max_unsaturated": 2.207964965955395,
    "extrapolation_err": {
-    "200": 1.6462176527108952,
-    "5": 2.8961371716772906
+    "200": 1.646217652710921,
+    "5": 2.896137171677352
    },
    "saturated_strides": [
     5
@@ -699,18 +699,18 @@
    "slope_within_bracket": true
   },
   "w4_o/poisson": {
-   "intercept": 5909.451398777926,
-   "slope": 1118.731180207657,
+   "intercept": 5909.451398777919,
+   "slope": 1118.7311802076567,
    "r2": 0.9999196858365179,
-   "insample_mape": 1.0980531215585816,
-   "loo_mape": 1.8902131112628637,
-   "holdout_mape": 1.7833887264691677,
-   "holdout_max": 2.345616932084921,
-   "holdout_mape_unsaturated": 1.7833887264691677,
-   "holdout_max_unsaturated": 2.345616932084921,
+   "insample_mape": 1.0980531215585665,
+   "loo_mape": 1.8902131112628715,
+   "holdout_mape": 1.7833887264691044,
+   "holdout_max": 2.345616932084853,
+   "holdout_mape_unsaturated": 1.7833887264691044,
+   "holdout_max_unsaturated": 2.345616932084853,
    "extrapolation_err": {
-    "200": 1.4930795396043008,
-    "5": 3.1265336703505735
+    "200": 1.493079539604275,
+    "5": 3.1265336703504816
    },
    "saturated_strides": [
     5
@@ -735,18 +735,18 @@
    "slope_within_bracket": true
   },
   "w4_o/uniform": {
-   "intercept": 5875.253849414018,
-   "slope": 1120.8928753205644,
+   "intercept": 5875.2538494140235,
+   "slope": 1120.8928753205646,
    "r2": 0.9999238980841942,
-   "insample_mape": 1.046696305389209,
+   "insample_mape": 1.0466963053892229,
    "loo_mape": 1.8076620076512158,
-   "holdout_mape": 1.6904733776515015,
-   "holdout_max": 2.2310875728693182,
-   "holdout_mape_unsaturated": 1.6904733776515015,
-   "holdout_max_unsaturated": 2.2310875728693182,
+   "holdout_mape": 1.6904733776515501,
+   "holdout_max": 2.231087572869373,
+   "holdout_mape_unsaturated": 1.6904733776515501,
+   "holdout_max_unsaturated": 2.231087572869373,
    "extrapolation_err": {
-    "200": 1.6254512671823982,
-    "5": 2.937824514931669
+    "200": 1.625451267182411,
+    "5": 2.93782451493173
    },
    "saturated_strides": [
     5
@@ -771,18 +771,18 @@
    "slope_within_bracket": true
   },
   "w5_ff1/poisson": {
-   "intercept": 8038.203036419462,
-   "slope": 1148.8557846654105,
+   "intercept": 8038.203036419463,
+   "slope": 1148.855784665411,
    "r2": 0.9999958363523448,
-   "insample_mape": 0.21303180238458155,
-   "loo_mape": 0.36948674210651594,
-   "holdout_mape": 0.34267514413168004,
-   "holdout_max": 0.4592642259923964,
-   "holdout_mape_unsaturated": 0.3038121168447746,
-   "holdout_max_unsaturated": 0.35732431019280375,
+   "insample_mape": 0.2130318023845832,
+   "loo_mape": 0.3694867421065081,
+   "holdout_mape": 0.34267514413171596,
+   "holdout_max": 0.45926422599244177,
+   "holdout_mape_unsaturated": 0.30381211684480736,
+   "holdout_max_unsaturated": 0.35732431019282496,
    "extrapolation_err": {
-    "200": 0.9037158421045595,
-    "5": 0.47815047383544523
+    "200": 0.9037158421045967,
+    "5": 0.4781504738354794
    },
    "saturated_strides": [
     7,
@@ -809,18 +809,18 @@
    "slope_within_bracket": true
   },
   "w5_ff1/uniform": {
-   "intercept": 8043.192652550309,
+   "intercept": 8043.192652550312,
    "slope": 1148.7029966109233,
    "r2": 0.9999952709667765,
-   "insample_mape": 0.2207009311729097,
-   "loo_mape": 0.3854185659358939,
-   "holdout_mape": 0.35820142625658996,
-   "holdout_max": 0.457104362877695,
-   "holdout_mape_unsaturated": 0.3252337807162216,
-   "holdout_max_unsaturated": 0.3862332451356601,
+   "insample_mape": 0.2207009311729154,
+   "loo_mape": 0.3854185659359235,
+   "holdout_mape": 0.35820142625661056,
+   "holdout_max": 0.4571043628777177,
+   "holdout_mape_unsaturated": 0.32523378071624154,
+   "holdout_max_unsaturated": 0.3862332451356813,
    "extrapolation_err": {
     "200": 0.8886855626309175,
-    "5": 0.5028676017458986
+    "5": 0.5028676017459215
    },
    "saturated_strides": [
     7,
@@ -851,7 +851,7 @@
    "slope": 1148.684319088403,
    "r2": 0.9999953378068395,
    "insample_mape": 0.2206261844115392,
-   "loo_mape": 0.3845013595088904,
+   "loo_mape": 0.38450135950886616,
    "holdout_mape": 0.3777728216564445,
    "holdout_max": 0.4859186608869213,
    "holdout_mape_unsaturated": 0.3417242085796189,
@@ -889,7 +889,7 @@
    "slope": 1119.7435707723162,
    "r2": 0.9999376439241477,
    "insample_mape": 1.0029042453040398,
-   "loo_mape": 1.7170708975452,
+   "loo_mape": 1.7170708975451974,
    "holdout_mape": 1.6855388899108221,
    "holdout_max": 2.232072115832784,
    "holdout_mape_unsaturated": 1.6855388899108221,
@@ -925,7 +925,7 @@
    "slope": 1120.4542606286336,
    "r2": 0.9999169186059006,
    "insample_mape": 1.083335601036918,
-   "loo_mape": 1.8738480336712755,
+   "loo_mape": 1.8738480336712464,
    "holdout_mape": 1.75053274913368,
    "holdout_max": 2.3075196653537837,
    "holdout_mape_unsaturated": 1.75053274913368,

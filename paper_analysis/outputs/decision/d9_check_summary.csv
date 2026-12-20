@@ -1,0 +1,5 @@
+check,compared,mismatches,value
+decision map: brute-force winner disagrees with exact interval,979951,0,
+"decision map: |grid share wrong (20,001 points) - d4 share| maximum",245,0,0.0015439259472919097
+selection recomputed: choice differs from d3,11760,0,4.547473508864641e-13
+perturbation code at zero error: choice differs from d3,2450,0,0.0
